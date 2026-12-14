@@ -1,0 +1,10 @@
+# Không đẩy cấu hình chứa token, chat ID và dữ liệu quét cục bộ
+pc-price-hunter/data/config.json
+pc-price-hunter/data/results.json
+pc-price-hunter/data/history.json
+pc-price-hunter/data/notified.json
+pc-price-hunter/data/ingested.json
+*.tmp
+*.tmp.*
+.DS_Store
+Thumbs.db

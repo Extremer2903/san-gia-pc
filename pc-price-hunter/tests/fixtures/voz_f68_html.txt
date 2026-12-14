@@ -1,0 +1,4948 @@
+<!DOCTYPE html>
+<html id="XF" lang="vi-VN" dir="LTR"
+	data-xf="2.3"
+	data-app="public"
+	data-variation="default"
+	data-color-scheme="light"
+	data-template="forum_view"
+	data-container-key="node-68"
+	data-content-key="forum-68"
+	data-logged-in="false"
+	data-cookie-prefix="xf_"
+	data-csrf=""
+	class="has-no-js template-forum_view"
+	 data-run-jobs="">
+<head>
+	
+	
+	
+
+	<meta charset="utf-8" />
+	<title>Máy tính để bàn | VOZ</title>
+	<link rel="manifest" crossorigin="use-credentials" href="/webmanifest.php">
+
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+	
+
+	
+		
+			
+		
+			<meta name="theme-color" content="#193458" />
+		
+	
+		
+	
+
+	<meta name="apple-mobile-web-app-title" content="VOZ">
+	
+		<link rel="apple-touch-icon" href="/styles/voz-xf-26/xenforo/voz-icon-192.png">
+		
+
+	
+		<link rel="canonical" href="https://voz.vn/f/may-tinh-de-ban.68/" />
+	
+		<link rel="alternate" type="application/rss+xml" title="Nguồn cấp RSS cho Máy tính để bàn" href="/f/may-tinh-de-ban.68/index.rss" />
+	
+		<link rel="next" href="/f/may-tinh-de-ban.68/page-2" />
+	
+
+	
+		
+	
+	
+	<meta property="og:site_name" content="VOZ" />
+
+
+	
+	
+		
+	
+	
+	<meta property="og:type" content="website" />
+
+
+	
+	
+		
+	
+	
+	
+		<meta property="og:title" content="Máy tính để bàn" />
+		<meta property="twitter:title" content="Máy tính để bàn" />
+	
+
+
+	
+	
+	
+		
+	
+	
+	<meta property="og:url" content="https://voz.vn/f/may-tinh-de-ban.68/" />
+
+
+	
+	
+		
+	
+	
+	
+		
+		
+	
+	
+	
+	
+		<meta property="og:image" content="https://voz.vn/styles/voz-xf-26/xenforo/voz-share-1200x630.png" />
+		
+			<meta property="og:image:width" content="1200" />
+			<meta property="og:image:height" content="630" />
+		
+		<meta property="twitter:image" content="https://voz.vn/styles/voz-xf-26/xenforo/voz-share-1200x630.png" />
+		<meta property="twitter:card" content="summary_large_image" />
+	
+
+
+	
+
+	
+	
+		<script async src="/pinecone/"></script>
+	
+	<script>
+		window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date);gtag('config','G-GJJX5F4EW5',{...(r=>{try{return r&&new URL(r).origin===location.origin?{'page_referrer':location.origin+'/'}:{}}catch(e){return{}}})(document.referrer),'style_id':8,'node_id':68,'node_title':'Máy tính để bàn','user_properties': {
+		
+		'pwa':navigator.standalone||window.matchMedia('(display-mode: standalone), (display-mode: minimal-ui)').matches?1:0,'user_group_id':1,
+		},});
+
+	</script>
+
+
+	
+
+
+
+	
+	
+		
+	
+	
+
+	<link rel="stylesheet" href="/css.php?css=public%3Anormalize.css%2Cpublic%3Afa.css%2Cpublic%3Avariations.less%2Cpublic%3Acore.less%2Cpublic%3Aapp.less&amp;s=8&amp;l=2&amp;d=1797163117&amp;k=2d18b49606252d66328a9cbb81596deda239c85d" />
+
+	<link rel="stylesheet" href="/css.php?css=public%3Anotices.less%2Cpublic%3Aprefix_menu.less%2Cpublic%3Asiropu_ads_manager_ad.less%2Cpublic%3Astructured_list.less%2Cpublic%3Avoz_app_bridge.less%2Cpublic%3Axfes_suggested_threads.less%2Cpublic%3Aextra.less&amp;s=8&amp;l=2&amp;d=1797163117&amp;k=81d449ddaaaa8c61517b74907c28be5b761552a7" />
+
+
+	
+		<script src="/js/xf/preamble.min.js?_v=a64fd4d9"></script>
+	
+
+	
+	<script src="/js/vendor/vendor-compiled.js?_v=a64fd4d9" defer></script>
+	<script src="/js/xf/core-compiled.js?_v=a64fd4d9" defer></script>
+
+	<script>
+	XF.samViewCountMethod = "view";
+	XF.samServerTime = 1797169737;
+	XF.samItem = ".samItem";
+	XF.samCodeUnit = ".samCodeUnit";
+	XF.samBannerUnit = ".samBannerUnit";
+</script>
+
+
+<script>
+	window.addEventListener('DOMContentLoaded', () => {
+		var bkp = document.querySelectorAll('div[data-ba]');
+		if (bkp) {
+			bkp.forEach(item => {
+				var ad = item;
+				if (ad.querySelector('ins.adsbygoogle').style.display == 'none') {
+					 XF.ajax('GET', XF.canonicalizeUrl('index.php?sam-item/' + ad.dataset.ba + '/get-backup'), {}, data => {
+						 if (data.backup) {
+							 ad.html(data.backup);
+						 }
+					 }, { skipDefault: true, global: false});
+				}
+			});
+		}
+		const advHere = document.querySelectorAll('.samAdvertiseHereLink');
+		if (advHere) {
+			advHere.forEach(item => {
+				var unit = item.parentNode;
+				if (unit.classList.contains('samCustomSize')) {
+					unit.style.marginBottom = 20;
+				}
+			});
+		}
+		const ff = document.querySelectorAll('div[data-position="footer_fixed"] > div[data-cv="true"]');
+		if (ff) {
+			ff.forEach(item => {
+				XF.trigger(item, 'adView');
+			});
+		}
+	});
+</script>
+	
+	
+
+		
+			
+		
+
+		
+	
+
+
+
+	<script>
+		XF.ready(() =>
+		{
+			XF.extendObject(true, XF.config, {
+				// 
+				userId: 0,
+				enablePush: true,
+				pushAppServerKey: 'BPPo5ZMIDnGRqO7goDiDVTGXpLgPpw3ftE3AekCNFLCHln2Sj+V+ogaGK/YWlAlTYrsc1Koz6WRkdCoEV0godEE=',
+				url: {
+					fullBase: 'https://voz.vn/',
+					basePath: '/',
+					css: '/css.php?css=__SENTINEL__&s=8&l=2&d=1797163117',
+					js: '/js/__SENTINEL__?_v=a64fd4d9',
+					icon: '/data/local/icons/__VARIANT__.svg?v=1797163117#__NAME__',
+					iconInline: '/styles/fa/__VARIANT__/__NAME__.svg?v=5.15.3',
+					keepAlive: '/login/keep-alive'
+				},
+				cookie: {
+					path: '/',
+					domain: '',
+					prefix: 'xf_',
+					secure: true,
+					consentMode: 'disabled',
+					consented: ["optional","_third_party"]
+				},
+				cacheKey: '2a58ab23ecbe0c5111a37e7a0c221b19',
+				csrf: '',
+				js: {"\/js\/siropu\/am\/core.min.js?_v=a64fd4d9":true,"\/js\/xf\/thread.min.js?_v=a64fd4d9":true,"\/js\/xfes\/thread.min.js?_v=a64fd4d9":true,"\/js\/xf\/prefix_menu.min.js?_v=a64fd4d9":true,"\/js\/sv\/lib\/link-post.min.js?_v=a64fd4d9":true},
+				fullJs: false,
+				css: {"public:notices.less":true,"public:prefix_menu.less":true,"public:siropu_ads_manager_ad.less":true,"public:structured_list.less":true,"public:voz_app_bridge.less":true,"public:xfes_suggested_threads.less":true,"public:extra.less":true},
+				time: {
+					now: 1797169740,
+					today: 1797094800,
+					todayDow: 0,
+					tomorrow: 1797181200,
+					yesterday: 1797008400,
+					week: 1796576400,
+					month: 1796058000,
+					year: 1767200400
+				},
+				style: {
+					light: 'default',
+					dark: 'alternate',
+					defaultColorScheme: 'light'
+				},
+				borderSizeFeature: '3px',
+				fontAwesomeWeight: 'r',
+				enableRtnProtect: true,
+				
+				enableFormSubmitSticky: true,
+				imageOptimization: 'optimize',
+				imageOptimizationQuality: 0.85,
+				uploadMaxFilesize: 67108864,
+				uploadMaxWidth: 1600,
+				uploadMaxHeight: 2400,
+				allowedVideoExtensions: ["m4v","mov","mp4","mp4v","mpeg","mpg","ogv","webm"],
+				allowedAudioExtensions: ["mp3","opus","ogg","wav"],
+				shortcodeToEmoji: true,
+				visitorCounts: {
+					conversations_unread: '0',
+					alerts_unviewed: '0',
+					total_unread: '0',
+					title_count: false,
+					icon_indicator: true
+				},
+				jsMt: {"xf\/action.js":"7ff7ffcf","xf\/embed.js":"7ff7ffcf","xf\/form.js":"ac13ee40","xf\/structure.js":"774b3c66","xf\/tooltip.js":"ac13ee40"},
+				jsState: {},
+				publicMetadataLogoUrl: 'https://voz.vn/styles/voz-xf-26/xenforo/voz-icon-512.png',
+				publicPushBadgeUrl: 'https://voz.vn/styles/default/xenforo/bell.png'
+			})
+
+			XF.extendObject(XF.phrases, {
+				// 
+"time.day": "{count} ngày",
+"time.days": "{count} ngày",
+"time.hour": "{count} giờ",
+"time.hours": "{count} giờ",
+"time.minute": "{count} phút",
+"time.minutes": "{count} phút",
+"time.month": "{count} tháng",
+"time.months": "{count} tháng",
+"time.second": "{count} giây",
+"time.seconds": "{count} giây",
+"time.week": "time.week",
+"time.weeks": "{count} tuần",
+"time.year": "{count} năm",
+"time.years": "{count} năm",
+				date_x_at_time_y:     "{date} lúc {time}",
+				day_x_at_time_y:      "{day} lúc {time}",
+				yesterday_at_x:       "Hôm qua lúc {time}",
+				x_minutes_ago:        "{minutes} phút trước",
+				one_minute_ago:       "1 phút trước",
+				a_moment_ago:         "Một lúc trước",
+				today_at_x:           "Hôm nay lúc {time}",
+				in_a_moment:          "Ngay sau đây",
+				in_a_minute:          "Sau 1 phút nữa",
+				in_x_minutes:         "Sau {minutes} phút nữa",
+				later_today_at_x:     "Hôm nay lúc {time}",
+				tomorrow_at_x:        "Ngày mai lúc {time}",
+				short_date_x_minutes: "{minutes} phút",
+				short_date_x_hours:   "{hours} giờ",
+				short_date_x_days:    "{days} ngày",
+
+				day0: "Chủ Nhật",
+				day1: "Thứ Hai",
+				day2: "Thứ Ba",
+				day3: "Thứ Tư",
+				day4: "Thứ Năm",
+				day5: "Thứ Sáu",
+				day6: "Thứ Bảy",
+
+				dayShort0: "CN",
+				dayShort1: "T2",
+				dayShort2: "T3",
+				dayShort3: "T4",
+				dayShort4: "T5",
+				dayShort5: "T6",
+				dayShort6: "T7",
+
+				month0: "Tháng 1",
+				month1: "Tháng 2",
+				month2: "Tháng 3",
+				month3: "Tháng 4",
+				month4: "Tháng 5",
+				month5: "Tháng 6",
+				month6: "Tháng 7",
+				month7: "Tháng 8",
+				month8: "Tháng 9",
+				month9: "Tháng 10",
+				month10: "Tháng 11",
+				month11: "Tháng 12",
+
+				active_user_changed_reload_page: "Thành viên đang hoạt động đã thay đổi. Tải lại trang để xem phiên bản mới nhất.",
+				server_did_not_respond_in_time_try_again: "Máy chủ không phản hồi kịp thời. Thử lại sau.",
+				oops_we_ran_into_some_problems: "Rất tiếc! Đã xảy ra một số vấn đề.",
+				oops_we_ran_into_some_problems_more_details_console: "Rất tiếc! Đã xảy ra một số vấn đề. Vui lòng thử lại sau. Chi tiết lỗi có thể có trong bảng điều khiển trình duyệt.",
+				file_too_large_to_upload: "Tệp quá lớn để tải lên.",
+				uploaded_file_is_too_large_for_server_to_process: "Tệp đã tải lên quá lớn để máy chủ có thể xử lý.",
+				files_being_uploaded_are_you_sure: "Các tệp vẫn đang được tải lên. Bạn có chắc chắn muốn gửi biểu mẫu này không?",
+				attach: "Đính kèm tệp",
+				rich_text_box: "Khung soạn thảo rich text",
+				close: "Đóng",
+				link_copied_to_clipboard: "Đã sao chép liên kết vào khay nhớ tạm.",
+				text_copied_to_clipboard: "Đã sao chép văn bản vào khay nhớ tạm.",
+				loading: "Đang tải…",
+				you_have_exceeded_maximum_number_of_selectable_items: "Bạn đã vượt quá số lượng mục tối đa có thể chọn.",
+
+				processing: "Đang xử lý",
+				'processing...': "Đang xử lý…",
+
+				showing_x_of_y_items: "Đang hiện {count} trên {total} mục",
+				showing_all_items: "Đang hiện tất cả mục",
+				no_items_to_display: "Không có mục nào để hiển thị",
+
+				number_button_up: "Tăng",
+				number_button_down: "Giảm",
+
+				push_enable_notification_title: "Đã bật thành công thông báo đẩy tại VOZ",
+				push_enable_notification_body: "Cảm ơn bạn đã bật thông báo đẩy!",
+
+				pull_down_to_refresh: "Kéo xuống để làm mới",
+				release_to_refresh: "Thả để làm mới",
+				refreshing: "Đang làm mới…"
+			})
+		})
+	
+window.addEventListener('DOMContentLoaded',()=>{XF.on(document,"xf:reinit",(a)=>{if(a&&typeof(a)==='object'&&Object.prototype.toString.call(a)==='[object Event]'){if(typeof(a.target.querySelectorAll)==='function'){a.target.querySelectorAll(".overlay[data-url]:not([ga])").forEach(b=>{ b.setAttribute('ga',1);gtag("event","page_view",{...((t,u)=>{try{return/^\/(direct-messages|conversations)\//.test(new URL(u,location.href).pathname)?{page_title:'Direct message',page_location:location.origin+'/direct-messages/'}:{page_title:t,page_location:u}}catch(e){return{page_title:t,page_location:u}}})(b.querySelector(".overlay-title").textContent,b.getAttribute("data-url"))})})}}})});document.querySelectorAll(".file-preview").forEach(filePreview=>{filePreview.addEventListener("click",()=>{gtag('event','file_download',{link_url:(new URL(filePreview.getAttribute("href"),window.location.origin)).href, file_name:filePreview.parentNode.querySelector('.file-name').textContent});});});document.querySelectorAll('.shareButtons-button').forEach(shareButton=>{shareButton.addEventListener('click',()=>{gtag('event','share',{method:shareButton.getAttribute('class').match(/.*shareButtons-button--(.*?)$|\s/)[1]});});});document.querySelectorAll('.bookmarkLink:not(.is-bookmarked)').forEach(bookmarkLink=>{bookmarkLink.addEventListener('click',()=>{gtag('event','bookmark');});});document.querySelectorAll(".js-installPromptButton").forEach(a=>{a.addEventListener("click",()=>{gtag("event","app_install_prompt")})});window.addEventListener("appinstalled",()=>{gtag("event","app_install")});XF.PWA&&XF.PWA.isRunning()&&document.addEventListener("visibilitychange",()=>{"visible"===document.visibilityState&&gtag("event","app_open")});setTimeout(()=>{document.querySelectorAll(".adsbygoogle").forEach(a=>{a.addEventListener("mouseenter",()=>{XF.aH=!0});a.addEventListener("mouseleave",()=>{XF.aH=!1});gtag("event","ads_impression",{ad_platform:"adsense"})});["pagehide","blur"].forEach(function(a){window.addEventListener(a,()=>{XF.aH&&gtag("event","ad_click",{ad_platform:"adsense"})},!1)})},3E3);
+
+
+window.addEventListener('DOMContentLoaded',()=>{XF.Push.updateUserSubscriptionParent=XF.Push.updateUserSubscription;XF.Push.updateUserSubscription=function(b,a){"unsubscribe"===a&&XF.browser.safari&&XF.Push.setPushHistoryUserIds({});XF.Push.updateUserSubscriptionParent(b,a)}});
+</script>
+
+	<script src="/js/siropu/am/core.min.js?_v=a64fd4d9" defer></script>
+<script src="/js/xf/thread.min.js?_v=a64fd4d9" defer></script>
+<script src="/js/xfes/thread.min.js?_v=a64fd4d9" defer></script>
+<script src="/js/xf/prefix_menu.min.js?_v=a64fd4d9" defer></script>
+<script src="/js/sv/lib/link-post.min.js?_v=a64fd4d9" defer></script>
+
+
+
+	
+		<link rel="icon" type="image/png" href="https://voz.vn/styles/voz-xf-26/xenforo/voz-icon-32.png" sizes="32x32" />
+	
+
+	
+ <script type="text/javascript" src="//nc.pubpowerplatform.io/w/23dd570b-77fe-4485-97c9-f820f5aae559.js" async defer></script> <script>var powerTag = powerTag || {};powerTag.gdprShowConsentToolButton = false;</script> <script type="text/javascript" src="//nc.pubpowerplatform.io/ata/adv/23dd570b-77fe-4485-97c9-f820f5aae559.js" async defer></script> <script type="text/javascript"> (powerTag.Init = window.powerTag.Init || []).push(function () { powerAPITag.initStickyBanner("pw_15076"); }); </script> 
+
+</head>
+<body data-template="forum_view">
+ <script> (function () {
+	var cfg = { sample: 0.1, endpoint: '/xfmg.php', mobile: 650, deadline: 3000, poll: 250, timeout: 2000, match: 'pubpower' };
+	if (Math.random() >= cfg.sample) return;
+
+	var box = document.createElement('div');
+	box.className = 'adsbygoogle ad-banner ad-placement textAd ad_unit';
+	box.setAttribute('style', 'position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;');
+	box.innerHTML = '&nbsp;';
+	document.body.appendChild(box);
+
+	function hidden() {
+		var cs = window.getComputedStyle(box);
+		return cs.display === 'none' || cs.visibility === 'hidden' || box.offsetHeight === 0;
+	}
+	function ready() {
+		return typeof window.powerAPITag !== 'undefined';
+	}
+	function tag() {
+		return document.querySelector('script[src*="' + cfg.match + '"]');
+	}
+	function probe(done) {
+		var url = tag().src;
+		var finished = false;
+		var settle = function (ok) {
+			if (finished) return;
+			finished = true;
+			done(ok ? 1 : 0);
+		};
+		var timer = setTimeout(function () { settle(false); }, cfg.timeout);
+		try {
+			fetch(url, { mode: 'no-cors', cache: 'no-store' }).then(function () {
+				clearTimeout(timer);
+				settle(true);
+			}, function () {
+				clearTimeout(timer);
+				settle(false);
+			});
+		} catch (e) {
+			clearTimeout(timer);
+			settle(false);
+		}
+	}
+
+	var sent = false;
+	var img;
+	function emit(p, r, early) {
+		if (sent) return;
+		sent = true;
+		var seg = (window.matchMedia('(max-width: ' + cfg.mobile + 'px)').matches ? 'm' : 'd')
+			+ ':' + (document.documentElement.getAttribute('data-logged-in') === 'true' ? 'u' : 'g')
+			+ ':p' + p + 'b' + (hidden() ? 1 : 0) + 'r' + r + 'e' + (early ? 1 : 0);
+		var url = cfg.endpoint + '?s=' + seg + '&n=' + Math.random().toString(36).slice(2);
+		if (early && navigator.sendBeacon) {
+			navigator.sendBeacon(url);
+		} else {
+			img = new Image();
+			img.src = url;
+		}
+	}
+	function finish(p, early) {
+		if (sent) return;
+		if (!tag()) return emit(p, 2, early);
+		if (p === 1) return emit(p, 1, early);
+		if (early) return emit(p, 3, early);
+		probe(function (r) { emit(p, r, false); });
+	}
+	function flush() {
+		finish(ready() ? 1 : 0, true);
+	}
+	window.addEventListener('pagehide', flush);
+	document.addEventListener('visibilitychange', function () {
+		if (document.visibilityState === 'hidden') flush();
+	});
+
+	function run() {
+		if (sent) return;
+		if (!tag()) return emit(ready() ? 1 : 0, 2, false);
+		if (ready()) return emit(1, 1, false);
+		probe(function (r) {
+			if (sent) return;
+			if (r === 0) return emit(0, 0, false);
+			var start = Date.now();
+			(function tick() {
+				if (sent) return;
+				if (ready()) {
+					emit(1, 1, false);
+				} else if (Date.now() - start >= cfg.deadline) {
+					emit(0, 1, false);
+				} else {
+					setTimeout(tick, cfg.poll);
+				}
+			})();
+		});
+	}
+
+	if (document.readyState === 'complete') {
+		run();
+	} else {
+		window.addEventListener('load', run);
+	}
+})(); </script> <ins class="982a9496" data-key="fa18baa1cf926946f4952f55c6b84b84"></ins> <script async src="https://aj1559.online/ba298f04.js"></script> 
+
+	
+
+		
+			
+		
+
+		
+	
+
+
+<div class="p-pageWrapper" id="top">
+
+	
+
+	<header class="p-header" id="header">
+		<div class="p-header-inner">
+			<div class="p-header-content">
+				<div class="p-header-logo p-header-logo--image">
+					<a href="/">
+						
+
+	
+
+	
+		
+		
+
+		
+	
+		
+		
+
+		
+	
+
+	
+
+	<picture data-variations="{&quot;default&quot;:{&quot;1&quot;:&quot;\/styles\/voz-xf-26\/xenforo\/voz-lockup-horizontal-reverse.svg&quot;,&quot;2&quot;:null},&quot;alternate&quot;:{&quot;1&quot;:&quot;\/styles\/voz-xf-26\/xenforo\/voz-lockup-horizontal-reverse.svg&quot;,&quot;2&quot;:null}}">
+		
+		
+		
+
+		
+
+		<img src="/styles/voz-xf-26/xenforo/voz-lockup-horizontal-reverse.svg"  width="98" height="50" alt="VOZ"  />
+	</picture>
+
+
+					</a>
+				</div>
+
+				
+	
+
+		
+			
+		
+
+		
+	
+
+
+			</div>
+		</div>
+	</header>
+
+	
+	
+
+	
+		<div class="p-navSticky p-navSticky--primary" data-xf-init="sticky-header">
+			
+		<nav class="p-nav">
+			<div class="p-nav-inner">
+				<button type="button" class="button button--plain p-nav-menuTrigger" data-xf-click="off-canvas" data-menu=".js-headerOffCanvasMenu" tabindex="0" aria-label="Trình đơn"><span class="button-text">
+					<i aria-hidden="true"></i>
+				</span></button>
+
+				<div class="p-nav-smallLogo">
+					<a href="/">
+						
+
+	
+
+	
+		
+		
+
+		
+	
+		
+		
+
+		
+	
+
+	
+
+	<picture data-variations="{&quot;default&quot;:{&quot;1&quot;:&quot;\/styles\/voz-xf-26\/xenforo\/voz-lockup-horizontal-reverse.svg&quot;,&quot;2&quot;:null},&quot;alternate&quot;:{&quot;1&quot;:&quot;\/styles\/voz-xf-26\/xenforo\/voz-lockup-horizontal-reverse.svg&quot;,&quot;2&quot;:null}}">
+		
+		
+		
+
+		
+
+		<img src="/styles/voz-xf-26/xenforo/voz-lockup-horizontal-reverse.svg"  width="98" height="50" alt="VOZ"  />
+	</picture>
+
+
+					</a>
+				</div>
+
+				<div class="p-nav-scroller hScroller" data-xf-init="h-scroller" data-auto-scroll=".p-navEl.is-selected">
+					<div class="hScroller-scroll">
+						<ul class="p-nav-list js-offCanvasNavSource">
+							
+								<li>
+									
+	<div class="p-navEl is-selected" data-has-children="true">
+	
+
+		
+	
+	<a href="/"
+	class="p-navEl-link p-navEl-link--splitMenu "
+	
+	
+	data-nav-id="forums">Diễn đàn</a>
+
+
+		<a data-xf-key="1"
+			data-xf-click="menu"
+			data-menu-pos-ref="< .p-navEl"
+			class="p-navEl-splitTrigger"
+			role="button"
+			tabindex="0"
+			aria-label="Bật/tắt mở rộng"
+			aria-expanded="false"
+			aria-haspopup="true"></a>
+
+		
+	
+		<div class="menu menu--structural" data-menu="menu" aria-hidden="true">
+			<div class="menu-content">
+				
+					
+	
+	
+	<a href="/whats-new/posts/"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	
+	
+	data-nav-id="newPosts">Bài viết mới</a>
+
+	
+
+				
+					
+	
+	
+	<a href="/search/?type=post"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	
+	
+	data-nav-id="searchForums">Tìm kiếm diễn đàn</a>
+
+	
+
+				
+			</div>
+		</div>
+	
+	</div>
+
+								</li>
+							
+								<li>
+									
+	<div class="p-navEl " data-has-children="true">
+	
+
+		
+	
+	<a href="/feeds/"
+	class="p-navEl-link p-navEl-link--splitMenu "
+	
+	
+	data-nav-id="feeds">Bảng tin</a>
+
+
+		<a data-xf-key="2"
+			data-xf-click="menu"
+			data-menu-pos-ref="< .p-navEl"
+			class="p-navEl-splitTrigger"
+			role="button"
+			tabindex="0"
+			aria-label="Bật/tắt mở rộng"
+			aria-expanded="false"
+			aria-haspopup="true"></a>
+
+		
+	
+		<div class="menu menu--structural" data-menu="menu" aria-hidden="true">
+			<div class="menu-content">
+				
+					
+	
+	
+	<a href="/feeds/hot"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	
+	
+	data-nav-id="feedHot">Nóng</a>
+
+	
+
+				
+					
+	
+	
+	<a href="/feeds/trending"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	
+	
+	data-nav-id="feedTrending">Thịnh hành</a>
+
+	
+
+				
+					
+	
+	
+	<a href="/feeds/new"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	
+	
+	data-nav-id="feedNew">Mới</a>
+
+	
+
+				
+					
+	
+	
+	<a href="/feeds/for-you"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	
+	
+	data-nav-id="feedForYou">Dành cho bạn</a>
+
+	
+
+				
+			</div>
+		</div>
+	
+	</div>
+
+								</li>
+							
+								<li>
+									
+	<div class="p-navEl " data-has-children="true">
+	
+
+		
+	
+	<a href="/whats-new/"
+	class="p-navEl-link p-navEl-link--splitMenu "
+	
+	
+	data-nav-id="whatsNew">Có gì mới</a>
+
+
+		<a data-xf-key="3"
+			data-xf-click="menu"
+			data-menu-pos-ref="< .p-navEl"
+			class="p-navEl-splitTrigger"
+			role="button"
+			tabindex="0"
+			aria-label="Bật/tắt mở rộng"
+			aria-expanded="false"
+			aria-haspopup="true"></a>
+
+		
+	
+		<div class="menu menu--structural" data-menu="menu" aria-hidden="true">
+			<div class="menu-content">
+				
+					
+	
+	
+	<a href="/featured/"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	
+	
+	data-nav-id="featured">Nội dung nổi bật</a>
+
+	
+
+				
+					
+	
+	
+	<a href="/whats-new/posts/"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	 rel="nofollow"
+	
+	data-nav-id="whatsNewPosts">Bài viết mới</a>
+
+	
+
+				
+					
+	
+	
+	<a href="/whats-new/profile-posts/"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	 rel="nofollow"
+	
+	data-nav-id="whatsNewProfilePosts">Bài đăng mới trên trang cá nhân</a>
+
+	
+
+				
+					
+	
+	
+	<a href="/whats-new/latest-activity"
+	class="menu-linkRow u-indentDepth0 js-offCanvasCopy "
+	 rel="nofollow"
+	
+	data-nav-id="latestActivity">Hoạt động mới nhất</a>
+
+	
+
+				
+			</div>
+		</div>
+	
+	</div>
+
+								</li>
+							
+								<li>
+									
+	<div class="p-navEl " >
+	
+
+		
+	
+	<a href="https://pik.vn"
+	class="p-navEl-link "
+	 target="_blank"
+	data-xf-key="4"
+	data-nav-id="pikvn">pik.vn</a>
+
+
+		
+
+		
+	
+	</div>
+
+								</li>
+							
+						</ul>
+					</div>
+				</div>
+
+				<div class="p-nav-opposite">
+					<div class="p-navgroup p-account p-navgroup--guest">
+						
+							<a href="/login/" class="p-navgroup-link p-navgroup-link--textual p-navgroup-link--logIn"
+								data-xf-click="overlay" data-follow-redirects="on">
+								<span class="p-navgroup-linkText">Đăng nhập</span>
+							</a>
+							
+								<a href="/register/" class="p-navgroup-link p-navgroup-link--textual p-navgroup-link--register"
+									data-xf-click="overlay" data-follow-redirects="on">
+									<span class="p-navgroup-linkText">Đăng ký</span>
+								</a>
+							
+						
+					</div>
+
+					<div class="p-navgroup p-discovery">
+						<a href="/whats-new/"
+							class="p-navgroup-link p-navgroup-link--iconic p-navgroup-link--whatsnew"
+							aria-label="Có gì mới"
+							title="Có gì mới">
+							<i aria-hidden="true"></i>
+							<span class="p-navgroup-linkText">Có gì mới</span>
+						</a>
+
+						
+							<a href="/search/"
+								class="p-navgroup-link p-navgroup-link--iconic p-navgroup-link--search"
+								data-xf-click="menu"
+								data-xf-key="/"
+								aria-label="Tìm kiếm"
+								aria-expanded="false"
+								aria-haspopup="true"
+								title="Tìm kiếm">
+								<i aria-hidden="true"></i>
+								<span class="p-navgroup-linkText">Tìm kiếm</span>
+							</a>
+							<div class="menu menu--structural menu--wide" data-menu="menu" aria-hidden="true">
+								<form action="/search/search" method="post"
+									class="menu-content"
+									data-xf-init="quick-search">
+
+									<h3 class="menu-header">Tìm kiếm</h3>
+									
+									<div class="menu-row">
+										
+											<div class="inputGroup inputGroup--joined">
+												<input type="text" class="input" name="keywords" data-acurl="/search/auto-complete" placeholder="Tìm kiếm…" aria-label="Tìm kiếm" data-menu-autofocus="true" />
+												
+			<select name="constraints" class="js-quickSearch-constraint input" aria-label="Tìm kiếm trong">
+				<option value="">Mọi nơi</option>
+<option value="{&quot;search_type&quot;:&quot;post&quot;}">Chủ đề</option>
+<option value="{&quot;search_type&quot;:&quot;post&quot;,&quot;c&quot;:{&quot;nodes&quot;:[68],&quot;child_nodes&quot;:1}}">Diễn đàn này</option>
+
+			</select>
+		
+											</div>
+										
+									</div>
+
+									
+									<div class="menu-row">
+										<label class="iconic"><input type="checkbox"  name="c[title_only]" value="1" /><i aria-hidden="true"></i><span class="iconic-label">Chỉ tìm kiếm tiêu đề
+
+													
+													<span tabindex="0" role="button"
+														data-xf-init="tooltip" data-trigger="hover focus click" title="Hệ thống cũng sẽ tìm thẻ trong nội dung có hỗ trợ thẻ">
+
+														<i class="fa--xf far fa-question-circle  u-muted u-smaller"><svg xmlns="http://www.w3.org/2000/svg" role="img" ><title>Ghi chú</title><use href="/data/local/icons/regular.svg?v=1797163117#question-circle"></use></svg></i>
+													</span></span></label>
+
+									</div>
+									
+									<div class="menu-row">
+										<div class="inputGroup">
+											<span class="inputGroup-text" id="ctrl_search_menu_by_member">Bởi:</span>
+											<input type="text" class="input" name="c[users]" data-xf-init="auto-complete" placeholder="Thành viên" aria-labelledby="ctrl_search_menu_by_member" />
+										</div>
+									</div>
+									
+<div class="menu-footer">
+									<span class="menu-footer-controls">
+										<button type="submit" class="button button--icon button--icon--search button--primary"><i class="fa--xf far fa-search "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#search"></use></svg></i><span class="button-text">Tìm kiếm</span></button>
+										<button type="submit" class="button " name="from_search_menu"><span class="button-text">Tìm kiếm nâng cao…</span></button>
+									</span>
+									</div>
+
+									<input type="hidden" name="_xfToken" value="" />
+								</form>
+							</div>
+						
+					</div>
+				</div>
+			</div>
+		</nav>
+	
+		</div>
+		
+		
+			<div class="p-sectionLinks">
+				<div class="p-sectionLinks-inner hScroller" data-xf-init="h-scroller">
+					<div class="hScroller-scroll">
+						<ul class="p-sectionLinks-list">
+							
+								<li>
+									
+	<div class="p-navEl " >
+	
+
+		
+	
+	<a href="/whats-new/posts/"
+	class="p-navEl-link "
+	
+	data-xf-key="alt+1"
+	data-nav-id="newPosts">Bài viết mới</a>
+
+
+		
+
+		
+	
+	</div>
+
+								</li>
+							
+								<li>
+									
+	<div class="p-navEl " >
+	
+
+		
+	
+	<a href="/search/?type=post"
+	class="p-navEl-link "
+	
+	data-xf-key="alt+2"
+	data-nav-id="searchForums">Tìm kiếm diễn đàn</a>
+
+
+		
+
+		
+	
+	</div>
+
+								</li>
+							
+						</ul>
+					</div>
+				</div>
+			</div>
+			
+	
+		
+
+	<div class="offCanvasMenu offCanvasMenu--nav js-headerOffCanvasMenu" data-menu="menu" aria-hidden="true" data-ocm-builder="navigation">
+		<div class="offCanvasMenu-backdrop" data-menu-close="true"></div>
+		<div class="offCanvasMenu-content">
+			<div class="offCanvasMenu-header">
+				Trình đơn
+				<a class="offCanvasMenu-closer" data-menu-close="true" role="button" tabindex="0" aria-label="Đóng"></a>
+			</div>
+			
+				<div class="p-offCanvasRegisterLink">
+					<div class="offCanvasMenu-linkHolder">
+						<a href="/login/" class="offCanvasMenu-link" data-xf-click="overlay" data-menu-close="true">
+							Đăng nhập
+						</a>
+					</div>
+					<hr class="offCanvasMenu-separator" />
+					
+						<div class="offCanvasMenu-linkHolder">
+							<a href="/register/" class="offCanvasMenu-link" data-xf-click="overlay" data-menu-close="true">
+								Đăng ký
+							</a>
+						</div>
+						<hr class="offCanvasMenu-separator" />
+					
+				</div>
+			
+			<div class="js-offCanvasNavTarget"></div>
+			<div class="offCanvasMenu-installBanner js-installPromptContainer" style="display: none;" data-xf-init="install-prompt">
+				<div class="offCanvasMenu-installBanner-header">Cài đặt ứng dụng</div>
+				<button type="button" class="button js-installPromptButton"><span class="button-text">Cài đặt</span></button>
+				<template class="js-installTemplateIOS">
+<script>gtag('event','tutorial_begin');</script>
+					<div class="js-installTemplateContent">
+						<div class="overlay-title">Cách cài đặt ứng dụng trên iOS</div>
+						<div class="block-body">
+							<div class="block-row">
+								<p>
+									Xem video dưới đây để biết cách cài đặt diễn đàn thành ứng dụng web trên màn hình chính.
+								</p>
+								<p style="text-align: center">
+									<video src="/styles/default/xenforo/add_to_home.mp4"
+										width="280" height="480" autoplay loop muted playsinline></video>
+								</p>
+								<p>
+									<small><strong>Ghi chú:</strong> Tính năng này có thể không khả dụng trên một số trình duyệt.</small>
+								</p>
+							</div>
+						</div>
+					</div>
+				</template>
+			</div>
+		</div>
+	</div>
+
+	<div class="p-body">
+		<div class="p-body-inner">
+			<!--XF:EXTRA_OUTPUT-->
+
+
+			
+				
+	
+		
+		
+
+		<ul class="notices notices--block  js-notices"
+			data-xf-init="notices"
+			data-type="block"
+			data-scroll-interval="6">
+
+			
+				
+	<li class="notice js-notice notice--primary"
+		data-notice-id="70"
+		data-delay-duration="0"
+		data-display-duration="0"
+		data-auto-dismiss=""
+		data-visibility="">
+
+		
+		<div class="notice-content">
+			
+				<a href="/account/dismiss-notice?notice_id=70" class="notice-dismiss js-noticeDismiss" data-xf-init="tooltip" title="Bỏ qua bảng thông báo"></a>
+			
+			App chính chủ của VOZ đã chính thức cho dùng thử, các anh có thể xem thêm thông tin tại <a href="https://voz.vn/t/thot-gop-y-bao-loi-cho-app-chinh-chu.1283658/">thớt chính thức</a> này.
+		</div>
+	</li>
+
+			
+		</ul>
+	
+
+			
+
+			
+
+			
+	
+
+		
+			
+		
+
+		
+	
+
+
+			
+	
+		<ul class="p-breadcrumbs "
+			itemscope itemtype="https://schema.org/BreadcrumbList">
+			
+				
+
+				
+				
+
+				
+					
+					
+	<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+		<a href="/" itemprop="item">
+			<span itemprop="name">Diễn đàn</span>
+		</a>
+		<meta itemprop="position" content="1" />
+	</li>
+
+				
+
+				
+				
+					
+					
+	<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+		<a href="/#khu-thuong-mai.84" itemprop="item">
+			<span itemprop="name">Khu thương mại</span>
+		</a>
+		<meta itemprop="position" content="2" />
+	</li>
+
+				
+			
+		</ul>
+	
+
+			
+	
+
+		
+			
+		
+
+		
+	
+
+
+
+			
+	<noscript class="js-jsWarning"><div class="blockMessage blockMessage--important blockMessage--iconic u-noJsOnly">JavaScript đã bị tắt. Để có trải nghiệm tốt hơn, hãy bật JavaScript trong trình duyệt của bạn trước khi tiếp tục.</div></noscript>
+
+			
+	<div class="blockMessage blockMessage--important blockMessage--iconic js-browserWarning" style="display: none">Bạn đang dùng trình duyệt đã lỗi thời. Trình duyệt có thể không hiển thị đúng trang web này hoặc các trang web khác.<br />Bạn nên nâng cấp hoặc dùng một <a href="https://www.google.com/chrome/" target="_blank" rel="noopener">trình duyệt khác</a>.</div>
+
+
+			
+				<div class="p-body-header">
+					
+						
+							<div class="p-title ">
+								
+									
+										<h1 class="p-title-value">Máy tính để bàn</h1>
+									
+									
+										<div class="p-title-pageAction">
+	<a href="/f/may-tinh-de-ban.68/post-thread" class="button button--icon button--icon--write button--cta" rel="nofollow"><i class="fa--xf far fa-edit "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#edit"></use></svg></i><span class="button-text">
+		Đăng chủ đề
+	</span></a>
+</div>
+									
+								
+							</div>
+						
+
+						
+					
+				</div>
+			
+
+			<div class="p-body-main p-body-main--withSidebar ">
+				
+				<div class="p-body-contentCol"></div>
+				
+					<div class="p-body-sidebarCol"></div>
+				
+
+				
+
+				<div class="p-body-content">
+					
+	
+
+		
+			
+		
+
+		
+	
+
+
+					<div class="p-body-pageContent">
+
+
+
+
+
+
+
+
+
+	
+	
+	
+
+
+
+
+
+
+	
+
+	
+		
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <div class="samBannerUnit" data-position="forum_view_above_thread_list"> <div class="samItem" data-xf-init="sam-item" data-id="255" data-cv="true" data-cc="true"> <a  href="https://adsterra.com/blog/ad-intelligence-engine?utm_source=voz&utm_medium=pr&utm_campaign=ai-engine_banner" target="_blank" rel="nofollow"> <img src="https://data.voz.vn/94bf/16ad8394d94515.webp" alt=""  > </a> </div> </div> 
+
+
+<div class="block " data-xf-init="" data-type="thread" data-href="/inline-mod/">
+
+	<div class="block-outer"><div class="block-outer-main"><nav class="pageNavWrapper pageNavWrapper--mixed ">
+
+
+
+<div class="pageNav  pageNav--skipEnd">
+	
+
+	<ul class="pageNav-main">
+		
+
+	
+		<li class="pageNav-page pageNav-page--current "><a href="/f/may-tinh-de-ban.68/">1</a></li>
+	
+
+
+		
+
+		
+			
+
+	
+		<li class="pageNav-page pageNav-page--later"><a href="/f/may-tinh-de-ban.68/page-2">2</a></li>
+	
+
+		
+			
+
+	
+		<li class="pageNav-page pageNav-page--later"><a href="/f/may-tinh-de-ban.68/page-3">3</a></li>
+	
+
+		
+
+		
+			
+				<li class="pageNav-page pageNav-page--skip pageNav-page--skipEnd">
+					<a data-xf-init="tooltip" title="Đến trang"
+						data-xf-click="menu"
+						role="button" tabindex="0" aria-expanded="false" aria-haspopup="true">…</a>
+					
+
+	<div class="menu menu--pageJump" data-menu="menu" aria-hidden="true">
+		<div class="menu-content">
+			<h4 class="menu-header">Đến trang</h4>
+			<div class="menu-row" data-xf-init="page-jump" data-page-url="/f/may-tinh-de-ban.68/page-%page%">
+				<div class="inputGroup inputGroup--numbers">
+					<div class="inputGroup inputGroup--numbers inputNumber" data-xf-init="number-box"><input type="number" class="input input--number js-numberBoxTextInput input input--numberNarrow js-pageJumpPage" value="4"  min="1" max="8654" step="1" required="required" data-menu-autofocus="true" /></div>
+					<span class="inputGroup-text"><button type="button" class="button js-pageJumpGo"><span class="button-text">Thực hiện</span></button></span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+				</li>
+			
+		
+
+		
+
+	
+		<li class="pageNav-page "><a href="/f/may-tinh-de-ban.68/page-8654">8654</a></li>
+	
+
+	</ul>
+
+	
+		<a href="/f/may-tinh-de-ban.68/page-2" class="pageNav-jump pageNav-jump--next">Sau</a>
+	
+</div>
+
+<div class="pageNavSimple">
+	
+
+	<a class="pageNavSimple-el pageNavSimple-el--current"
+		data-xf-init="tooltip" title="Đến trang"
+		data-xf-click="menu" role="button" tabindex="0" aria-expanded="false" aria-haspopup="true">
+		1/8654
+	</a>
+	
+
+	<div class="menu menu--pageJump" data-menu="menu" aria-hidden="true">
+		<div class="menu-content">
+			<h4 class="menu-header">Đến trang</h4>
+			<div class="menu-row" data-xf-init="page-jump" data-page-url="/f/may-tinh-de-ban.68/page-%page%">
+				<div class="inputGroup inputGroup--numbers">
+					<div class="inputGroup inputGroup--numbers inputNumber" data-xf-init="number-box"><input type="number" class="input input--number js-numberBoxTextInput input input--numberNarrow js-pageJumpPage" value="1"  min="1" max="8654" step="1" required="required" data-menu-autofocus="true" /></div>
+					<span class="inputGroup-text"><button type="button" class="button js-pageJumpGo"><span class="button-text">Thực hiện</span></button></span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+		<a href="/f/may-tinh-de-ban.68/page-2" class="pageNavSimple-el pageNavSimple-el--next">
+			Sau <i aria-hidden="true"></i>
+		</a>
+		<a href="/f/may-tinh-de-ban.68/page-8654"
+			class="pageNavSimple-el pageNavSimple-el--last"
+			data-xf-init="tooltip" title="Cuối">
+			<i aria-hidden="true"></i> <span class="u-srOnly">Cuối</span>
+		</a>
+	
+</div>
+
+</nav>
+
+
+
+</div></div>
+
+	<div class="block-container">
+
+		
+			<div class="block-filterBar">
+				<div class="filterBar">
+					
+
+					<a class="filterBar-menuTrigger" data-xf-click="menu" role="button" tabindex="0" aria-expanded="false" aria-haspopup="true">Bộ lọc</a>
+					<div class="menu menu--wide" data-menu="menu" aria-hidden="true"
+						data-href="/f/may-tinh-de-ban.68/filters"
+						data-load-target=".js-filterMenuBody">
+						<div class="menu-content">
+							<h4 class="menu-header">Chỉ hiện:</h4>
+							<div class="js-filterMenuBody">
+								<div class="menu-row">Đang tải…</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		
+
+		
+
+		<div class="block-body">
+			
+				<div class="structItemContainer">
+					
+
+	
+
+	
+
+		
+
+		
+
+		
+			<form action="/f/may-tinh-de-ban.68/post-thread?inline-mode=1" method="post" class="structItem structItem--quickCreate"
+				 data-xf-init="quick-thread ajax-submit draft" data-draft-url="/f/may-tinh-de-ban.68/draft" data-draft-autosave="60" data-focus-activate=".js-titleInput" data-focus-activate-href="/f/may-tinh-de-ban.68/post-thread?inline-mode=1" data-focus-activate-target=".js-quickThreadFields" data-insert-target=".js-threadList" data-replace-target=".js-emptyThreadList"
+			>
+				<input type="hidden" name="_xfToken" value="" />
+				
+
+		
+			<div class="structItem-cell structItem-cell--icon">
+				<div class="structItem-iconContainer">
+					<span class="avatar avatar--s avatar--default avatar--default--text" data-user-id="0">
+			<span class="avatar-u0-s"></span> 
+		</span>
+				</div>
+			</div>
+		
+
+		
+			<div class="structItem-cell structItem-cell--newThread js-prefixListenContainer">
+
+				
+			<dl class="formRow formRow--noGutter formRow--noLabel formRow--fullWidth formRow--noPadding formRow--mergeNext">
+				<dt>
+					<div class="formRow-labelWrapper">
+					<label class="formRow-label">Tiêu đề</label></div>
+				</dt>
+				<dd>
+					
+
+					
+
+
+
+
+
+
+	<div class="js-prefixContainer">
+		<div class="inputGroup inputGroup--joined u-jsOnly">
+			<div class="inputGroup-text">
+				<div class="" data-xf-init="prefix-menu"
+					
+					 data-help-href="/f/may-tinh-de-ban.68/prefix-help"
+					 data-help-skip-initial="yes"
+				>
+					<a class="menuTrigger menuTrigger--prefix" data-xf-click="menu" role="button" tabindex="0" aria-expanded="false" aria-haspopup="true">
+						<span class="js-activePrefix">(Không có tiền tố)</span>
+					</a>
+					<div class="menu" data-menu="menu" aria-hidden="true">
+						<div class="menu-content">
+							<div class="menu-scroller js-prefixMenuContent" role="listbox">
+								
+	<script type="text/template">
+		{{#groups}}
+			{{#title}}
+				<h3 class="menu-header">{{title}}</h3>
+			{{/title}}
+			{{#prefixes}}
+				<div class="menu-row">
+					<a class="menuPrefix {{css_class}}"
+						data-prefix-id="{{prefix_id}}"
+						data-prefix-class="{{css_class}}"
+						role="option">{{title}}</a>
+				</div>
+			{{/prefixes}}
+			<hr class="menu-separator" />
+		{{/groups}}
+		<div class="menu-row">
+			<a class="menuPrefix menuPrefix--none"
+				data-prefix-id="0"
+				data-prefix-class=""
+				role="option">(Không có tiền tố)</a>
+		</div>
+	</script>
+
+							</div>
+						</div>
+					</div>
+				</div>
+				
+	
+
+	
+			<select name="prefix_id" class="js-prefixSelect u-noJsOnly input" title="Tiền tố">
+				<option value="0" selected="selected">(Không có tiền tố)</option>
+<option value="18" data-prefix-class="label label--gray">TQ</option>
+<option value="8" data-prefix-class="label label--green">HN</option>
+<option value="9" data-prefix-class="label label--red">SG</option>
+<option value="10" data-prefix-class="label label--royalBlue">ĐN</option>
+<option value="11" data-prefix-class="label label--orange">khác</option>
+
+			</select>
+		
+
+
+			</div>
+			
+	
+		<textarea rows="1" name="title"
+			data-xf-init="textarea-handler suggested-threads" data-single-line="true"
+			class="input js-titleInput "
+			autocomplete="off"
+			 maxlength="150" placeholder="Tiêu đề chủ đề" title="Đăng chủ đề mới trong diễn đàn này" data-search-url="/f/may-tinh-de-ban.68/find-suggested-threads"></textarea>
+	
+
+		</div>
+		
+			<div class="js-prefixHelp"></div>
+		
+		<noscript>
+			<div class="inputGroup">
+				
+	
+
+	
+			<select name="prefix_id" class="js-prefixSelect u-noJsOnly input" title="Tiền tố">
+				<option value="0" selected="selected">(Không có tiền tố)</option>
+<option value="18" data-prefix-class="label label--gray">TQ</option>
+<option value="8" data-prefix-class="label label--green">HN</option>
+<option value="9" data-prefix-class="label label--red">SG</option>
+<option value="10" data-prefix-class="label label--royalBlue">ĐN</option>
+<option value="11" data-prefix-class="label label--orange">khác</option>
+
+			</select>
+		
+
+
+				<span class="inputGroup-splitter"></span>
+				
+	
+		<textarea rows="1" name="title"
+			data-xf-init="textarea-handler suggested-threads" data-single-line="true"
+			class="input js-titleInput "
+			autocomplete="off"
+			 maxlength="150" placeholder="Tiêu đề chủ đề" title="Đăng chủ đề mới trong diễn đàn này" data-search-url="/f/may-tinh-de-ban.68/find-suggested-threads"></textarea>
+	
+
+			</div>
+		</noscript>
+	</div>
+
+
+
+
+
+
+					 
+
+
+	
+	
+	
+
+	<div class="js-suggestedThreadContainer" style="display: none;"></div>
+
+
+				
+				</dd>
+			</dl>
+		
+
+				<div class="js-quickThreadFields inserter-container is-hidden"></div>
+			</div>
+		
+
+		
+				
+			</form>
+		
+	
+
+
+
+					
+
+	
+
+		
+			
+		
+
+		
+	
+
+
+						
+							<div class="structItemContainer-group structItemContainer-group--sticky">
+								
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1206730" data-author="vtalinh">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/vtalinh.268/" class="avatar avatar--s" data-user-id="268" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/0/268.jpg?1583723339" srcset="https://data.voz.vn/avatars/m/0/268.jpg?1583723339 2x" alt="vtalinh" class="avatar-u268-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+				<ul class="structItem-statuses">
+				
+				
+					
+					
+					
+					
+					
+
+					
+						
+							<li>
+								<i class="structItem-status structItem-status--sticky" aria-hidden="true" title="Ghim"></i>
+								<span class="u-srOnly">Ghim</span>
+							</li>
+						
+					
+
+					
+						
+					
+
+					
+					
+
+					
+					
+						
+							
+						
+					
+				
+				
+				</ul>
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/cong-ty-nhat-thanh-ly-cac-loai-mini-pc-laptop-linh-kien.1206730/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/cong-ty-nhat-thanh-ly-cac-loai-mini-pc-laptop-linh-kien.1206730/preview"
+					>
+					Công ty Nhật thanh lý các loại Mini PC, Laptop, linh kiện
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/vtalinh.268/" class="username " dir="auto" data-user-id="268" data-xf-init="member-tooltip"><span class="username--staff username--moderator username--admin">vtalinh</span></a></li>
+						<li class="structItem-startDate"><a href="/t/cong-ty-nhat-thanh-ly-cac-loai-mini-pc-laptop-linh-kien.1206730/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-02-08T11:12:50+0700" data-timestamp="1770523970" data-date="8/2/26" data-time="11:12" data-short="8/2" title="8/2/26 lúc 11:12">8/2/26</time></a></li>
+						
+					</ul>
+
+					
+						<span class="structItem-pageJump">
+						
+							<a href="/t/cong-ty-nhat-thanh-ly-cac-loai-mini-pc-laptop-linh-kien.1206730/page-18">18</a>
+						
+							<a href="/t/cong-ty-nhat-thanh-ly-cac-loai-mini-pc-laptop-linh-kien.1206730/page-19">19</a>
+						
+							<a href="/t/cong-ty-nhat-thanh-ly-cac-loai-mini-pc-laptop-linh-kien.1206730/page-20">20</a>
+						
+						</span>
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 10">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>392</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>67K</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/cong-ty-nhat-thanh-ly-cac-loai-mini-pc-laptop-linh-kien.1206730/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T09:26:38+0700" data-timestamp="1797128798" data-date="13/12/26" data-time="09:26" data-short="11 giờ" title="13/12/26 lúc 09:26">Hôm nay lúc 09:26</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/nam502.1753463/" class="username " dir="auto" data-user-id="1753463" data-xf-init="member-tooltip">nam502</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/nam502.1753463/" class="avatar avatar--xxs" data-user-id="1753463" data-xf-init="member-tooltip">
+			<img src="https://gravatar.com/avatar/3eb1460c6f9ff1f235f145e16c28a8599151cb2afb1a771f03cace778f432e18?s=48"  alt="nam502" class="avatar-u1753463-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix18 js-inlineModContainer js-threadListItem-1093503" data-author="woku.shop">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/woku-shop.2107744/" class="avatar avatar--s" data-user-id="2107744" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/2107/2107744.jpg?1745417509" srcset="https://data.voz.vn/avatars/m/2107/2107744.jpg?1745417509 2x" alt="woku.shop" class="avatar-u2107744-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+				<ul class="structItem-statuses">
+				
+				
+					
+					
+					
+					
+					
+
+					
+						
+							<li>
+								<i class="structItem-status structItem-status--sticky" aria-hidden="true" title="Ghim"></i>
+								<span class="u-srOnly">Ghim</span>
+							</li>
+						
+					
+
+					
+						
+					
+
+					
+					
+
+					
+					
+						
+							
+						
+					
+				
+				
+				</ul>
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=18" class="labelLink" rel="nofollow"><span class="label label--gray" dir="auto">TQ</span></a>
+					
+				
+				<a href="/t/ho-tro-mua-key-account-premium-lap-trinh-hoc-tap-giai-tri-cong-viec-chat-luong-gia-re-by-woku-shop.1093503/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/ho-tro-mua-key-account-premium-lap-trinh-hoc-tap-giai-tri-cong-viec-chat-luong-gia-re-by-woku-shop.1093503/preview"
+					>
+					Hỗ trợ mua Key, Account Premium: Lập trình, Học tập, Giải trí, Công việc... chất lượng giá rẻ by Woku Shop
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/woku-shop.2107744/" class="username " dir="auto" data-user-id="2107744" data-xf-init="member-tooltip">woku.shop</a></li>
+						<li class="structItem-startDate"><a href="/t/ho-tro-mua-key-account-premium-lap-trinh-hoc-tap-giai-tri-cong-viec-chat-luong-gia-re-by-woku-shop.1093503/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2025-04-23T18:43:03+0700" data-timestamp="1745408583" data-date="23/4/25" data-time="18:43" data-short="4/25" title="23/4/25 lúc 18:43">23/4/25</time></a></li>
+						
+					</ul>
+
+					
+						<span class="structItem-pageJump">
+						
+							<a href="/t/ho-tro-mua-key-account-premium-lap-trinh-hoc-tap-giai-tri-cong-viec-chat-luong-gia-re-by-woku-shop.1093503/page-34">34</a>
+						
+							<a href="/t/ho-tro-mua-key-account-premium-lap-trinh-hoc-tap-giai-tri-cong-viec-chat-luong-gia-re-by-woku-shop.1093503/page-35">35</a>
+						
+							<a href="/t/ho-tro-mua-key-account-premium-lap-trinh-hoc-tap-giai-tri-cong-viec-chat-luong-gia-re-by-woku-shop.1093503/page-36">36</a>
+						
+						</span>
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 26">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>719</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>85K</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/ho-tro-mua-key-account-premium-lap-trinh-hoc-tap-giai-tri-cong-viec-chat-luong-gia-re-by-woku-shop.1093503/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-10T19:56:03+0700" data-timestamp="1796907363" data-date="10/12/26" data-time="19:56" data-short="3 ngày" title="10/12/26 lúc 19:56">Thứ Năm lúc 19:56</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/momo-singer.1838625/" class="username " dir="auto" data-user-id="1838625" data-xf-init="member-tooltip">MOMO Singer</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/momo-singer.1838625/" class="avatar avatar--xxs" data-user-id="1838625" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1838/1838625.jpg?1665988447"  alt="MOMO Singer" class="avatar-u1838625-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix18 js-inlineModContainer js-threadListItem-1291801" data-author="numb_lp">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/numb_lp.4302/" class="avatar avatar--s" data-user-id="4302" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/4/4302.jpg?1792765213" srcset="https://data.voz.vn/avatars/m/4/4302.jpg?1792765213 2x" alt="numb_lp" class="avatar-u4302-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+				<ul class="structItem-statuses">
+				
+				
+					
+					
+					
+					
+					
+
+					
+						
+							<li>
+								<i class="structItem-status structItem-status--sticky" aria-hidden="true" title="Ghim"></i>
+								<span class="u-srOnly">Ghim</span>
+							</li>
+						
+					
+
+					
+						
+					
+
+					
+					
+
+					
+					
+						
+							
+						
+					
+				
+				
+				</ul>
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=18" class="labelLink" rel="nofollow"><span class="label label--gray" dir="auto">TQ</span></a>
+					
+				
+				<a href="/t/nava-store-update-08-12-mini-pc-ai-workstation-egpu-chinh-hang-gia-dac-quyen-vozer-asus-nuc-gold-partner-aoostar-minisforum.1291801/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/nava-store-update-08-12-mini-pc-ai-workstation-egpu-chinh-hang-gia-dac-quyen-vozer-asus-nuc-gold-partner-aoostar-minisforum.1291801/preview"
+					>
+					[Nava Store] Update 08/12 Mini PC, AI Workstation, eGPU chính hãng - Giá Đặc Quyền VOZer (ASUS NUC Gold Partner, AooStar, Minisforum...)
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/numb_lp.4302/" class="username " dir="auto" data-user-id="4302" data-xf-init="member-tooltip">numb_lp</a></li>
+						<li class="structItem-startDate"><a href="/t/nava-store-update-08-12-mini-pc-ai-workstation-egpu-chinh-hang-gia-dac-quyen-vozer-asus-nuc-gold-partner-aoostar-minisforum.1291801/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-10-25T12:44:17+0700" data-timestamp="1792907057" data-date="25/10/26" data-time="12:44" data-short="25/10" title="25/10/26 lúc 12:44">25/10/26</time></a></li>
+						
+					</ul>
+
+					
+						<span class="structItem-pageJump">
+						
+							<a href="/t/nava-store-update-08-12-mini-pc-ai-workstation-egpu-chinh-hang-gia-dac-quyen-vozer-asus-nuc-gold-partner-aoostar-minisforum.1291801/page-2">2</a>
+						
+						</span>
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 1">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>36</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>7K</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/nava-store-update-08-12-mini-pc-ai-workstation-egpu-chinh-hang-gia-dac-quyen-vozer-asus-nuc-gold-partner-aoostar-minisforum.1291801/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-10T14:58:34+0700" data-timestamp="1796889514" data-date="10/12/26" data-time="14:58" data-short="3 ngày" title="10/12/26 lúc 14:58">Thứ Năm lúc 14:58</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/numb_lp.4302/" class="username " dir="auto" data-user-id="4302" data-xf-init="member-tooltip">numb_lp</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/numb_lp.4302/" class="avatar avatar--xxs" data-user-id="4302" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/4/4302.jpg?1792765213"  alt="numb_lp" class="avatar-u4302-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix11 js-inlineModContainer js-threadListItem-420625" data-author="WANWULIN">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/wanwulin.35931/" class="avatar avatar--s" data-user-id="35931" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/35/35931.jpg?1623233051" srcset="https://data.voz.vn/avatars/m/35/35931.jpg?1623233051 2x" alt="WANWULIN" class="avatar-u35931-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+				<ul class="structItem-statuses">
+				
+				
+					
+					
+					
+					
+					
+						<li>
+							<i class="structItem-status structItem-status--locked" aria-hidden="true" title="Đã khóa"></i>
+							<span class="u-srOnly">Đã khóa</span>
+						</li>
+					
+
+					
+						
+							<li>
+								<i class="structItem-status structItem-status--sticky" aria-hidden="true" title="Ghim"></i>
+								<span class="u-srOnly">Ghim</span>
+							</li>
+						
+					
+
+					
+						
+					
+
+					
+					
+
+					
+					
+						
+							
+						
+					
+				
+				
+				</ul>
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=11" class="labelLink" rel="nofollow"><span class="label label--orange" dir="auto">khác</span></a>
+					
+				
+				<a href="/t/noi-quy-khu-thuong-mai-cap-nhat-08-2024.420625/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/noi-quy-khu-thuong-mai-cap-nhat-08-2024.420625/preview"
+					>
+					Nội quy Khu thương mại [cập nhật 08/2024]
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/wanwulin.35931/" class="username " dir="auto" data-user-id="35931" data-xf-init="member-tooltip"><span class="username--staff username--moderator">WANWULIN</span></a></li>
+						<li class="structItem-startDate"><a href="/t/noi-quy-khu-thuong-mai-cap-nhat-08-2024.420625/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2021-10-29T09:40:17+0700" data-timestamp="1635475217" data-date="29/10/21" data-time="09:40" data-short="10/21" title="29/10/21 lúc 09:40">29/10/21</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 14">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>1</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>25K</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/noi-quy-khu-thuong-mai-cap-nhat-08-2024.420625/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2024-08-01T14:16:11+0700" data-timestamp="1722496571" data-date="1/8/24" data-time="14:16" data-short="8/24" title="1/8/24 lúc 14:16">1/8/24</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/vtalinh.268/" class="username " dir="auto" data-user-id="268" data-xf-init="member-tooltip"><span class="username--staff username--moderator username--admin">vtalinh</span></a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/vtalinh.268/" class="avatar avatar--xxs" data-user-id="268" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/0/268.jpg?1583723339"  alt="vtalinh" class="avatar-u268-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+							</div>
+
+							
+
+	
+
+		
+			
+		
+
+		
+	
+
+						
+
+						<div class="structItemContainer-group js-threadList">
+							
+								
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix8 js-inlineModContainer js-threadListItem-1308907" data-author="[gadibo]">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/gadibo.984987/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="984987" data-xf-init="member-tooltip" style="background-color: #6666cc; color: #ececf9">
+			<span class="avatar-u984987-s" role="img" aria-label="[gadibo]">G</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=8" class="labelLink" rel="nofollow"><span class="label label--green" dir="auto">HN</span></a>
+					
+				
+				<a href="/t/don-nha-don-tet-dan-r5-5600-the-nho.1308907/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/don-nha-don-tet-dan-r5-5600-the-nho.1308907/preview"
+					>
+					Dọn nhà đón tết, dàn R5 5600, thẻ nhớ,....
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/gadibo.984987/" class="username " dir="auto" data-user-id="984987" data-xf-init="member-tooltip">[gadibo]</a></li>
+						<li class="structItem-startDate"><a href="/t/don-nha-don-tet-dan-r5-5600-the-nho.1308907/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-13T20:46:02+0700" data-timestamp="1797169562" data-date="13/12/26" data-time="20:46" data-short="2 phút" title="13/12/26 lúc 20:46">2 phút trước</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>0</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>1</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/don-nha-don-tet-dan-r5-5600-the-nho.1308907/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T20:46:02+0700" data-timestamp="1797169562" data-date="13/12/26" data-time="20:46" data-short="2 phút" title="13/12/26 lúc 20:46">2 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/gadibo.984987/" class="username " dir="auto" data-user-id="984987" data-xf-init="member-tooltip">[gadibo]</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/gadibo.984987/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="984987" data-xf-init="member-tooltip" style="background-color: #6666cc; color: #ececf9">
+			<span class="avatar-u984987-s" role="img" aria-label="[gadibo]">G</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix8 js-inlineModContainer js-threadListItem-1307171" data-author="Dezato">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/dezato.1807691/" class="avatar avatar--s" data-user-id="1807691" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1807/1807691.jpg?1779347160" srcset="https://data.voz.vn/avatars/m/1807/1807691.jpg?1779347160 2x" alt="Dezato" class="avatar-u1807691-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=8" class="labelLink" rel="nofollow"><span class="label label--green" dir="auto">HN</span></a>
+					
+				
+				<a href="/t/don-kho-main-chip-amd.1307171/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/don-kho-main-chip-amd.1307171/preview"
+					>
+					Dọn kho main chip amd
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/dezato.1807691/" class="username " dir="auto" data-user-id="1807691" data-xf-init="member-tooltip">Dezato</a></li>
+						<li class="structItem-startDate"><a href="/t/don-kho-main-chip-amd.1307171/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-09T14:59:38+0700" data-timestamp="1796803178" data-date="9/12/26" data-time="14:59" data-short="4 ngày" title="9/12/26 lúc 14:59">Thứ Tư lúc 14:59</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>4</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>382</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/don-kho-main-chip-amd.1307171/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T20:39:25+0700" data-timestamp="1797169165" data-date="13/12/26" data-time="20:39" data-short="9 phút" title="13/12/26 lúc 20:39">9 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/dezato.1807691/" class="username " dir="auto" data-user-id="1807691" data-xf-init="member-tooltip">Dezato</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/dezato.1807691/" class="avatar avatar--xxs" data-user-id="1807691" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1807/1807691.jpg?1779347160"  alt="Dezato" class="avatar-u1807691-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix8 js-inlineModContainer js-threadListItem-1306209" data-author="Sora1102">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/sora1102.113472/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="113472" data-xf-init="member-tooltip" style="background-color: #521452; color: #d147d1">
+			<span class="avatar-u113472-s" role="img" aria-label="Sora1102">S</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=8" class="labelLink" rel="nofollow"><span class="label label--green" dir="auto">HN</span></a>
+					
+				
+				<a href="/t/tim-keo-trade-9060xt-16gb-05-29-5060ti-16g-5070.1306209/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/tim-keo-trade-9060xt-16gb-05-29-5060ti-16g-5070.1306209/preview"
+					>
+					Tìm kèo trade 9060xt 16GB 05/29  5060ti 16G  5070
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/sora1102.113472/" class="username " dir="auto" data-user-id="113472" data-xf-init="member-tooltip">Sora1102</a></li>
+						<li class="structItem-startDate"><a href="/t/tim-keo-trade-9060xt-16gb-05-29-5060ti-16g-5070.1306209/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-07T13:04:15+0700" data-timestamp="1796623455" data-date="7/12/26" data-time="13:04" data-short="6 ngày" title="7/12/26 lúc 13:04">Thứ Hai lúc 13:04</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>4</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>199</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/tim-keo-trade-9060xt-16gb-05-29-5060ti-16g-5070.1306209/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T20:31:52+0700" data-timestamp="1797168712" data-date="13/12/26" data-time="20:31" data-short="17 phút" title="13/12/26 lúc 20:31">17 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/adaptation.1184100/" class="username " dir="auto" data-user-id="1184100" data-xf-init="member-tooltip">Adaptation</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/adaptation.1184100/" class="avatar avatar--xxs" data-user-id="1184100" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1184/1184100.jpg?1616307059"  alt="Adaptation" class="avatar-u1184100-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1298435" data-author="Adaptation">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/adaptation.1184100/" class="avatar avatar--s" data-user-id="1184100" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1184/1184100.jpg?1616307059" srcset="https://data.voz.vn/avatars/m/1184/1184100.jpg?1616307059 2x" alt="Adaptation" class="avatar-u1184100-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/tim-mua-combo-amd.1298435/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/tim-mua-combo-amd.1298435/preview"
+					>
+					Tìm mua combo AMD
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/adaptation.1184100/" class="username " dir="auto" data-user-id="1184100" data-xf-init="member-tooltip">Adaptation</a></li>
+						<li class="structItem-startDate"><a href="/t/tim-mua-combo-amd.1298435/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-11-14T17:08:42+0700" data-timestamp="1794650922" data-date="14/11/26" data-time="17:08" data-short="29 ngày" title="14/11/26 lúc 17:08">14/11/26</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>16</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>827</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/tim-mua-combo-amd.1298435/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T20:28:35+0700" data-timestamp="1797168515" data-date="13/12/26" data-time="20:28" data-short="20 phút" title="13/12/26 lúc 20:28">20 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/adaptation.1184100/" class="username " dir="auto" data-user-id="1184100" data-xf-init="member-tooltip">Adaptation</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/adaptation.1184100/" class="avatar avatar--xxs" data-user-id="1184100" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1184/1184100.jpg?1616307059"  alt="Adaptation" class="avatar-u1184100-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1290093" data-author="_blackknight_">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/_blackknight_.6731/" class="avatar avatar--s" data-user-id="6731" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/6/6731.jpg?1661482433" srcset="https://data.voz.vn/avatars/m/6/6731.jpg?1661482433 2x" alt="_blackknight_" class="avatar-u6731-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/tly-thung-gaming-ngon-gia-beo.1290093/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/tly-thung-gaming-ngon-gia-beo.1290093/preview"
+					>
+					Tlý thùng gaming ngon giá bèo
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/_blackknight_.6731/" class="username " dir="auto" data-user-id="6731" data-xf-init="member-tooltip">_blackknight_</a></li>
+						<li class="structItem-startDate"><a href="/t/tly-thung-gaming-ngon-gia-beo.1290093/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-10-19T15:33:30+0700" data-timestamp="1792398810" data-date="19/10/26" data-time="15:33" data-short="19/10" title="19/10/26 lúc 15:33">19/10/26</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>10</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>862</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/tly-thung-gaming-ngon-gia-beo.1290093/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T20:26:28+0700" data-timestamp="1797168388" data-date="13/12/26" data-time="20:26" data-short="22 phút" title="13/12/26 lúc 20:26">22 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/_blackknight_.6731/" class="username " dir="auto" data-user-id="6731" data-xf-init="member-tooltip">_blackknight_</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/_blackknight_.6731/" class="avatar avatar--xxs" data-user-id="6731" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/6/6731.jpg?1661482433"  alt="_blackknight_" class="avatar-u6731-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix8 js-inlineModContainer js-threadListItem-1308902" data-author="royalspectre">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/royalspectre.1567906/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="1567906" data-xf-init="member-tooltip" style="background-color: #339966; color: #06130d">
+			<span class="avatar-u1567906-s" role="img" aria-label="royalspectre">R</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=8" class="labelLink" rel="nofollow"><span class="label label--green" dir="auto">HN</span></a>
+					
+				
+				<a href="/t/chuot-gaming-zowie-vgn-steelseries-logi.1308902/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/chuot-gaming-zowie-vgn-steelseries-logi.1308902/preview"
+					>
+					Chuột gaming Zowie, VGN, Steelseries, Logi
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/royalspectre.1567906/" class="username " dir="auto" data-user-id="1567906" data-xf-init="member-tooltip">royalspectre</a></li>
+						<li class="structItem-startDate"><a href="/t/chuot-gaming-zowie-vgn-steelseries-logi.1308902/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-13T20:22:20+0700" data-timestamp="1797168140" data-date="13/12/26" data-time="20:22" data-short="26 phút" title="13/12/26 lúc 20:22">26 phút trước</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>0</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>25</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/chuot-gaming-zowie-vgn-steelseries-logi.1308902/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T20:22:20+0700" data-timestamp="1797168140" data-date="13/12/26" data-time="20:22" data-short="26 phút" title="13/12/26 lúc 20:22">26 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/royalspectre.1567906/" class="username " dir="auto" data-user-id="1567906" data-xf-init="member-tooltip">royalspectre</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/royalspectre.1567906/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="1567906" data-xf-init="member-tooltip" style="background-color: #339966; color: #06130d">
+			<span class="avatar-u1567906-s" role="img" aria-label="royalspectre">R</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix8 js-inlineModContainer js-threadListItem-1308364" data-author="sadboi99">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/sadboi99.1871275/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="1871275" data-xf-init="member-tooltip" style="background-color: #cc9933; color: #3d2d0f">
+			<span class="avatar-u1871275-s" role="img" aria-label="sadboi99">S</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=8" class="labelLink" rel="nofollow"><span class="label label--green" dir="auto">HN</span></a>
+					
+				
+				<a href="/t/don-nha-don-tet-thap-cam.1308364/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/don-nha-don-tet-thap-cam.1308364/preview"
+					>
+					Dọn nhà đón tết thập cẩm
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/sadboi99.1871275/" class="username " dir="auto" data-user-id="1871275" data-xf-init="member-tooltip">sadboi99</a></li>
+						<li class="structItem-startDate"><a href="/t/don-nha-don-tet-thap-cam.1308364/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-12T11:15:25+0700" data-timestamp="1797048925" data-date="12/12/26" data-time="11:15" data-short="1 ngày" title="12/12/26 lúc 11:15">Hôm qua lúc 11:15</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>1</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>231</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/don-nha-don-tet-thap-cam.1308364/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T20:18:18+0700" data-timestamp="1797167898" data-date="13/12/26" data-time="20:18" data-short="30 phút" title="13/12/26 lúc 20:18">30 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/sadboi99.1871275/" class="username " dir="auto" data-user-id="1871275" data-xf-init="member-tooltip">sadboi99</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/sadboi99.1871275/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="1871275" data-xf-init="member-tooltip" style="background-color: #cc9933; color: #3d2d0f">
+			<span class="avatar-u1871275-s" role="img" aria-label="sadboi99">S</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix11 js-inlineModContainer js-threadListItem-1303701" data-author="Sinhvien153">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/sinhvien153.2246135/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="2246135" data-xf-init="member-tooltip" style="background-color: #cc6633; color: #3d1f0f">
+			<span class="avatar-u2246135-s" role="img" aria-label="Sinhvien153">S</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=11" class="labelLink" rel="nofollow"><span class="label label--orange" dir="auto">khác</span></a>
+					
+				
+				<a href="/t/ban-ram-d5.1303701/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/ban-ram-d5.1303701/preview"
+					>
+					Bán ram d5
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/sinhvien153.2246135/" class="username " dir="auto" data-user-id="2246135" data-xf-init="member-tooltip">Sinhvien153</a></li>
+						<li class="structItem-startDate"><a href="/t/ban-ram-d5.1303701/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-11-30T16:35:52+0700" data-timestamp="1796031352" data-date="30/11/26" data-time="16:35" data-short="13 ngày" title="30/11/26 lúc 16:35">30/11/26</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>5</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>219</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/ban-ram-d5.1303701/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T20:10:01+0700" data-timestamp="1797167401" data-date="13/12/26" data-time="20:10" data-short="38 phút" title="13/12/26 lúc 20:10">38 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/sinhvien153.2246135/" class="username " dir="auto" data-user-id="2246135" data-xf-init="member-tooltip">Sinhvien153</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/sinhvien153.2246135/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="2246135" data-xf-init="member-tooltip" style="background-color: #cc6633; color: #3d1f0f">
+			<span class="avatar-u2246135-s" role="img" aria-label="Sinhvien153">S</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+	<div class="structItem structItem--thread samUnitWrapper">
+		
+			 <div class="voz-adSlot voz-adSlot--inList"> <a class="voz-adSlot-backup voz-adSlot-backup--raw" href="#" target="_blank" rel="noopener"> <div style="box-sizing:border-box;width:100%;max-width:970px;height:100%;margin:0 auto;display:flex;align-items:center;justify-content:center;background:rgba(127,127,127,.12);border:1px dashed rgba(127,127,127,.55);border-radius:4px;color:inherit;font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.02em;text-align:center;">AD &middot; in-list</div> </a> <pubtag class="adsbypubpower" data-ad-slot="pw_51019"></pubtag> </div> <script>window.powerTag = window.powerTag || {}; (powerTag.Init = powerTag.Init || []).push(function () { powerAPITag.display("pw_51019") })</script> 
+		
+	</div>
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix8 js-inlineModContainer js-threadListItem-1308304" data-author="royalspectre">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/royalspectre.1567906/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="1567906" data-xf-init="member-tooltip" style="background-color: #339966; color: #06130d">
+			<span class="avatar-u1567906-s" role="img" aria-label="royalspectre">R</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=8" class="labelLink" rel="nofollow"><span class="label label--green" dir="auto">HN</span></a>
+					
+				
+				<a href="/t/ban-phim-khong-day-logitech-k380-va-mk235.1308304/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/ban-phim-khong-day-logitech-k380-va-mk235.1308304/preview"
+					>
+					Bàn phím không dây Logitech K380 và MK235
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/royalspectre.1567906/" class="username " dir="auto" data-user-id="1567906" data-xf-init="member-tooltip">royalspectre</a></li>
+						<li class="structItem-startDate"><a href="/t/ban-phim-khong-day-logitech-k380-va-mk235.1308304/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-12T09:00:24+0700" data-timestamp="1797040824" data-date="12/12/26" data-time="09:00" data-short="1 ngày" title="12/12/26 lúc 09:00">Hôm qua lúc 09:00</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 1">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>7</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>165</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/ban-phim-khong-day-logitech-k380-va-mk235.1308304/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T20:02:40+0700" data-timestamp="1797166960" data-date="13/12/26" data-time="20:02" data-short="46 phút" title="13/12/26 lúc 20:02">46 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/royalspectre.1567906/" class="username " dir="auto" data-user-id="1567906" data-xf-init="member-tooltip">royalspectre</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/royalspectre.1567906/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="1567906" data-xf-init="member-tooltip" style="background-color: #339966; color: #06130d">
+			<span class="avatar-u1567906-s" role="img" aria-label="royalspectre">R</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix11 js-inlineModContainer js-threadListItem-1308833" data-author="lightinrain">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/lightinrain.923311/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="923311" data-xf-init="member-tooltip" style="background-color: #9933cc; color: #e0c2f0">
+			<span class="avatar-u923311-s" role="img" aria-label="lightinrain">L</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=11" class="labelLink" rel="nofollow"><span class="label label--orange" dir="auto">khác</span></a>
+					
+				
+				<a href="/t/quynhon-bo-may-i5-12400-man-lg-27-ips-con-bh-12-2027.1308833/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/quynhon-bo-may-i5-12400-man-lg-27-ips-con-bh-12-2027.1308833/preview"
+					>
+					QuyNhon Bộ máy i5 12400 Màn LG 27&quot; IPS còn BH 12/2027
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/lightinrain.923311/" class="username " dir="auto" data-user-id="923311" data-xf-init="member-tooltip">lightinrain</a></li>
+						<li class="structItem-startDate"><a href="/t/quynhon-bo-may-i5-12400-man-lg-27-ips-con-bh-12-2027.1308833/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-13T15:52:04+0700" data-timestamp="1797151924" data-date="13/12/26" data-time="15:52" data-short="4 giờ" title="13/12/26 lúc 15:52">Hôm nay lúc 15:52</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>2</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>57</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/quynhon-bo-may-i5-12400-man-lg-27-ips-con-bh-12-2027.1308833/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:56:14+0700" data-timestamp="1797166574" data-date="13/12/26" data-time="19:56" data-short="52 phút" title="13/12/26 lúc 19:56">52 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/lightinrain.923311/" class="username " dir="auto" data-user-id="923311" data-xf-init="member-tooltip">lightinrain</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/lightinrain.923311/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="923311" data-xf-init="member-tooltip" style="background-color: #9933cc; color: #e0c2f0">
+			<span class="avatar-u923311-s" role="img" aria-label="lightinrain">L</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1285686" data-author="BooBoo">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/booboo.2310/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="2310" data-xf-init="member-tooltip" style="background-color: #663366; color: #c388c3">
+			<span class="avatar-u2310-s" role="img" aria-label="BooBoo">B</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/ban-du-thu-linh-kien-may-tinh.1285686/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/ban-du-thu-linh-kien-may-tinh.1285686/preview"
+					>
+					Bán đủ thứ linh kiện máy tính
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/booboo.2310/" class="username " dir="auto" data-user-id="2310" data-xf-init="member-tooltip">BooBoo</a></li>
+						<li class="structItem-startDate"><a href="/t/ban-du-thu-linh-kien-may-tinh.1285686/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-10-05T10:18:39+0700" data-timestamp="1791170319" data-date="5/10/26" data-time="10:18" data-short="5/10" title="5/10/26 lúc 10:18">5/10/26</time></a></li>
+						
+					</ul>
+
+					
+						<span class="structItem-pageJump">
+						
+							<a href="/t/ban-du-thu-linh-kien-may-tinh.1285686/page-2">2</a>
+						
+						</span>
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 1">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>28</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>3K</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/ban-du-thu-linh-kien-may-tinh.1285686/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:54:24+0700" data-timestamp="1797166464" data-date="13/12/26" data-time="19:54" data-short="54 phút" title="13/12/26 lúc 19:54">54 phút trước</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/booboo.2310/" class="username " dir="auto" data-user-id="2310" data-xf-init="member-tooltip">BooBoo</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/booboo.2310/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="2310" data-xf-init="member-tooltip" style="background-color: #663366; color: #c388c3">
+			<span class="avatar-u2310-s" role="img" aria-label="BooBoo">B</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1304674" data-author="hmd2020">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/hmd2020.2036998/" class="avatar avatar--s" data-user-id="2036998" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/2036/2036998.jpg?1725283746" srcset="https://data.voz.vn/avatars/m/2036/2036998.jpg?1725283746 2x" alt="hmd2020" class="avatar-u2036998-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/may-mini-aio-dell-hp.1304674/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/may-mini-aio-dell-hp.1304674/preview"
+					>
+					Máy mini  AIO Dell HP
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/hmd2020.2036998/" class="username " dir="auto" data-user-id="2036998" data-xf-init="member-tooltip">hmd2020</a></li>
+						<li class="structItem-startDate"><a href="/t/may-mini-aio-dell-hp.1304674/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-03T10:44:43+0700" data-timestamp="1796269483" data-date="3/12/26" data-time="10:44" data-short="10 ngày" title="3/12/26 lúc 10:44">3/12/26</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>5</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>489</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/may-mini-aio-dell-hp.1304674/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:48:53+0700" data-timestamp="1797166133" data-date="13/12/26" data-time="19:48" data-short="1 giờ" title="13/12/26 lúc 19:48">Hôm nay lúc 19:48</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/hmd2020.2036998/" class="username " dir="auto" data-user-id="2036998" data-xf-init="member-tooltip">hmd2020</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/hmd2020.2036998/" class="avatar avatar--xxs" data-user-id="2036998" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/2036/2036998.jpg?1725283746"  alt="hmd2020" class="avatar-u2036998-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1304289" data-author="hmd2020">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/hmd2020.2036998/" class="avatar avatar--s" data-user-id="2036998" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/2036/2036998.jpg?1725283746" srcset="https://data.voz.vn/avatars/m/2036/2036998.jpg?1725283746 2x" alt="hmd2020" class="avatar-u2036998-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/thung-i7-11700-i5-9400f-can-ban.1304289/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/thung-i7-11700-i5-9400f-can-ban.1304289/preview"
+					>
+					Thùng i7-11700  I5-9400f cần bán
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/hmd2020.2036998/" class="username " dir="auto" data-user-id="2036998" data-xf-init="member-tooltip">hmd2020</a></li>
+						<li class="structItem-startDate"><a href="/t/thung-i7-11700-i5-9400f-can-ban.1304289/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-02T10:48:32+0700" data-timestamp="1796183312" data-date="2/12/26" data-time="10:48" data-short="11 ngày" title="2/12/26 lúc 10:48">2/12/26</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>1</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>472</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/thung-i7-11700-i5-9400f-can-ban.1304289/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:48:26+0700" data-timestamp="1797166106" data-date="13/12/26" data-time="19:48" data-short="1 giờ" title="13/12/26 lúc 19:48">Hôm nay lúc 19:48</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/hmd2020.2036998/" class="username " dir="auto" data-user-id="2036998" data-xf-init="member-tooltip">hmd2020</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/hmd2020.2036998/" class="avatar avatar--xxs" data-user-id="2036998" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/2036/2036998.jpg?1725283746"  alt="hmd2020" class="avatar-u2036998-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1303403" data-author="hmd2020">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/hmd2020.2036998/" class="avatar avatar--s" data-user-id="2036998" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/2036/2036998.jpg?1725283746" srcset="https://data.voz.vn/avatars/m/2036/2036998.jpg?1725283746 2x" alt="hmd2020" class="avatar-u2036998-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/don-nha-mo-lkvt.1303403/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/don-nha-mo-lkvt.1303403/preview"
+					>
+					Dọn nhà mớ LKVT.
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/hmd2020.2036998/" class="username " dir="auto" data-user-id="2036998" data-xf-init="member-tooltip">hmd2020</a></li>
+						<li class="structItem-startDate"><a href="/t/don-nha-mo-lkvt.1303403/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-11-29T19:51:42+0700" data-timestamp="1795956702" data-date="29/11/26" data-time="19:51" data-short="14 ngày" title="29/11/26 lúc 19:51">29/11/26</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>5</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>738</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/don-nha-mo-lkvt.1303403/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:48:05+0700" data-timestamp="1797166085" data-date="13/12/26" data-time="19:48" data-short="1 giờ" title="13/12/26 lúc 19:48">Hôm nay lúc 19:48</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/hmd2020.2036998/" class="username " dir="auto" data-user-id="2036998" data-xf-init="member-tooltip">hmd2020</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/hmd2020.2036998/" class="avatar avatar--xxs" data-user-id="2036998" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/2036/2036998.jpg?1725283746"  alt="hmd2020" class="avatar-u2036998-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix8 js-inlineModContainer js-threadListItem-1308689" data-author="justsu">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/justsu.1866967/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="1866967" data-xf-init="member-tooltip" style="background-color: #9966cc; color: #402060">
+			<span class="avatar-u1866967-s" role="img" aria-label="justsu">J</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=8" class="labelLink" rel="nofollow"><span class="label label--green" dir="auto">HN</span></a>
+					
+				
+				<a href="/t/len-doi-em-ban-vga-3070ti.1308689/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/len-doi-em-ban-vga-3070ti.1308689/preview"
+					>
+					Lên đời em bán VGA 3070TI
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/justsu.1866967/" class="username " dir="auto" data-user-id="1866967" data-xf-init="member-tooltip">justsu</a></li>
+						<li class="structItem-startDate"><a href="/t/len-doi-em-ban-vga-3070ti.1308689/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-13T09:49:25+0700" data-timestamp="1797130165" data-date="13/12/26" data-time="09:49" data-short="10 giờ" title="13/12/26 lúc 09:49">Hôm nay lúc 09:49</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>4</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>189</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/len-doi-em-ban-vga-3070ti.1308689/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:43:23+0700" data-timestamp="1797165803" data-date="13/12/26" data-time="19:43" data-short="1 giờ" title="13/12/26 lúc 19:43">Hôm nay lúc 19:43</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/justsu.1866967/" class="username " dir="auto" data-user-id="1866967" data-xf-init="member-tooltip">justsu</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/justsu.1866967/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="1866967" data-xf-init="member-tooltip" style="background-color: #9966cc; color: #402060">
+			<span class="avatar-u1866967-s" role="img" aria-label="justsu">J</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1308170" data-author="SaigonTera">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/saigontera.2256405/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="2256405" data-xf-init="member-tooltip" style="background-color: #c2f0c2; color: #33cc33">
+			<span class="avatar-u2256405-s" role="img" aria-label="SaigonTera">S</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/ban-bo-luu-tru-120tb-5-hdd-wd-ultrastar-hc580-24tb-kem-box-orico-thunderbolt-5-bay.1308170/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/ban-bo-luu-tru-120tb-5-hdd-wd-ultrastar-hc580-24tb-kem-box-orico-thunderbolt-5-bay.1308170/preview"
+					>
+					Bán bộ lưu trữ 120TB: 5 HDD WD Ultrastar HC580 24TB kèm box ORICO Thunderbolt 5 bay
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/saigontera.2256405/" class="username " dir="auto" data-user-id="2256405" data-xf-init="member-tooltip">SaigonTera</a></li>
+						<li class="structItem-startDate"><a href="/t/ban-bo-luu-tru-120tb-5-hdd-wd-ultrastar-hc580-24tb-kem-box-orico-thunderbolt-5-bay.1308170/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-11T18:46:19+0700" data-timestamp="1796989579" data-date="11/12/26" data-time="18:46" data-short="2 ngày" title="11/12/26 lúc 18:46">Thứ Sáu lúc 18:46</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 1">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>4</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>182</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/ban-bo-luu-tru-120tb-5-hdd-wd-ultrastar-hc580-24tb-kem-box-orico-thunderbolt-5-bay.1308170/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:43:17+0700" data-timestamp="1797165797" data-date="13/12/26" data-time="19:43" data-short="1 giờ" title="13/12/26 lúc 19:43">Hôm nay lúc 19:43</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/saigontera.2256405/" class="username " dir="auto" data-user-id="2256405" data-xf-init="member-tooltip">SaigonTera</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/saigontera.2256405/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="2256405" data-xf-init="member-tooltip" style="background-color: #c2f0c2; color: #33cc33">
+			<span class="avatar-u2256405-s" role="img" aria-label="SaigonTera">S</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1294092" data-author="chip252">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/chip252.1272735/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="1272735" data-xf-init="member-tooltip" style="background-color: #7a1f3d; color: #db7094">
+			<span class="avatar-u1272735-s" role="img" aria-label="chip252">C</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/ban-ssd-va-hdd.1294092/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/ban-ssd-va-hdd.1294092/preview"
+					>
+					Bán SSD và HDD
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/chip252.1272735/" class="username " dir="auto" data-user-id="1272735" data-xf-init="member-tooltip">chip252</a></li>
+						<li class="structItem-startDate"><a href="/t/ban-ssd-va-hdd.1294092/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-11-01T11:59:32+0700" data-timestamp="1793509172" data-date="1/11/26" data-time="11:59" data-short="1/11" title="1/11/26 lúc 11:59">1/11/26</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>13</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>1K</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/ban-ssd-va-hdd.1294092/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:42:41+0700" data-timestamp="1797165761" data-date="13/12/26" data-time="19:42" data-short="1 giờ" title="13/12/26 lúc 19:42">Hôm nay lúc 19:42</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/chip252.1272735/" class="username " dir="auto" data-user-id="1272735" data-xf-init="member-tooltip">chip252</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/chip252.1272735/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="1272735" data-xf-init="member-tooltip" style="background-color: #7a1f3d; color: #db7094">
+			<span class="avatar-u1272735-s" role="img" aria-label="chip252">C</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix8 js-inlineModContainer js-threadListItem-1284046" data-author="chuotmay1">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/chuotmay1.1401608/" class="avatar avatar--s" data-user-id="1401608" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1401/1401608.jpg?1691043987" srcset="https://data.voz.vn/avatars/m/1401/1401608.jpg?1691043987 2x" alt="chuotmay1" class="avatar-u1401608-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=8" class="labelLink" rel="nofollow"><span class="label label--green" dir="auto">HN</span></a>
+					
+				
+				<a href="/t/nghi-cs2-ban-case-z490-i5-10400f.1284046/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/nghi-cs2-ban-case-z490-i5-10400f.1284046/preview"
+					>
+					Nghỉ CS2 bán case z490 i5 10400f
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/chuotmay1.1401608/" class="username " dir="auto" data-user-id="1401608" data-xf-init="member-tooltip">chuotmay1</a></li>
+						<li class="structItem-startDate"><a href="/t/nghi-cs2-ban-case-z490-i5-10400f.1284046/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-09-29T15:09:28+0700" data-timestamp="1790669368" data-date="29/9/26" data-time="15:09" data-short="29/9" title="29/9/26 lúc 15:09">29/9/26</time></a></li>
+						
+					</ul>
+
+					
+						<span class="structItem-pageJump">
+						
+							<a href="/t/nghi-cs2-ban-case-z490-i5-10400f.1284046/page-2">2</a>
+						
+						</span>
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>21</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>1K</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/nghi-cs2-ban-case-z490-i5-10400f.1284046/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:42:08+0700" data-timestamp="1797165728" data-date="13/12/26" data-time="19:42" data-short="1 giờ" title="13/12/26 lúc 19:42">Hôm nay lúc 19:42</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/ha_anh_tuan.1282849/" class="username " dir="auto" data-user-id="1282849" data-xf-init="member-tooltip">ha_anh_tuan</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/ha_anh_tuan.1282849/" class="avatar avatar--xxs" data-user-id="1282849" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1282/1282849.jpg?1689561075"  alt="ha_anh_tuan" class="avatar-u1282849-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix8 js-inlineModContainer js-threadListItem-1308845" data-author="Wave RSX 2012">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/wave-rsx-2012.1664593/" class="avatar avatar--s" data-user-id="1664593" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1664/1664593.jpg?1623888293" srcset="https://data.voz.vn/avatars/m/1664/1664593.jpg?1623888293 2x" alt="Wave RSX 2012" class="avatar-u1664593-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=8" class="labelLink" rel="nofollow"><span class="label label--green" dir="auto">HN</span></a>
+					
+				
+				<a href="/t/don-nha-minh-can-ban-bo-pc-amd-van-phong-b450-tomahawk-max-ryzen-3-3200g.1308845/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/don-nha-minh-can-ban-bo-pc-amd-van-phong-b450-tomahawk-max-ryzen-3-3200g.1308845/preview"
+					>
+					Dọn nhà mình cần bán bộ Pc AMD văn phòng B450 tomahawk max Ryzen 3 3200G
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/wave-rsx-2012.1664593/" class="username " dir="auto" data-user-id="1664593" data-xf-init="member-tooltip">Wave RSX 2012</a></li>
+						<li class="structItem-startDate"><a href="/t/don-nha-minh-can-ban-bo-pc-amd-van-phong-b450-tomahawk-max-ryzen-3-3200g.1308845/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-12-13T16:32:16+0700" data-timestamp="1797154336" data-date="13/12/26" data-time="16:32" data-short="4 giờ" title="13/12/26 lúc 16:32">Hôm nay lúc 16:32</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>2</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>92</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/don-nha-minh-can-ban-bo-pc-amd-van-phong-b450-tomahawk-max-ryzen-3-3200g.1308845/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:33:07+0700" data-timestamp="1797165187" data-date="13/12/26" data-time="19:33" data-short="1 giờ" title="13/12/26 lúc 19:33">Hôm nay lúc 19:33</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/wave-rsx-2012.1664593/" class="username " dir="auto" data-user-id="1664593" data-xf-init="member-tooltip">Wave RSX 2012</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/wave-rsx-2012.1664593/" class="avatar avatar--xxs" data-user-id="1664593" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1664/1664593.jpg?1623888293"  alt="Wave RSX 2012" class="avatar-u1664593-s" width="48" height="48" /> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+
+
+
+
+									
+
+	
+
+	<div class="structItem structItem--thread is-prefix9 js-inlineModContainer js-threadListItem-1300421" data-author="vuaphahoai2">
+
+	
+		<div class="structItem-cell structItem-cell--icon">
+			<div class="structItem-iconContainer">
+				<a href="/u/vuaphahoai2.2060340/" class="avatar avatar--s avatar--default avatar--default--dynamic" data-user-id="2060340" data-xf-init="member-tooltip" style="background-color: #669999; color: #1f2e2e">
+			<span class="avatar-u2060340-s" role="img" aria-label="vuaphahoai2">V</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--main" data-xf-init="touch-proxy">
+			
+
+			<div class="structItem-title">
+				
+				
+					
+						<a href="/f/may-tinh-de-ban.68/?prefix_id=9" class="labelLink" rel="nofollow"><span class="label label--red" dir="auto">SG</span></a>
+					
+				
+				<a href="/t/ban-phim-gaming-attack-shark-r85-he-switch-tu-tinh-rapid-trigger-0-005mm-8khz-led-rgb-neon-box.1300421/" class="" data-tp-primary="on" data-xf-init="preview-tooltip" data-preview-url="/t/ban-phim-gaming-attack-shark-r85-he-switch-tu-tinh-rapid-trigger-0-005mm-8khz-led-rgb-neon-box.1300421/preview"
+					>
+					Bàn Phím Gaming Attack Shark R85 HE Switch Từ Tính, Rapid Trigger 0.005mm, 8KHz, LED RGB Neon Box
+				</a>
+			</div>
+			
+
+			<div class="structItem-minor">
+				
+
+				
+					<ul class="structItem-parts">
+						<li><a href="/u/vuaphahoai2.2060340/" class="username " dir="auto" data-user-id="2060340" data-xf-init="member-tooltip">vuaphahoai2</a></li>
+						<li class="structItem-startDate"><a href="/t/ban-phim-gaming-attack-shark-r85-he-switch-tu-tinh-rapid-trigger-0-005mm-8khz-led-rgb-neon-box.1300421/" rel="nofollow"><time  class="u-dt" dir="auto" datetime="2026-11-20T19:20:32+0700" data-timestamp="1795177232" data-date="20/11/26" data-time="19:20" data-short="23 ngày" title="20/11/26 lúc 19:20">20/11/26</time></a></li>
+						
+					</ul>
+
+					
+				
+			</div>
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--meta" title="Điểm cảm xúc của bài viết đầu tiên: 0">
+			<dl class="pairs pairs--justified">
+				<dt>Trả lời</dt>
+				<dd>7</dd>
+			</dl>
+			<dl class="pairs pairs--justified structItem-minor">
+				<dt>Lượt xem</dt>
+				<dd>433</dd>
+			</dl>
+		</div>
+		
+	
+
+	
+		<div class="structItem-cell structItem-cell--latest">
+			
+				<a href="/t/ban-phim-gaming-attack-shark-r85-he-switch-tu-tinh-rapid-trigger-0-005mm-8khz-led-rgb-neon-box.1300421/latest" rel="nofollow"><time  class="structItem-latestDate u-dt" dir="auto" datetime="2026-12-13T19:12:07+0700" data-timestamp="1797163927" data-date="13/12/26" data-time="19:12" data-short="1 giờ" title="13/12/26 lúc 19:12">Hôm nay lúc 19:12</time></a>
+				<div class="structItem-minor">
+					
+						<a href="/u/vuaphahoai2.2060340/" class="username " dir="auto" data-user-id="2060340" data-xf-init="member-tooltip">vuaphahoai2</a>
+					
+				</div>
+			
+		</div>
+	
+
+	
+		<div class="structItem-cell structItem-cell--icon structItem-cell--iconEnd">
+			<div class="structItem-iconContainer">
+				
+					<a href="/u/vuaphahoai2.2060340/" class="avatar avatar--xxs avatar--default avatar--default--dynamic" data-user-id="2060340" data-xf-init="member-tooltip" style="background-color: #669999; color: #1f2e2e">
+			<span class="avatar-u2060340-s" role="img" aria-label="vuaphahoai2">V</span> 
+		</a>
+				
+			</div>
+		</div>
+	
+
+	</div>
+
+								
+
+
+								
+							
+						</div>
+					
+				</div>
+			
+		</div>
+	</div>
+
+	<div class="block-outer block-outer--after">
+		<div class="block-outer-main"><nav class="pageNavWrapper pageNavWrapper--mixed ">
+
+
+
+<div class="pageNav  pageNav--skipEnd">
+	
+
+	<ul class="pageNav-main">
+		
+
+	
+		<li class="pageNav-page pageNav-page--current "><a href="/f/may-tinh-de-ban.68/">1</a></li>
+	
+
+
+		
+
+		
+			
+
+	
+		<li class="pageNav-page pageNav-page--later"><a href="/f/may-tinh-de-ban.68/page-2">2</a></li>
+	
+
+		
+			
+
+	
+		<li class="pageNav-page pageNav-page--later"><a href="/f/may-tinh-de-ban.68/page-3">3</a></li>
+	
+
+		
+
+		
+			
+				<li class="pageNav-page pageNav-page--skip pageNav-page--skipEnd">
+					<a data-xf-init="tooltip" title="Đến trang"
+						data-xf-click="menu"
+						role="button" tabindex="0" aria-expanded="false" aria-haspopup="true">…</a>
+					
+
+	<div class="menu menu--pageJump" data-menu="menu" aria-hidden="true">
+		<div class="menu-content">
+			<h4 class="menu-header">Đến trang</h4>
+			<div class="menu-row" data-xf-init="page-jump" data-page-url="/f/may-tinh-de-ban.68/page-%page%">
+				<div class="inputGroup inputGroup--numbers">
+					<div class="inputGroup inputGroup--numbers inputNumber" data-xf-init="number-box"><input type="number" class="input input--number js-numberBoxTextInput input input--numberNarrow js-pageJumpPage" value="4"  min="1" max="8654" step="1" required="required" data-menu-autofocus="true" /></div>
+					<span class="inputGroup-text"><button type="button" class="button js-pageJumpGo"><span class="button-text">Thực hiện</span></button></span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+				</li>
+			
+		
+
+		
+
+	
+		<li class="pageNav-page "><a href="/f/may-tinh-de-ban.68/page-8654">8654</a></li>
+	
+
+	</ul>
+
+	
+		<a href="/f/may-tinh-de-ban.68/page-2" class="pageNav-jump pageNav-jump--next">Sau</a>
+	
+</div>
+
+<div class="pageNavSimple">
+	
+
+	<a class="pageNavSimple-el pageNavSimple-el--current"
+		data-xf-init="tooltip" title="Đến trang"
+		data-xf-click="menu" role="button" tabindex="0" aria-expanded="false" aria-haspopup="true">
+		1/8654
+	</a>
+	
+
+	<div class="menu menu--pageJump" data-menu="menu" aria-hidden="true">
+		<div class="menu-content">
+			<h4 class="menu-header">Đến trang</h4>
+			<div class="menu-row" data-xf-init="page-jump" data-page-url="/f/may-tinh-de-ban.68/page-%page%">
+				<div class="inputGroup inputGroup--numbers">
+					<div class="inputGroup inputGroup--numbers inputNumber" data-xf-init="number-box"><input type="number" class="input input--number js-numberBoxTextInput input input--numberNarrow js-pageJumpPage" value="1"  min="1" max="8654" step="1" required="required" data-menu-autofocus="true" /></div>
+					<span class="inputGroup-text"><button type="button" class="button js-pageJumpGo"><span class="button-text">Thực hiện</span></button></span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	
+		<a href="/f/may-tinh-de-ban.68/page-2" class="pageNavSimple-el pageNavSimple-el--next">
+			Sau <i aria-hidden="true"></i>
+		</a>
+		<a href="/f/may-tinh-de-ban.68/page-8654"
+			class="pageNavSimple-el pageNavSimple-el--last"
+			data-xf-init="tooltip" title="Cuối">
+			<i aria-hidden="true"></i> <span class="u-srOnly">Cuối</span>
+		</a>
+	
+</div>
+
+</nav>
+
+
+
+</div>
+		
+		
+	</div>
+</div>
+
+
+
+	
+
+		
+			
+		
+
+		
+	
+
+
+
+
+
+
+
+</div>
+					
+	
+
+		
+			
+		
+
+		
+	
+
+
+				</div>
+
+				
+					<div class="p-body-sidebar">
+						
+	
+
+		
+			
+		
+
+		
+	
+
+
+						
+							<div class="voz-adSlot voz-adSlot--halfPage"> <a class="voz-adSlot-backup voz-adSlot-backup--raw" href="#" target="_blank" rel="noopener"> <div style="box-sizing:border-box;width:300px;max-width:100%;height:600px;margin:0 auto;display:flex;align-items:center;justify-content:center;background:rgba(127,127,127,.12);border:1px dashed rgba(127,127,127,.55);border-radius:4px;color:inherit;font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.02em;text-align:center;">AD &middot; 300&times;600</div> </a> <pubtag class="adsbypubpower" data-ad-slot="pw_44178"></pubtag> </div> <script>(function (slot) { if (window.matchMedia('(max-width: 650px)').matches) { slot.parentNode.removeChild(slot); return; } window.powerTag = window.powerTag || {}; (powerTag.Init = powerTag.Init || []).push(function () { powerAPITag.display("pw_44178") }); })(document.currentScript.previousElementSibling);</script> 
+
+
+	
+		<div class="block"  data-widget-id="31" data-widget-key="forum_view__trending_content" data-widget-definition="trending_content">
+			<div class="block-container">
+				<h3 class="block-minorHeader">Nội dung thịnh hành</h3>
+
+				<ul class="block-body">
+					
+						<li class="block-row">
+							
+	
+		<div class="contentRow">
+			
+				
+					<div class="contentRow-figure">
+						
+							
+		
+		<a href="/u/cunho123.1463256/" class="avatar avatar--xxs" data-user-id="1463256" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/1463/1463256.jpg?1621267482"  alt="cunho123" class="avatar-u1463256-s" width="48" height="48" /> 
+		</a>
+	
+						
+					</div>
+				
+
+				
+					<div class="contentRow-main contentRow-main--close">
+						
+							
+		
+		<a href="/t/oc-vit-bat-case-backplate-full-intel-amd-fan-4-12cm-gong-fan-clip-sticker-kim-loai-cap-chia-fan-do-mod-case-xin-moi-vao.4024/unread">Chủ đề 'Ốc vít bắt case, Backplate full Intel &amp; AMD, Fan 4-12cm, Gông fan, clip, Sticker kim loại, Cáp chia fan, Độ mod case xin mời vào!'</a>
+	
+
+							
+								<div class="contentRow-minor contentRow-minor--hideLinks">
+									<ul class="listInline listInline--bullet">
+										
+											
+		
+
+		<li>
+			<span class="username " dir="auto" data-user-id="1463256">cunho123</span>
+		</li>
+		<li><time  class="u-dt" dir="auto" datetime="2020-03-16T01:58:36+0700" data-timestamp="1584298716" data-date="16/3/20" data-time="01:58" data-short="3/20" title="16/3/20 lúc 01:58">16/3/20</time></li>
+	
+										
+									</ul>
+								</div>
+							
+
+							
+		
+
+		<div class="contentRow-minor contentRow-minor--hideLinks">
+			Trả lời: 8K
+		</div>
+	
+						
+					</div>
+				
+
+				
+			
+		</div>
+	
+
+						</li>
+					
+						<li class="block-row">
+							
+	
+		<div class="contentRow">
+			
+				
+					<div class="contentRow-figure">
+						
+							
+		
+		<a href="/u/x_men_x.232920/" class="avatar avatar--xxs" data-user-id="232920" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/232/232920.jpg?1624705514"  alt="x_men_x" class="avatar-u232920-s" width="48" height="48" /> 
+		</a>
+	
+						
+					</div>
+				
+
+				
+					<div class="contentRow-main contentRow-main--close">
+						
+							
+		
+		<a href="/t/xpc-com-vn-hi-end-pc-gaming-workstation-chat-luong-uy-tin-hau-mai-tot-tra-gop-0-giao-hang-toan-quoc-intel-amd-am4-am5.21524/unread">Chủ đề 'XPC.COM.VN HI-END PC Gaming &amp; Workstation Chất lượng  Uy tín  Hậu mãi tốt,  Trả góp 0% Giao hàng Toàn Quốc  INTEL  AMD AM4 AM5'</a>
+	
+
+							
+								<div class="contentRow-minor contentRow-minor--hideLinks">
+									<ul class="listInline listInline--bullet">
+										
+											
+		
+
+		<li>
+			<span class="username " dir="auto" data-user-id="232920">x_men_x</span>
+		</li>
+		<li><time  class="u-dt" dir="auto" datetime="2020-04-08T02:45:34+0700" data-timestamp="1586288734" data-date="8/4/20" data-time="02:45" data-short="4/20" title="8/4/20 lúc 02:45">8/4/20</time></li>
+	
+										
+									</ul>
+								</div>
+							
+
+							
+		
+
+		<div class="contentRow-minor contentRow-minor--hideLinks">
+			Trả lời: 5K
+		</div>
+	
+						
+					</div>
+				
+
+				
+			
+		</div>
+	
+
+						</li>
+					
+						<li class="block-row">
+							
+	
+		<div class="contentRow">
+			
+				
+					<div class="contentRow-figure">
+						
+							
+		
+		<a href="/u/vodanhfcv.163011/" class="avatar avatar--xxs" data-user-id="163011" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/163/163011.jpg?1715771718"  alt="vodanhfcv" class="avatar-u163011-s" width="48" height="48" /> 
+		</a>
+	
+						
+					</div>
+				
+
+				
+					<div class="contentRow-main contentRow-main--close">
+						
+							
+		
+		<a href="/t/kccshop-vn-build-pc-gaming-van-phong-do-hoa-thuong-hieu-uy-tin-tra-gop-0-ship-toan-quoc-dich-vu-091-207-4444.88792/unread">Chủ đề 'KCCSHOP.VN - Build PC Gaming  Văn Phòng Đồ Hoạ  Thương Hiệu Uy Tín  Trả Góp 0% Ship Toàn Quốc  Dịch Vụ  091.207.4444'</a>
+	
+
+							
+								<div class="contentRow-minor contentRow-minor--hideLinks">
+									<ul class="listInline listInline--bullet">
+										
+											
+		
+
+		<li>
+			<span class="username " dir="auto" data-user-id="163011">vodanhfcv</span>
+		</li>
+		<li><time  class="u-dt" dir="auto" datetime="2020-07-18T22:39:44+0700" data-timestamp="1595086784" data-date="18/7/20" data-time="22:39" data-short="7/20" title="18/7/20 lúc 22:39">18/7/20</time></li>
+	
+										
+									</ul>
+								</div>
+							
+
+							
+		
+
+		<div class="contentRow-minor contentRow-minor--hideLinks">
+			Trả lời: 5K
+		</div>
+	
+						
+					</div>
+				
+
+				
+			
+		</div>
+	
+
+						</li>
+					
+						<li class="block-row">
+							
+	
+		<div class="contentRow">
+			
+				
+					<div class="contentRow-figure">
+						
+							
+		
+		<a href="/u/vtalinh.268/" class="avatar avatar--xxs" data-user-id="268" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/0/268.jpg?1583723339"  alt="vtalinh" class="avatar-u268-s" width="48" height="48" /> 
+		</a>
+	
+						
+					</div>
+				
+
+				
+					<div class="contentRow-main contentRow-main--close">
+						
+							
+		
+		<a href="/t/cong-ty-nhat-thanh-ly-cac-loai-mini-pc-laptop-linh-kien.1206730/unread">Chủ đề 'Công ty Nhật thanh lý các loại Mini PC, Laptop, linh kiện'</a>
+	
+
+							
+								<div class="contentRow-minor contentRow-minor--hideLinks">
+									<ul class="listInline listInline--bullet">
+										
+											
+		
+
+		<li>
+			<span class="username " dir="auto" data-user-id="268"><span class="username--staff username--moderator username--admin">vtalinh</span></span>
+		</li>
+		<li><time  class="u-dt" dir="auto" datetime="2026-02-08T11:12:50+0700" data-timestamp="1770523970" data-date="8/2/26" data-time="11:12" data-short="8/2" title="8/2/26 lúc 11:12">8/2/26</time></li>
+	
+										
+									</ul>
+								</div>
+							
+
+							
+		
+
+		<div class="contentRow-minor contentRow-minor--hideLinks">
+			Trả lời: 392
+		</div>
+	
+						
+					</div>
+				
+
+				
+			
+		</div>
+	
+
+						</li>
+					
+						<li class="block-row">
+							
+	
+		<div class="contentRow">
+			
+				
+					<div class="contentRow-figure">
+						
+							
+		
+		<a href="/u/tuusacqui.102069/" class="avatar avatar--xxs" data-user-id="102069" data-xf-init="member-tooltip">
+			<img src="https://data.voz.vn/avatars/s/102/102069.jpg?1612702718"  alt="TuuSacQui" class="avatar-u102069-s" width="48" height="48" /> 
+		</a>
+	
+						
+					</div>
+				
+
+				
+					<div class="contentRow-main contentRow-main--close">
+						
+							
+		
+		<a href="/t/ban-man-hinh-samsung-4k-32inch.1305900/unread">Chủ đề 'Bán màn hình Samsung 4k 32inch'</a>
+	
+
+							
+								<div class="contentRow-minor contentRow-minor--hideLinks">
+									<ul class="listInline listInline--bullet">
+										
+											
+		
+
+		<li>
+			<span class="username " dir="auto" data-user-id="102069">TuuSacQui</span>
+		</li>
+		<li><time  class="u-dt" dir="auto" datetime="2026-12-06T17:40:39+0700" data-timestamp="1796553639" data-date="6/12/26" data-time="17:40" data-short="7 ngày" title="6/12/26 lúc 17:40">6/12/26</time></li>
+	
+										
+									</ul>
+								</div>
+							
+
+							
+		
+
+		<div class="contentRow-minor contentRow-minor--hideLinks">
+			Trả lời: 21
+		</div>
+	
+						
+					</div>
+				
+
+				
+			
+		</div>
+	
+
+						</li>
+					
+				</ul>
+			</div>
+		</div>
+	
+
+
+	 <div class="voz-adSlot voz-adSlot--halfPage voz-adSlot--sticky"> <a class="voz-adSlot-backup voz-adSlot-backup--raw" href="#" target="_blank" rel="noopener"> <div style="box-sizing:border-box;width:300px;max-width:100%;height:600px;margin:0 auto;display:flex;align-items:center;justify-content:center;background:rgba(127,127,127,.12);border:1px dashed rgba(127,127,127,.55);border-radius:4px;color:inherit;font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.02em;text-align:center;">AD &middot; 300&times;600</div> </a> <pubtag class="adsbypubpower" data-ad-slot="pw_44179"></pubtag> </div> <script>window.powerTag = window.powerTag || {}; (powerTag.Init = powerTag.Init || []).push(function () { powerAPITag.display("pw_44179") })</script>
+						
+						
+	
+
+		
+			
+		
+
+		
+	
+
+
+					</div>
+				
+			</div>
+
+			
+	
+
+		
+			
+		
+
+		
+	
+
+
+			
+	
+		<ul class="p-breadcrumbs p-breadcrumbs--bottom"
+			itemscope itemtype="https://schema.org/BreadcrumbList">
+			
+				
+
+				
+				
+
+				
+					
+					
+	<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+		<a href="/" itemprop="item">
+			<span itemprop="name">Diễn đàn</span>
+		</a>
+		<meta itemprop="position" content="1" />
+	</li>
+
+				
+
+				
+				
+					
+					
+	<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+		<a href="/#khu-thuong-mai.84" itemprop="item">
+			<span itemprop="name">Khu thương mại</span>
+		</a>
+		<meta itemprop="position" content="2" />
+	</li>
+
+				
+			
+		</ul>
+	
+
+			
+	
+
+		
+			
+		
+
+		
+	
+
+
+		</div>
+	</div>
+
+	<footer class="p-footer" id="footer">
+
+		<div class="p-footer-inner">
+
+			<div class="p-footer-row">
+				
+					<div class="p-footer-row-main">
+						<ul class="p-footer-linkList">
+							
+								
+								
+									<li>
+										
+											
+											
+												<a href="/misc/style-variation" rel="nofollow"
+													class="js-styleVariationsLink"
+													data-xf-init="tooltip" title="Biến thể giao diện"
+													data-xf-click="menu" data-z-index-ref=".u-bottomFixer" role="button" aria-expanded="false" aria-haspopup="true">
+
+													<i class="fa--xf far fa-sun "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#sun"></use></svg></i>
+												</a>
+
+												<div class="menu" data-menu="menu" aria-hidden="true">
+													<div class="menu-content js-styleVariationsMenu">
+														
+
+	
+		
+			
+
+	<a href="/misc/style-variation?reset=1"
+		class="menu-linkRow "
+		rel="nofollow"
+		data-xf-click="style-variation" data-variation="">
+
+		<i class="fa--xf far fa-adjust "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#adjust"></use></svg></i>
+
+		
+			Hệ thống
+		
+	</a>
+
+
+			
+
+	<a href="/misc/style-variation?variation=default"
+		class="menu-linkRow is-selected"
+		rel="nofollow"
+		data-xf-click="style-variation" data-variation="default">
+
+		<i class="fa--xf far fa-sun "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#sun"></use></svg></i>
+
+		
+			Sáng
+		
+	</a>
+
+
+			
+
+	<a href="/misc/style-variation?variation=alternate"
+		class="menu-linkRow "
+		rel="nofollow"
+		data-xf-click="style-variation" data-variation="alternate">
+
+		<i class="fa--xf far fa-moon "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#moon"></use></svg></i>
+
+		
+			Tối
+		
+	</a>
+
+		
+
+		
+			
+		
+	
+
+													</div>
+												</div>
+											
+										
+									</li>
+								
+								
+									<li><a href="/misc/language" data-xf-click="overlay"
+										data-xf-init="tooltip" title="Bộ chọn ngôn ngữ" rel="nofollow">
+										<i class="fa--xf far fa-globe "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#globe"></use></svg></i> Tiếng Việt</a></li>
+								
+							
+						</ul>
+					</div>
+				
+				<div class="p-footer-row-opposite">
+					<ul class="p-footer-linkList">
+						
+							
+								<li><a href="/misc/contact" data-xf-click="overlay">Liên hệ</a></li>
+							
+						
+
+						
+							<li><a href="/help/terms/">Điều khoản và quy định</a></li>
+						
+
+						
+							<li><a href="/help/privacy-policy/">Chính sách quyền riêng tư</a></li>
+						
+
+						
+							<li><a href="/help/">Trợ giúp</a></li>
+						
+
+						
+
+						<li><a href="/f/-/index.rss" target="_blank" class="p-footer-rssLink" title="RSS"><span aria-hidden="true"><i class="fa--xf far fa-rss "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#rss"></use></svg></i><span class="u-srOnly">RSS</span></span></a></li>
+					</ul>
+				</div>
+			</div>
+
+			
+				<div class="p-footer-copyright">
+					
+						<a href="https://xenforo.com" class="u-concealed" dir="ltr" target="_blank" rel="sponsored noopener">Community platform by XenForo<sup>&reg;</sup> <span class="copyright">&copy; 2010-2026 XenForo Ltd.</span></a>
+						<br>
+Công ty TNHH Thật Vi Diệu - Tầng 4, toà nhà La Bonita, số 215 Nguyễn Gia Trí, Thạnh Mỹ Tây, TP Hồ Chí Minh - MST 0313906593 - SĐT: +849837 28882<br>
+GP MXH 334/GP-BTTTT 19/08/2019 - Chịu trách nhiệm nội dung: Bạch Thành Trung
+					
+				</div>
+			
+
+			
+		</div>
+	</footer>
+
+	
+
+		
+			
+		
+
+		
+	
+
+</div> <!-- closing p-pageWrapper -->
+
+<div class="u-bottomFixer js-bottomFixTarget">
+	
+	
+</div>
+
+<div class="u-navButtons js-navButtons">
+	<a href="javascript:" class="button button--scroll"><span class="button-text"><i class="fa--xf far fa-arrow-left "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#arrow-left"></use></svg></i><span class="u-srOnly">Quay lại</span></span></a>
+</div>
+
+
+	<div class="u-scrollButtons js-scrollButtons" data-trigger-type="up">
+		<a href="#top" class="button button--scroll" data-xf-click="scroll-to"><span class="button-text"><i class="fa--xf far fa-arrow-up "><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true" ><use href="/data/local/icons/regular.svg?v=1797163117#arrow-up"></use></svg></i><span class="u-srOnly">Lên đầu trang</span></span></a>
+		
+	</div>
+
+
+
+	<form style="display:none" hidden="hidden">
+		<input type="text" name="_xfClientLoadTime" value="" id="_xfClientLoadTime" title="_xfClientLoadTime" tabindex="-1" />
+	</form>
+
+	
+
+
+
+
+
+
+ <style>[id^="floating-ad-wrapper-"] span{top:0!important;right:5px!important;width:20px!important;height:20px!important;background:#e6e6e6!important;border:.3px solid #000!important}</style> <script src="https://static.accesstrade.vn/js/v2/floating-ads-icon.min.js"></script><script> FloatingAd.init({
+  imageUrl: 'https://content.accesstrade.vn/evidence_add_lost/2026/img/upload/1782901020_add_lost_add_lost_tmpkr5r8ybs.png',
+  linkUrl: 'https://go.isclix.com/deep_link/v6/6217755093428715148/4751584435713464237?sub3=floating_ads_icon&url_enc=aHR0cHM6Ly9zaG9wZWUudm4vc2hvcC81MjY3OTM3Mw%3D%3D',
+  /* VOZ: same place, size and shake as Zmedia's icon (AM 164) */
+  position: {'top':'30%','right':'10px','bottom':null,'left':null},
+  width: '100px',
+  height: '100px',
+  showCloseButton: true,
+  animation: 'bell',
+  autoCloseAfter: 0,
+  isBaitClick: false,
+  openModal: false,
+  openDelay: 3000
+}); </script> 
+
+	
+
+		
+			
+		
+
+		
+	
+
+<script>window.vozSignals={"e":"/xfes.php","t":""}</script><script src="/js/voz/signals.js?v=1792532546" defer></script>
+<script>window.__CF$cv$params={r:'a6956dfb1c882683',t:'MTc5NzE2OTc0MA==',u:'01a26fa9f94172f1867846e754f4e810',ut:'CrS2PNlBqqao5utFPf9uQdvyVI2OLsubMDWmGdmEWEo-dx9LrbVu1XY4VDvDQFg0voJHSGqZhmqcwPN4nPO_IHP32tLiBX4-l9MEmdszxXfRXj0k80Zqiw-Un2roMwqsS6dmvnmHQO5RbKWV_HFq2mqdQxa5HPxwo0VGXaUD4XOaZnmBTZbL1eNQOXCOHKvZ',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a6956dfb1c882683',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>
+
+
+
+
+
+
+
+
+

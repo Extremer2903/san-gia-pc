@@ -1,0 +1,10 @@
+name = "iphone-deal-radar"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[triggers]
+crons = ["*/10 * * * *"]
+
+[[kv_namespaces]]
+binding = "DEAL_KV"
+id = "THAY_KV_NAMESPACE_ID_VAO_DAY"

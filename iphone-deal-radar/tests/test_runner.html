@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head><meta charset="utf-8"><title>Test Runner - iPhone Deal Radar</title></head>
+<body>
+<pre id="report">RUNNING...</pre>
+<script type="module">
+import worker, { __test__ as T } from '/worker.js';
+
+const results = [];
+function test(name, fn) {
+  results.push({ name, fn });
+}
+function assert(cond, msg) {
+  if (!cond) throw new Error(msg || 'Assertion failed');
+}
+function assertEq(actual, expected, msg) {
+  if (actual !== expected) {
+    throw new Error(`${msg || 'Mismatch'}: expected ${JSON.stringify(expected)}, got ${JSON.stringify(actual)}`);
+  }
+}
+
+async function loadFixture(name) {
+  const r = await fetch('/fixtures/' + name);
+  if (!r.ok) throw new Error('Failed to load fixture ' + name + ': ' + r.status);
+  return r.text();
+}
+
+function createMockKv() {
+  const map = new Map();
+  return {
+    async get(k, type) {
+      if (!map.has(k)) return null;
+      const v = map.get(k);
+      return type === 'json' ? JSON.parse(v) : v;
+    },
+    async put(k, v) { map.set(k, String(v)); },
+    _raw: map,
+  };
+}
+
+// 1. Price parsing & normalization
+test('parseVozPrice handles VN formats and ignores phones/dates/bus', () => {
+  assertEq(T.parseVozPrice('Bán CPU 5700X3D giá 4tr6'), 4600000);
+  assertEq(T.parseVozPrice('VGA 9060XT 16GB 11.5tr'), 11500000);
+  assertEq(T.parseVozPrice('Main B550M 1m4'), 1400000);
+  assertEq(T.parseVozPrice('SSD 1TB NVMe 1.450k'), 1450000);
+  assertEq(T.parseVozPrice('Ram 16gb bus 3k2 lh 0901234567 bh 08/2026'), 0);
+  assertEq(T.parseVozPrice('Giá 4.800.000đ'), 4800000);
+  assertEq(T.parseVozPrice('4tr55'), 4550000);
+  assertEq(T.parseUserPrice('2tr5'), 2500000);
+  assertEq(T.parseUserPrice('1.500.000'), 1500000);
+});
+
+test('normalizeText splits letter-digit boundaries & strips Vietnamese accents', () => {
+  assertEq(T.normalizeText('Mainboard B550M-A WiFi'), ' mainboard b 550 m a wifi ');
+  assertEq(T.normalizeText('RX 9060XT 16GB Đen'), ' rx 9060 xt 16 gb den ');
+});
+
+// 2. Real fixtures for all 6 sources
+test('Fixture: Chợ Tốt JSON parses valid listings', async () => {
+  const txt = await loadFixture('Chotot_UTF8.txt');
+  const rows = T.parseChototJson(txt);
+  assertEq(rows.length, 3, `Expected 3 Chotot rows, got ${rows.length}`);
+  assert(rows.every((r) => r.source === 'Chợ Tốt' && r.price > 0 && r.url.startsWith('https://')));
+});
+
+test('Fixture: Phong Vũ POST JSON parses valid listings', async () => {
+  const txt = await loadFixture('PhongVu_POST.txt');
+  const rows = T.parsePhongVuJson(txt);
+  assert(rows.length >= 3, `Expected >=3 PhongVu rows, got ${rows.length}`);
+  assert(rows.every((r) => r.source === 'Phong Vũ' && r.condition === 'new' && r.price > 0));
+});
+
+test('Fixture: GearVN HTML parses valid listings', async () => {
+  const txt = await loadFixture('GearVN_HTML.txt');
+  const rows = T.parseGearVnHtml(txt);
+  assert(rows.length >= 3, `Expected >=3 GearVN rows, got ${rows.length}`);
+  assert(rows.every((r) => r.source === 'GearVN' && r.price > 0));
+});
+
+test('Fixture: Tân Doanh HTML parses valid listings', async () => {
+  const txt = await loadFixture('TanDoanh_FULL.txt');
+  const rows = T.parseTanDoanhHtml(txt);
+  assert(rows.length >= 3, `Expected >=3 TanDoanh rows, got ${rows.length}`);
+  assert(rows.every((r) => r.source === 'Tân Doanh' && r.price > 0));
+});
+
+test('Fixture: KCCShop HTML parses valid listings', async () => {
+  const txt = await loadFixture('KCCShop.txt');
+  const rows = T.parseKccShopHtml(txt);
+  assert(rows.length >= 3, `Expected >=3 KCCShop rows, got ${rows.length}`);
+  assert(rows.every((r) => r.source === 'KCCShop' && r.price > 0));
+});
+
+test('Fixture: VOZ F68 HTML prefix + RSS parses 2nd listings and filters WTB/sold', async () => {
+  const [html, rss] = await Promise.all([
+    loadFixture('voz_f68_html.txt'),
+    loadFixture('voz_f68_rss.txt'),
+  ]);
+  const pmap = T.parseVozPrefixMap(html);
+  assert(Object.keys(pmap).length >= 5, 'Expected prefix map entries');
+  const rows = T.parseVozF68Rss(rss, pmap);
+  assert(rows.length >= 3, `Expected >=3 VOZ rows, got ${rows.length}`);
+  assert(rows.every((r) => r.source === 'VOZ F68' && r.condition === '2nd' && r.price >= 500000));
+});
+
+// 3. Matcher & Alert selection & Hostile input
+test('testListingMatch filters junk/combo/wrong-price and matches B550M', () => {
+  const b550 = T.DEFAULT_WATCHLIST.find((x) => x.id === 'main-b550');
+  assert(T.testListingMatch(b550, { title: 'Mainboard ASUS PRIME B550M-K', price: 1350000 }));
+  assert(!T.testListingMatch(b550, { title: 'Combo Main B550M + R5 5600', price: 3500000 }));
+  assert(!T.testListingMatch(b550, { title: 'Chặn main B550M inox', price: 900000 }));
+  assert(!T.testListingMatch(b550, { title: 'Mainboard B550M', price: 200000 }));
+});
+
+test('selectDealsToAlert respects condition, stock, target, dedup, and 5% drop', () => {
+  const item = { id: 'cpu', name: '5700X3D', targetPrice: 4800000, alertCondition: '2nd', alertAllNew2nd: false };
+  const listings = [
+    { id: 'a', source: 'VOZ F68', condition: '2nd', title: '5700X3D tray', price: 4600000, url: 'https://x/1', inStock: true },
+    { id: 'b', source: 'Phong Vũ', condition: 'new', title: '5700X3D new', price: 4500000, url: 'https://x/2', inStock: true },
+    { id: 'c', source: 'Chợ Tốt', condition: '2nd', title: '5700X3D out', price: 4000000, url: 'https://x/3', inStock: false },
+  ];
+  const a1 = T.selectDealsToAlert(item, listings, {}, 5);
+  assertEq(a1.length, 1, 'Only in-stock 2nd deal should alert');
+  assertEq(a1[0].id, 'a');
+
+  const notified = { 'cpu|a': { price: 4600000 } };
+  assertEq(T.selectDealsToAlert(item, listings, notified, 5).length, 0, 'Same price should not re-alert');
+
+  const cheaper = [{ ...listings[0], price: 4300000 }];
+  const a2 = T.selectDealsToAlert(item, cheaper, notified, 5);
+  assertEq(a2.length, 1, 'Price drop >=5% should re-alert');
+});
+
+test('Hostile & malformed inputs never crash parsers or leak XSS in Telegram HTML', () => {
+  assertEq(T.parseChototJson('{bad json').length, 0);
+  assertEq(T.parsePhongVuJson('').length, 0);
+  assertEq(T.parseGearVnHtml('<a class="product-card" href="/products/x">').length, 0);
+  assertEq(T.parseTanDoanhHtml('random text').length, 0);
+  assertEq(T.parseKccShopHtml('<div></div>').length, 0);
+  assertEq(T.parseVozF68Rss('<notxml>').length, 0);
+
+  const xssPayload = '<scr' + 'ipt>x</scr' + 'ipt>';
+  const msg = T.buildTelegramDealMessage(
+    { name: '<b>Test</b>', targetPrice: 1000000 },
+    { condition: '2nd', reason: 'Ok', price: 900000, source: 'VOZ', title: xssPayload, url: 'https://a.b/?x=1&y=2', location: '' }
+  );
+  assert(!msg.includes('<scr' + 'ipt>'), 'XSS tag must be escaped');
+  assert(msg.includes('&lt;scr' + 'ipt&gt;'), 'Escaped script tag expected');
+});
+
+// 4. Worker API, PIN security, Token masking, Watchlist CRUD & PWA syntax
+test('Worker API enforces PIN, masks Telegram token, and supports Watchlist CRUD', async () => {
+  const kv = createMockKv();
+  const env = { DEAL_KV: kv, APP_PIN: '2468' };
+
+  // Public PWA routes work without PIN
+  const rHtml = await worker.fetch(new Request('https://test.local/'), env);
+  assertEq(rHtml.status, 200);
+  const html = await rHtml.text();
+  assert(html.includes('apple-mobile-web-app-capable'), 'iOS PWA meta tag missing');
+
+  // Verify embedded PWA <script> parses cleanly in V8
+  const mScript = html.match(/<script>([\s\S]*?)<\/script>/);
+  assert(mScript, 'PWA inline script missing');
+  new Function(mScript[1]); // Throws SyntaxError if broken
+
+  // Manifest & Icon
+  const rMan = await worker.fetch(new Request('https://test.local/manifest.json'), env);
+  assertEq(rMan.status, 200);
+  JSON.parse(await rMan.text());
+
+  // API blocked without PIN
+  const rUnauth = await worker.fetch(new Request('https://test.local/api/status'), env);
+  assertEq(rUnauth.status, 401);
+
+  // Save Telegram config with valid PIN
+  const rCfg = await worker.fetch(new Request('https://test.local/api/config', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-App-Pin': '2468' },
+    body: JSON.stringify({ telegramBotToken: '999999:SECRET_TOKEN_XYZ', telegramChatId: '12345', telegramEnabled: true }),
+  }), env);
+  assertEq(rCfg.status, 200);
+
+  // Status must NEVER leak raw token
+  const rSt = await worker.fetch(new Request('https://test.local/api/status', {
+    headers: { 'X-App-Pin': '2468' },
+  }), env);
+  assertEq(rSt.status, 200);
+  const st = await rSt.json();
+  assert(!JSON.stringify(st).includes('SECRET_TOKEN_XYZ'), 'Raw bot token leaked!');
+  assertEq(st.settings.hasTelegramToken, true);
+
+  // Add invalid watchlist item -> 400
+  const rBad = await worker.fetch(new Request('https://test.local/api/watchlist', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-App-Pin': '2468' },
+    body: JSON.stringify({ name: 'Test', query: 'ram', minPrice: '5tr', maxPrice: '2tr' }),
+  }), env);
+  assertEq(rBad.status, 400);
+
+  // Add valid watchlist item with VN shorthand price -> 200
+  const rAdd = await worker.fetch(new Request('https://test.local/api/watchlist', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', 'X-App-Pin': '2468' },
+    body: JSON.stringify({ name: 'RAM DDR4 32GB', query: 'ram ddr4 32gb', targetPrice: '1tr2', minPrice: '600k', maxPrice: '2tr5', includeKeywords: 'ddr4, 32gb' }),
+  }), env);
+  assertEq(rAdd.status, 200);
+  const added = await rAdd.json();
+  assertEq(added.item.targetPrice, 1200000);
+  assertEq(added.item.minPrice, 600000);
+
+  // Delete item -> 200
+  const rDel = await worker.fetch(new Request('https://test.local/api/watchlist?id=' + encodeURIComponent(added.item.id), {
+    method: 'DELETE',
+    headers: { 'X-App-Pin': '2468' },
+  }), env);
+  assertEq(rDel.status, 200);
+});
+
+test('End-to-end scanItems with mocked fetch writes KV results and triggers Telegram alert', async () => {
+  const [ct, pv, gvn, td, kcc, vozH, vozR] = await Promise.all([
+    loadFixture('Chotot_UTF8.txt'),
+    loadFixture('PhongVu_POST.txt'),
+    loadFixture('GearVN_HTML.txt'),
+    loadFixture('TanDoanh_FULL.txt'),
+    loadFixture('KCCShop.txt'),
+    loadFixture('voz_f68_html.txt'),
+    loadFixture('voz_f68_rss.txt'),
+  ]);
+
+  const sentTelegram = [];
+  const origFetch = globalThis.fetch;
+  globalThis.fetch = async (url, opts) => {
+    const u = String(url);
+    if (u.includes('api.telegram.org')) {
+      sentTelegram.push(JSON.parse(opts.body));
+      return new Response(JSON.stringify({ ok: true, result: { message_id: 42 } }), { status: 200 });
+    }
+    if (u.includes('gateway.chotot.com')) return new Response(ct, { status: 200 });
+    if (u.includes('discovery.tekoapis.com')) return new Response(pv, { status: 200 });
+    if (u.includes('gearvn.com')) return new Response(gvn, { status: 200 });
+    if (u.includes('tandoanh.vn')) return new Response(td, { status: 200 });
+    if (u.includes('kccshop.vn')) return new Response(kcc, { status: 200 });
+    if (u.includes('voz.vn/f/may-tinh-de-ban.68/index.rss')) return new Response(vozR, { status: 200 });
+    if (u.includes('voz.vn/f/may-tinh-de-ban.68/')) return new Response(vozH, { status: 200 });
+    return new Response('Not found', { status: 404 });
+  };
+
+  try {
+    const kv = createMockKv();
+    const env = { DEAL_KV: kv, TELEGRAM_BOT_TOKEN: '123:ABC', TELEGRAM_CHAT_ID: '999' };
+    await kv.put('state:config', JSON.stringify({
+      watchlist: [{
+        id: 'test-ssd',
+        name: 'SSD 1TB NVMe',
+        query: 'ssd 1tb nvme',
+        extraQueries: [],
+        includeKeywords: ['ssd'],
+        anyKeywords: [],
+        excludeKeywords: ['box'],
+        minPrice: 500000,
+        maxPrice: 6000000,
+        targetPrice: 5500000,
+        alertCondition: 'any',
+        enabled: true,
+        alertAllNew2nd: false,
+      }],
+      settings: { telegramEnabled: true, minDropPercent: 5, chototRegion: '' },
+    }));
+
+    const res = await T.scanItems(env, { onlyItemId: 'test-ssd' });
+    assertEq(res.summary.length, 1);
+    assert(res.summary[0].found >= 1, `Expected >=1 matched SSD, got ${res.summary[0].found}`);
+    assert(res.alertsSent >= 1 && sentTelegram.length >= 1, 'Expected Telegram alert: ' + JSON.stringify({ res, sentTelegramCount: sentTelegram.length }));
+    assert(kv._raw.has('state:results'), 'KV results should be persisted');
+    assert(kv._raw.has('state:meta'), 'KV meta/history/notified should be persisted');
+
+    // Second run with same prices must NOT re-send duplicate Telegram alerts
+    const res2 = await T.scanItems(env, { onlyItemId: 'test-ssd' });
+    assertEq(res2.alertsSent, 0, 'Duplicate alerts must be suppressed');
+  } finally {
+    globalThis.fetch = origFetch;
+  }
+});
+
+(async () => {
+  const lines = [];
+  let passed = 0;
+  let failed = 0;
+  for (const t of results) {
+    try {
+      await t.fn();
+      passed += 1;
+      lines.push(`PASS: ${t.name}`);
+    } catch (err) {
+      failed += 1;
+      lines.push(`FAIL: ${t.name} -> ${err.message}`);
+    }
+  }
+  lines.push(`SUMMARY: ${passed}/${results.length} passed, ${failed} failed`);
+  document.getElementById('report').textContent = lines.join('\n');
+  document.title = failed === 0 ? 'ALL_PASSED' : 'SOME_FAILED';
+})();
+</script>
+</body>
+</html>

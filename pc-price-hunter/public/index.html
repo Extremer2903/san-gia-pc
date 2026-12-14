@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PC Price Hunter — Săn Giá Linh Kiện</title>
+<style>
+  :root {
+    --bg: #0f172a; --card: #1e293b; --card2: #263449; --border: #334155;
+    --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8;
+    --green: #22c55e; --amber: #f59e0b; --red: #ef4444; --purple: #a855f7;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); font-size: 14px; }
+  header { background: var(--card); border-bottom: 1px solid var(--border); padding: 14px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; position: sticky; top: 0; z-index: 20; }
+  h1 { margin: 0; font-size: 18px; display: flex; align-items: center; gap: 8px; }
+  .status-pill { font-size: 12px; padding: 4px 10px; border-radius: 999px; background: var(--card2); color: var(--muted); border: 1px solid var(--border); }
+  .status-pill.running { color: var(--amber); border-color: var(--amber); }
+  .btn { border: 1px solid var(--border); background: var(--card2); color: var(--text); padding: 7px 13px; border-radius: 8px; cursor: pointer; font-size: 13px; font-weight: 600; transition: .15s; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+  .btn:hover { filter: brightness(1.15); }
+  .btn-primary { background: #0284c7; border-color: #0369a1; }
+  .btn-green { background: #15803d; border-color: #166534; }
+  .btn-danger { background: #991b1b; border-color: #7f1d1d; }
+  .btn-sm { padding: 4px 9px; font-size: 12px; }
+  .tabs { display: flex; gap: 6px; padding: 12px 20px 0; border-bottom: 1px solid var(--border); background: var(--bg); flex-wrap: wrap; }
+  .tab { padding: 9px 15px; cursor: pointer; border-radius: 8px 8px 0 0; color: var(--muted); font-weight: 600; border: 1px solid transparent; border-bottom: none; }
+  .tab.active { background: var(--card); color: var(--accent); border-color: var(--border); }
+  main { max-width: 1380px; margin: 0 auto; padding: 18px 20px 48px; }
+  .section { display: none; }
+  .section.active { display: block; }
+  .grid-summary { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; margin-bottom: 20px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px; }
+  .card.selected { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .card-title { font-weight: 700; font-size: 15px; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: start; gap: 8px; }
+  .price-big { font-size: 20px; font-weight: 800; color: var(--green); }
+  .price-target { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .badge { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 11px; font-weight: 700; }
+  .b-new { background: rgba(56,189,248,.18); color: #7dd3fc; }
+  .b-2nd { background: rgba(168,85,247,.22); color: #d8b4fe; }
+  .b-hit { background: rgba(34,197,94,.22); color: #86efac; }
+  .b-out { background: rgba(239,68,68,.2); color: #fca5a5; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+  .quick-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 10px; overflow: hidden; border: 1px solid var(--border); }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: middle; }
+  th { background: var(--card2); color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .4px; }
+  tr:hover td { background: rgba(255,255,255,.03); }
+  a.item-link { color: var(--text); text-decoration: none; font-weight: 600; }
+  a.item-link:hover { color: var(--accent); text-decoration: underline; }
+  .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+  label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 4px; font-weight: 600; }
+  input, select, textarea { width: 100%; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: #0b1220; color: var(--text); font-size: 13px; }
+  textarea { min-height: 90px; font-family: Consolas, monospace; }
+  .row-hit td { background: rgba(34,197,94,.08); }
+  .toast { position: fixed; bottom: 18px; right: 18px; background: #0f172a; border: 1px solid var(--accent); padding: 10px 16px; border-radius: 10px; display: none; z-index: 99; box-shadow: 0 10px 25px rgba(0,0,0,.5); }
+  .muted { color: var(--muted); }
+  .bm-box { background: #0b1220; border: 1px dashed var(--accent); border-radius: 10px; padding: 14px; margin: 12px 0; }
+</style>
+</head>
+<body>
+<header>
+  <h1>⚡ PC Price Hunter <span class="status-pill" id="scanPill">Đang tải...</span></h1>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+    <span class="muted" id="lastScanText" style="font-size:12px;"></span>
+    <button class="btn btn-primary" onclick="triggerScan('')">🔄 Quét tất cả ngay</button>
+  </div>
+</header>
+
+<div class="tabs">
+  <div class="tab active" onclick="switchTab('deals', this)">📊 Bảng Giá Săn Được</div>
+  <div class="tab" onclick="switchTab('watchlist', this)">🎯 Quản Lý Sản Phẩm Săn</div>
+  <div class="tab" onclick="switchTab('ingest', this)">🧲 Kéo Giá FB Marketplace / Shopee / Lazada</div>
+  <div class="tab" onclick="switchTab('settings', this)">🔔 Cảnh Báo Telegram & Lịch Quét</div>
+</div>
+
+<main>
+  <div id="scanErrorBanner" class="card" style="display:none;margin-bottom:14px;border-color:var(--red);background:rgba(239,68,68,.12);color:#fecaca;"></div>
+  <!-- TAB 1: DEALS -->
+  <section id="tab-deals" class="section active">
+    <div class="grid-summary" id="summaryGrid"></div>
+    <div class="card">
+      <div class="toolbar">
+        <div>
+          <strong id="selectedItemTitle" style="font-size:16px;">Chọn một sản phẩm ở trên</strong>
+          <div class="quick-links" id="quickSearchLinks"></div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <select id="filterCond" onchange="renderTable()" style="width:auto;">
+            <option value="all">Tất cả (Mới + 2nd)</option>
+            <option value="new">Chỉ hàng mới (Shop)</option>
+            <option value="2nd">Chỉ hàng 2nd (Người dùng)</option>
+          </select>
+          <select id="filterStock" onchange="renderTable()" style="width:auto;">
+            <option value="instock">Chỉ còn hàng</option>
+            <option value="all">Cả hết hàng</option>
+          </select>
+          <button class="btn btn-sm" onclick="scanSelected()">🔄 Quét riêng món này</button>
+        </div>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Giá bán</th>
+              <th>Loại</th>
+              <th>Nguồn</th>
+              <th>Tên sản phẩm / Tin đăng</th>
+              <th>Khu vực / Thời gian</th>
+              <th>Trạng thái</th>
+            </tr>
+          </thead>
+          <tbody id="dealsTbody">
+            <tr><td colspan="6" class="muted">Chưa có dữ liệu. Bấm "Quét tất cả ngay" ở góc trên để quét giá thật.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="sourceStatsBox" style="margin-top:12px;display:flex;gap:6px;flex-wrap:wrap;"></div>
+      <div id="historyBox" style="margin-top:16px;"></div>
+    </div>
+  </section>
+
+  <!-- TAB 2: WATCHLIST -->
+  <section id="tab-watchlist" class="section">
+    <div class="card" style="margin-bottom:16px;">
+      <h3 style="margin-top:0;">➕ Thêm / Sửa Sản Phẩm Cần Săn</h3>
+      <input type="hidden" id="editId">
+      <div class="form-grid">
+        <div>
+          <label>Tên hiển thị</label>
+          <input id="fName" placeholder="VD: VGA RX 9060 XT 16GB (2 quạt)">
+        </div>
+        <div>
+          <label>Từ khóa tìm kiếm chính</label>
+          <input id="fQuery" placeholder="VD: rx 9060 xt 16gb">
+        </div>
+        <div>
+          <label>Từ khóa tìm thêm (cách nhau dấu phẩy, tùy chọn)</label>
+          <input id="fExtraQueries" placeholder="VD: 5600x3d">
+        </div>
+        <div>
+          <label>Bắt buộc phải có trong tên (phẩy)</label>
+          <input id="fInclude" placeholder="VD: 9060, xt">
+        </div>
+        <div>
+          <label>Có ít nhất 1 từ trong nhóm này (phẩy)</label>
+          <input id="fAny" placeholder="VD: 16gb, 16g">
+        </div>
+        <div>
+          <label>Từ khóa loại trừ rác (phẩy)</label>
+          <input id="fExclude" placeholder="VD: 8gb, 3 fan, pc gaming, combo">
+        </div>
+        <div>
+          <label>Giá tối thiểu lọc giá ảo (VNĐ)</label>
+          <input id="fMinPrice" type="number" placeholder="1000000">
+        </div>
+        <div>
+          <label>Giá trần lọc combo/PC (VNĐ)</label>
+          <input id="fMaxPrice" type="number" placeholder="18000000">
+        </div>
+        <div>
+          <label>🎯 Giá mục tiêu báo Telegram (VNĐ)</label>
+          <input id="fTargetPrice" type="number" placeholder="11000000">
+        </div>
+        <div>
+          <label>Điều kiện loại hàng báo Telegram</label>
+          <select id="fAlertCond">
+            <option value="any">Cả mới &amp; 2nd</option>
+            <option value="new">Chỉ hàng mới</option>
+            <option value="2nd">Chỉ hàng 2nd</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:end;gap:14px;padding-bottom:6px;">
+          <label style="display:flex;align-items:center;gap:6px;margin:0;cursor:pointer;">
+            <input id="fEnabled" type="checkbox" checked style="width:auto;"> Đang bật săn
+          </label>
+          <label style="display:flex;align-items:center;gap:6px;margin:0;cursor:pointer;">
+            <input id="fAlert2nd" type="checkbox" style="width:auto;"> Báo mọi tin 2nd mới (kể cả trên ngưỡng)
+          </label>
+        </div>
+      </div>
+      <div style="margin-top:12px;display:flex;gap:8px;">
+        <button class="btn btn-green" onclick="saveWatchItem()">💾 Lưu sản phẩm</button>
+        <button class="btn" onclick="resetForm()">Làm mới ô nhập</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0;">Danh sách sản phẩm đang theo dõi</h3>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr><th>Tên</th><th>Từ khóa</th><th>Lọc giá</th><th>Ngưỡng Telegram</th><th>Trạng thái</th><th>Thao tác</th></tr>
+          </thead>
+          <tbody id="watchlistTbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: INGEST FB MARKETPLACE / SHOPEE / LAZADA -->
+  <section id="tab-ingest" class="section">
+    <div class="card">
+      <h3 style="margin-top:0;">🧲 Hốt giá từ Facebook Marketplace / Shopee / Lazada (An toàn 100%, không khóa nick)</h3>
+      <p class="muted" style="margin-top:0;">
+        Do Facebook Marketplace, Shopee và Lazada khóa tài khoản nếu dùng bot cào ngầm, anh chỉ cần kéo nút dưới đây lên thanh dấu trang (Bookmarks Bar) của Chrome/Edge. Khi mở trang tìm kiếm Facebook Marketplace / Shopee / Lazada bằng nick của anh, bấm 1 cái là toàn bộ tin &amp; giá sẽ được copy sẵn để dán vào đây — tool tự lọc, gộp vào bảng so sánh và bắn cảnh báo Telegram nếu chạm ngưỡng.
+      </p>
+      <div class="bm-box">
+        <div style="margin-bottom:8px;"><strong>Bước 1:</strong> Kéo nút này thả lên thanh Dấu trang (Bookmark Bar) của trình duyệt (hoặc bấm Copy mã bookmarklet):</div>
+        <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+          <a id="bookmarkletLink" class="btn btn-primary" href="#">⚡ Hốt giá về PC Hunter</a>
+          <button class="btn btn-sm" onclick="copyBookmarklet()">📋 Copy mã Bookmarklet</button>
+        </div>
+      </div>
+
+      <div style="margin-top:14px;">
+        <label><strong>Bước 2:</strong> Mở tab Facebook Marketplace / Shopee / Lazada → bấm nút <em>"⚡ Hốt giá về PC Hunter"</em> trên thanh dấu trang → dán (Ctrl+V) vào ô dưới rồi bấm Nạp dữ liệu:</label>
+        <textarea id="ingestJson" placeholder='Dán dữ liệu JSON từ Bookmarklet vào đây...'></textarea>
+        <div style="margin-top:10px;display:flex;gap:8px;align-items:center;">
+          <button class="btn btn-green" onclick="submitIngest()">📥 Nạp vào bảng so sánh &amp; kiểm tra deal</button>
+          <span class="muted" id="ingestCountLabel"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: SETTINGS -->
+  <section id="tab-settings" class="section">
+    <div class="card">
+      <h3 style="margin-top:0;">🔔 Cấu hình Cảnh báo Telegram &amp; Quét Tự Động</h3>
+      <p class="muted">Token và Chat ID chỉ lưu cục bộ trong file <code>data/config.json</code> trên máy anh. Anh có thể tạo bot riêng bằng <b>@BotFather</b> (gõ <code>/newbot</code>) và lấy Chat ID bằng <b>@userinfobot</b> (hoặc dùng lại Chat ID từ bot Bé Tũn).</p>
+      <div class="form-grid">
+        <div>
+          <label>Telegram Bot Token</label>
+          <input id="cToken" type="password" placeholder="123456:ABC-DEF...">
+        </div>
+        <div>
+          <label>Telegram Chat ID</label>
+          <input id="cChatId" placeholder="VD: 123456789">
+        </div>
+        <div>
+          <label>Chu kỳ tự động quét lại (phút, tối thiểu 3)</label>
+          <input id="cInterval" type="number" min="3" value="15">
+        </div>
+        <div>
+          <label>Báo lại nếu giảm thêm ít nhất (%)</label>
+          <input id="cDrop" type="number" min="1" value="5">
+        </div>
+        <div>
+          <label>Khu vực Chợ Tốt 2nd</label>
+          <select id="cRegion">
+            <option value="">Toàn quốc</option>
+            <option value="13000">Chỉ TP. Hồ Chí Minh</option>
+            <option value="12000">Chỉ Hà Nội</option>
+          </select>
+        </div>
+        <div style="display:flex;align-items:end;padding-bottom:6px;">
+          <label style="display:flex;align-items:center;gap:6px;margin:0;cursor:pointer;">
+            <input id="cEnabled" type="checkbox" style="width:auto;"> Bật gửi cảnh báo Telegram tự động
+          </label>
+        </div>
+      </div>
+      <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn btn-green" onclick="saveConfig()">💾 Lưu cấu hình</button>
+        <button class="btn btn-primary" onclick="testTelegram()">📨 Gửi tin nhắn test Telegram</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+let STATE = null;
+let SELECTED_ID = null;
+let LAST_FINISHED_AT = null;
+let LAST_WAS_RUNNING = false;
+let CONFIG_DIRTY = false;
+
+function toArr(v) {
+  if (Array.isArray(v)) return v;
+  return v ? [v] : [];
+}
+
+function fmtVnd(n) {
+  if (!n || n <= 0) return '—';
+  return Number(n).toLocaleString('vi-VN') + ' đ';
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.style.display = 'block';
+  clearTimeout(window._tt);
+  window._tt = setTimeout(() => t.style.display = 'none', 3500);
+}
+
+function switchTab(name, el) {
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  document.querySelectorAll('.section').forEach(x => x.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('tab-' + name).classList.add('active');
+}
+
+async function fetchState(forceConfig = false) {
+  try {
+    const r = await fetch('/api/state');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    STATE = await r.json();
+    const st = STATE.scanStatus || {};
+    LAST_FINISHED_AT = st.finishedAt || null;
+    LAST_WAS_RUNNING = !!st.running;
+    const items = toArr(STATE.watchlist && STATE.watchlist.items);
+    if (!SELECTED_ID && items.length > 0) SELECTED_ID = items[0].id;
+    renderHeader();
+    renderSummary();
+    renderTable();
+    renderWatchlist();
+    if (forceConfig || !CONFIG_DIRTY) renderConfig();
+    document.getElementById('ingestCountLabel').textContent = `Đang lưu ${STATE.ingestedCount || 0} tin từ FB Marketplace / Shopee / Lazada`;
+  } catch (e) {
+    console.error(e);
+  }
+}
+
+async function pollHealth() {
+  try {
+    const r = await fetch('/api/health');
+    if (!r.ok) return;
+    const h = await r.json();
+    const st = h.scanStatus || {};
+    if (STATE) {
+      STATE.scanStatus = st;
+      STATE.nextAutoScanAt = h.nextAutoScanAt;
+      renderHeader();
+    }
+    const finishedChanged = st.finishedAt && st.finishedAt !== LAST_FINISHED_AT;
+    const justFinished = LAST_WAS_RUNNING && !st.running;
+    LAST_WAS_RUNNING = !!st.running;
+    if (finishedChanged || justFinished) {
+      await fetchState(false);
+    }
+  } catch (e) {
+    // Server temporarily unreachable
+  }
+}
+
+function renderHeader() {
+  const pill = document.getElementById('scanPill');
+  const st = (STATE && STATE.scanStatus) ? STATE.scanStatus : {};
+  if (st.running) {
+    pill.textContent = 'Đang quét giá...';
+    pill.classList.add('running');
+  } else {
+    pill.textContent = 'Sẵn sàng · Lần quét tiếp: ' + ((STATE && STATE.nextAutoScanAt) || '');
+    pill.classList.remove('running');
+  }
+  const last = STATE && STATE.results && STATE.results.lastScanAt ? STATE.results.lastScanAt : 'Chưa quét';
+  document.getElementById('lastScanText').textContent = 'Quét gần nhất: ' + last;
+  const errBox = document.getElementById('scanErrorBanner');
+  if (st.lastError) {
+    errBox.style.display = 'block';
+    errBox.innerHTML = '<strong>⚠️ Lỗi trong lần quét gần nhất:</strong> ' + esc(st.lastError);
+  } else {
+    errBox.style.display = 'none';
+    errBox.textContent = '';
+  }
+}
+
+function condLabel(c) {
+  if (c === 'new') return 'Hàng mới';
+  if (c === '2nd') return 'Hàng 2nd';
+  return 'Mới & 2nd';
+}
+
+function isDealHit(item, row) {
+  if (!item || !item.targetPrice || row.InStock === false) return false;
+  const ac = item.alertCondition || 'any';
+  if ((ac === 'new' || ac === '2nd') && row.Condition !== ac) return false;
+  return row.Price <= item.targetPrice;
+}
+
+function renderSummary() {
+  const grid = document.getElementById('summaryGrid');
+  const items = (STATE.watchlist && STATE.watchlist.items) ? STATE.watchlist.items : [];
+  const resMap = (STATE.results && STATE.results.items) ? STATE.results.items : {};
+  grid.innerHTML = items.map(it => {
+    const r = resMap[it.id] || {};
+    const ac = it.alertCondition || 'any';
+    const refPrice = ac === 'new' ? r.bestNew : (ac === '2nd' ? r.best2nd : r.bestPrice);
+    const hit = refPrice && it.targetPrice && refPrice <= it.targetPrice;
+    const sel = it.id === SELECTED_ID ? 'selected' : '';
+    return `
+      <div class="card ${sel}" style="cursor:pointer;" onclick="selectItem('${it.id}')">
+        <div class="card-title">
+          <span>${esc(it.name)}</span>
+          ${hit ? '<span class="badge b-hit">🎯 ĐẠT NGƯỠNG</span>' : `<span class="badge b-new">${r.totalFound || 0} tin</span>`}
+        </div>
+        <div class="price-big">${fmtVnd(r.bestPrice)}</div>
+        <div class="price-target">
+          Mới tốt nhất: <b>${fmtVnd(r.bestNew)}</b> · 2nd: <b>${fmtVnd(r.best2nd)}</b><br>
+          Báo Telegram: <b>≤ ${fmtVnd(it.targetPrice)}</b> (${condLabel(ac)})
+        </div>
+      </div>`;
+  }).join('');
+}
+
+function selectItem(id) {
+  SELECTED_ID = id;
+  renderSummary();
+  renderTable();
+}
+
+function esc(s) {
+  return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function renderTable() {
+  const items = (STATE.watchlist && STATE.watchlist.items) ? STATE.watchlist.items : [];
+  const item = items.find(x => x.id === SELECTED_ID);
+  if (!item) return;
+
+  document.getElementById('selectedItemTitle').textContent = item.name + (item.targetPrice ? ` (Ngưỡng: ${fmtVnd(item.targetPrice)})` : '');
+  const q = encodeURIComponent(item.query);
+  document.getElementById('quickSearchLinks').innerHTML = `
+    <a class="btn btn-sm" target="_blank" href="https://voz.vn/f/may-tinh-de-ban.68/?prefix_id=9">🟦 VOZ F68 (SG)</a>
+    <a class="btn btn-sm" target="_blank" href="https://www.facebook.com/marketplace/hochiminhcity/search/?query=${q}&sortBy=creation_time_descend">📘 FB Marketplace HCM (Mới nhất)</a>
+    <a class="btn btn-sm" target="_blank" href="https://shopee.vn/search?keyword=${q}&sortBy=price&order=asc">🧡 Shopee (Giá thấp)</a>
+    <a class="btn btn-sm" target="_blank" href="https://www.lazada.vn/catalog/?q=${q}&sort=priceasc">💜 Lazada (Giá thấp)</a>
+    <a class="btn btn-sm" target="_blank" href="https://www.chotot.com/mua-ban-do-dien-tu-tp-ho-chi-minh?q=${q}">🟡 Chợ Tốt HCM</a>
+  `;
+
+  const resMap = (STATE.results && STATE.results.items) ? STATE.results.items : {};
+  const r = resMap[item.id] || { listings: [] };
+  const fCond = document.getElementById('filterCond').value;
+  const fStock = document.getElementById('filterStock').value;
+  let rows = toArr(r.listings);
+  if (fCond !== 'all') rows = rows.filter(x => x.Condition === fCond);
+  if (fStock === 'instock') rows = rows.filter(x => x.InStock !== false);
+
+  const tbody = document.getElementById('dealsTbody');
+  if (rows.length === 0) {
+    tbody.innerHTML = '<tr><td colspan="6" class="muted">Không có sản phẩm khớp bộ lọc hiện tại. Bấm "Quét riêng món này" hoặc nới nhẹ từ khóa lọc.</td></tr>';
+  } else {
+    tbody.innerHTML = rows.map(x => {
+      const hit = isDealHit(item, x);
+      const condBadge = x.Condition === '2nd' ? '<span class="badge b-2nd">2nd</span>' : '<span class="badge b-new">Mới</span>';
+      const stBadge = x.InStock === false ? '<span class="badge b-out">Hết hàng</span>' : (hit ? '<span class="badge b-hit">Dưới ngưỡng</span>' : '<span class="muted">Sẵn hàng</span>');
+      return `<tr class="${hit ? 'row-hit' : ''}">
+        <td><strong style="color:${hit ? 'var(--green)' : 'var(--text)'};">${fmtVnd(x.Price)}</strong></td>
+        <td>${condBadge}</td>
+        <td>${esc(x.Source)}</td>
+        <td><a class="item-link" target="_blank" href="${esc(x.Url)}">${esc(x.Title)}</a></td>
+        <td class="muted">${esc(x.Location || '')}${x.PostedAt ? ' · ' + esc(x.PostedAt) : ''}</td>
+        <td>${stBadge}</td>
+      </tr>`;
+    }).join('');
+  }
+
+  // Per-source stats pills
+  const stats = toArr(r.sourceStats);
+  const sBox = document.getElementById('sourceStatsBox');
+  if (stats.length > 0) {
+    sBox.innerHTML = stats.map(s => {
+      const ok = s.Ok !== false && s.ok !== false;
+      const src = s.Source || s.source || '';
+      const cnt = s.RawCount ?? s.rawCount ?? 0;
+      const err = s.Error || s.error || 'Lỗi';
+      return ok
+        ? `<span class="status-pill">${esc(src)}: <b>${cnt}</b></span>`
+        : `<span class="status-pill" style="color:#fca5a5;border-color:var(--red);" title="${esc(err)}">⚠️ ${esc(src)}: Lỗi</span>`;
+    }).join('');
+  } else {
+    sBox.innerHTML = '';
+  }
+
+  // History mini-table
+  const hist = toArr(STATE.history && STATE.history[item.id]);
+  const hBox = document.getElementById('historyBox');
+  if (hist.length > 0) {
+    const last5 = hist.slice(-6).reverse();
+    hBox.innerHTML = `<div class="muted" style="font-size:12px;margin-bottom:6px;"><strong>📈 Lịch sử đáy giá gần đây:</strong></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">` +
+      last5.map(h => `<span class="status-pill">${esc(h.at)}: <b style="color:var(--green)">${fmtVnd(h.minPrice)}</b> (${esc(h.source)})</span>`).join('') + `</div>`;
+  } else {
+    hBox.innerHTML = '';
+  }
+}
+
+function renderWatchlist() {
+  const items = (STATE.watchlist && STATE.watchlist.items) ? STATE.watchlist.items : [];
+  document.getElementById('watchlistTbody').innerHTML = items.map(it => `
+    <tr>
+      <td><strong>${esc(it.name)}</strong></td>
+      <td class="muted">${esc(it.query)}${it.extraQueries && it.extraQueries.length ? ', ' + esc(it.extraQueries.join(', ')) : ''}</td>
+      <td class="muted">${fmtVnd(it.minPrice)} → ${fmtVnd(it.maxPrice)}</td>
+      <td><b style="color:var(--green)">≤ ${fmtVnd(it.targetPrice)}</b> <span class="muted">(${condLabel(it.alertCondition)})</span></td>
+      <td>${it.enabled ? '<span class="badge b-hit">Đang bật</span>' : '<span class="badge b-out">Tạm tắt</span>'}</td>
+      <td style="white-space:nowrap;">
+        <button class="btn btn-sm" onclick="editWatchItem('${it.id}')">Sửa</button>
+        <button class="btn btn-sm btn-danger" onclick="deleteWatchItem('${it.id}')">Xóa</button>
+      </td>
+    </tr>`).join('');
+}
+
+function splitCsv(s) {
+  return String(s || '').split(',').map(x => x.trim()).filter(Boolean);
+}
+
+function resetForm() {
+  ['editId','fName','fQuery','fExtraQueries','fInclude','fAny','fExclude','fMinPrice','fMaxPrice','fTargetPrice'].forEach(id => document.getElementById(id).value = '');
+  document.getElementById('fAlertCond').value = 'any';
+  document.getElementById('fEnabled').checked = true;
+  document.getElementById('fAlert2nd').checked = false;
+}
+
+function editWatchItem(id) {
+  const it = STATE.watchlist.items.find(x => x.id === id);
+  if (!it) return;
+  document.getElementById('editId').value = it.id;
+  document.getElementById('fName').value = it.name || '';
+  document.getElementById('fQuery').value = it.query || '';
+  document.getElementById('fExtraQueries').value = (it.extraQueries || []).join(', ');
+  document.getElementById('fInclude').value = (it.includeKeywords || []).join(', ');
+  document.getElementById('fAny').value = (it.anyKeywords || []).join(', ');
+  document.getElementById('fExclude').value = (it.excludeKeywords || []).join(', ');
+  document.getElementById('fMinPrice').value = it.minPrice || '';
+  document.getElementById('fMaxPrice').value = it.maxPrice || '';
+  document.getElementById('fTargetPrice').value = it.targetPrice || '';
+  document.getElementById('fAlertCond').value = it.alertCondition || 'any';
+  document.getElementById('fEnabled').checked = it.enabled !== false;
+  document.getElementById('fAlert2nd').checked = !!it.alertAllNew2nd;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+async function saveWatchItem() {
+  const name = document.getElementById('fName').value.trim();
+  const query = document.getElementById('fQuery').value.trim();
+  if (!name || !query) { showToast('Vui lòng nhập Tên hiển thị và Từ khóa tìm kiếm!'); return; }
+  const id = document.getElementById('editId').value.trim() || ('item-' + Date.now());
+  const obj = {
+    id, name, query,
+    extraQueries: splitCsv(document.getElementById('fExtraQueries').value),
+    includeKeywords: splitCsv(document.getElementById('fInclude').value),
+    anyKeywords: splitCsv(document.getElementById('fAny').value),
+    excludeKeywords: splitCsv(document.getElementById('fExclude').value),
+    minPrice: Number(document.getElementById('fMinPrice').value || 0),
+    maxPrice: Number(document.getElementById('fMaxPrice').value || 0),
+    targetPrice: Number(document.getElementById('fTargetPrice').value || 0),
+    alertCondition: document.getElementById('fAlertCond').value || 'any',
+    enabled: document.getElementById('fEnabled').checked,
+    alertAllNew2nd: document.getElementById('fAlert2nd').checked
+  };
+  const items = [...toArr(STATE.watchlist && STATE.watchlist.items)];
+  const idx = items.findIndex(x => x.id === id);
+  if (idx >= 0) items[idx] = obj; else items.push(obj);
+  try {
+    const r = await fetch('/api/watchlist', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ items }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || d.ok === false) throw new Error(d.error || ('HTTP ' + r.status));
+    resetForm();
+    showToast('Đã lưu danh sách săn!');
+    await fetchState(false);
+  } catch (e) {
+    showToast('❌ Lỗi lưu sản phẩm: ' + e.message);
+  }
+}
+
+async function deleteWatchItem(id) {
+  if (!confirm('Xóa sản phẩm này khỏi danh sách săn?')) return;
+  const items = toArr(STATE.watchlist && STATE.watchlist.items).filter(x => x.id !== id);
+  try {
+    const r = await fetch('/api/watchlist', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ items }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || d.ok === false) throw new Error(d.error || ('HTTP ' + r.status));
+    if (SELECTED_ID === id) SELECTED_ID = items[0] ? items[0].id : null;
+    showToast('Đã xóa!');
+    await fetchState(false);
+  } catch (e) {
+    showToast('❌ Lỗi xóa sản phẩm: ' + e.message);
+  }
+}
+
+function renderConfig() {
+  const c = STATE.config || {};
+  document.getElementById('cToken').value = c.telegramBotToken || '';
+  document.getElementById('cChatId').value = c.telegramChatId || '';
+  document.getElementById('cInterval').value = c.autoScanMinutes || 15;
+  document.getElementById('cDrop').value = c.minDropPercent || 5;
+  document.getElementById('cRegion').value = c.chototRegion || '';
+  document.getElementById('cEnabled').checked = !!c.telegramEnabled;
+  CONFIG_DIRTY = false;
+}
+
+['cToken','cChatId','cInterval','cDrop','cRegion','cEnabled'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener('change', () => { CONFIG_DIRTY = true; });
+  if (el) el.addEventListener('input', () => { CONFIG_DIRTY = true; });
+});
+
+async function saveConfig() {
+  const cfg = {
+    telegramBotToken: document.getElementById('cToken').value.trim(),
+    telegramChatId: document.getElementById('cChatId').value.trim(),
+    telegramEnabled: document.getElementById('cEnabled').checked,
+    autoScanMinutes: Math.max(3, Number(document.getElementById('cInterval').value || 15)),
+    minDropPercent: Math.max(1, Number(document.getElementById('cDrop').value || 5)),
+    chototRegion: document.getElementById('cRegion').value
+  };
+  try {
+    const r = await fetch('/api/config', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(cfg) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || d.ok === false) throw new Error(d.error || ('HTTP ' + r.status));
+    CONFIG_DIRTY = false;
+    showToast('Đã lưu cấu hình!');
+    await fetchState(true);
+  } catch (e) {
+    showToast('❌ Lỗi lưu cấu hình: ' + e.message);
+  }
+}
+
+async function testTelegram() {
+  try {
+    const r = await fetch('/api/telegram/test', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({
+        telegramBotToken: document.getElementById('cToken').value.trim(),
+        telegramChatId: document.getElementById('cChatId').value.trim()
+      })
+    });
+    const d = await r.json().catch(() => ({}));
+    showToast(d.Ok ? '✅ Đã gửi tin nhắn test tới Telegram!' : ('❌ Lỗi Telegram: ' + (d.Error || d.error || ('HTTP ' + r.status))));
+  } catch (e) {
+    showToast('❌ Không gọi được server: ' + e.message);
+  }
+}
+
+async function triggerScan(itemId) {
+  try {
+    const r = await fetch('/api/scan', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ itemId: itemId || '' }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || d.ok === false) throw new Error(d.error || ('HTTP ' + r.status));
+    showToast(d.started ? '🔄 Đang quét giá từ các shop & Chợ Tốt...' : '⏳ Đang có lượt quét chạy sẵn...');
+    await pollHealth();
+  } catch (e) {
+    showToast('❌ Không thể bắt đầu quét: ' + e.message);
+  }
+}
+
+function scanSelected() { if (SELECTED_ID) triggerScan(SELECTED_ID); }
+
+async function submitIngest() {
+  const raw = document.getElementById('ingestJson').value.trim();
+  if (!raw) { showToast('Ô dữ liệu đang trống!'); return; }
+  try {
+    const parsed = JSON.parse(raw);
+    const r = await fetch('/api/ingest', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(parsed) });
+    const d = await r.json();
+    if (d.ok) {
+      document.getElementById('ingestJson').value = '';
+      showToast(`✅ Đã nạp ${d.received} tin (${d.matchedWatchlist} khớp watchlist, ${d.alertsSent} cảnh báo Telegram)!`);
+      await fetchState();
+    } else {
+      showToast('❌ Lỗi: ' + d.error);
+    }
+  } catch (e) {
+    showToast('❌ JSON không hợp lệ, hãy bấm lại Bookmarklet để copy chuẩn.');
+  }
+}
+
+// Universal safe bookmarklet for Facebook Marketplace, Shopee, Lazada
+const BOOKMARKLET_CODE = "javascript:(function(){const h=location.hostname;const out=[];const seen=new Set();function pNum(t){const m=(t||'').match(/(\\d{1,3}(?:[.,]\\d{3}){1,3})\\s*(?:₫|đ|VND|d)?/i);return m?parseInt(m[1].replace(/[^\\d]/g,''),10):0;}if(h.includes('facebook.com')){document.querySelectorAll('a[href*=\"/marketplace/item/\"]').forEach(a=>{const u=a.href.split('?')[0];if(seen.has(u))return;const lines=a.innerText.split('\\n').map(s=>s.trim()).filter(Boolean);let pr=0,ti='',lo='';for(const l of lines){const n=pNum(l);if(!pr&&n>=100000){pr=n;continue;}if(!ti&&l.length>4){ti=l;continue;}if(!lo&&l.length>2){lo=l;}}if(ti&&pr){seen.add(u);out.push({Source:'FB Marketplace',Condition:'2nd',Title:ti,Price:pr,Url:u,Location:lo});}});}else if(h.includes('shopee')){document.querySelectorAll('a[href*=\"-i.\"],a[href*=\"/product/\"]').forEach(a=>{const u=a.href.split('?')[0];if(seen.has(u))return;const tx=a.innerText||'';const pr=pNum(tx);const ti=tx.split('\\n').map(s=>s.trim()).find(s=>s.length>12&&!/^[\\d.,₫đ%\\s-]+$/.test(s))||'';if(ti&&pr>=100000){seen.add(u);out.push({Source:'Shopee',Condition:'new',Title:ti,Price:pr,Url:u,Location:'Shopee'});}});}else if(h.includes('lazada')){document.querySelectorAll('a[href*=\"/products/\"]').forEach(a=>{const u=a.href.split('?')[0];if(seen.has(u))return;const card=a.closest('[data-qa-locator=\"product-item\"]')||a.parentElement;const tx=(card?card.innerText:a.innerText)||'';const pr=pNum(tx);const ti=(a.title||a.innerText||'').trim();if(ti.length>8&&pr>=100000){seen.add(u);out.push({Source:'Lazada',Condition:'new',Title:ti,Price:pr,Url:u,Location:'Lazada'});}});}if(!out.length){alert('Không tìm thấy sản phẩm nào trên trang này. Hãy cuộn xuống để trang tải hết rồi bấm lại!');return;}const payload=JSON.stringify({items:out});navigator.clipboard.writeText(payload).then(()=>alert('Đã copy '+out.length+' tin từ '+h+'! Quay lại tab PC Price Hunter -> mục Kéo Giá -> Ctrl+V để nạp.')).catch(()=>prompt('Copy toàn bộ chuỗi bên dưới:',payload));})();";
+document.getElementById('bookmarkletLink').setAttribute('href', BOOKMARKLET_CODE);
+function copyBookmarklet() {
+  navigator.clipboard.writeText(BOOKMARKLET_CODE).then(() => showToast('Đã copy mã Bookmarklet! Tạo bookmark mới và dán vào ô URL.'));
+}
+
+fetchState(true);
+setInterval(pollHealth, 4000);
+</script>
+</body>
+</html>

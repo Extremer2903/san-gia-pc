@@ -1,0 +1,8 @@
+{
+  "telegramBotToken": "",
+  "telegramChatId": "",
+  "telegramEnabled": false,
+  "autoScanMinutes": 15,
+  "minDropPercent": 5,
+  "chototRegion": ""
+}

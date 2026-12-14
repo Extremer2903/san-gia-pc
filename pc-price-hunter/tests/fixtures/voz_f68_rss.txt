@@ -1,0 +1,735 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:slash="http://purl.org/rss/1.0/modules/slash/">
+  <channel>
+    <language>vi-VN</language>
+    <title>Máy tính để bàn</title>
+    <description>Máy tính để bàn</description>
+    <pubDate>Sun, 13 Dec 2026 13:48:59 +0000</pubDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:48:59 +0000</lastBuildDate>
+    <generator>VOZ</generator>
+    <link>https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss</link>
+    <atom:link rel="self" type="application/rss+xml" href="https://voz.vn/f/may-tinh-de-ban.68/index.rss"/>
+    <item>
+      <title>Dọn nhà đón tết, dàn R5 5600, thẻ nhớ,....</title>
+      <pubDate>Sun, 13 Dec 2026 13:46:02 +0000</pubDate>
+      <link>https://voz.vn/t/don-nha-don-tet-dan-r5-5600-the-nho.1308907/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1308907</guid>
+      <author>invalid@example.com ([gadibo])</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>[gadibo]</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">1. Cả tháng bật lên 1-2 lần nên dọn luôn cho đỡ phí<br />
+Cấu hình: R5 5600 + tản SE-214; Main giga B450M còn BH hơn 1 năm; ram 8x4 bus 3k2 PNY XLR8 có thành còn bh có thanh hết; VGA giga 1650 D5 4G; PSU EVGA supernova 650W gold modula, còn bh hơn 2 năm, card wifi 7 pci, vỏ C6 max<br />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='2134' viewBox%3D'0 0 1600 2134'%2F%3E" data-src="https://voz.vn/attachments/1797168291230-webp.3909388/"
+			class="bbImage  lazyload"
+			style="width: 284px"
+			alt="1797168291230.webp"
+			title="1797168291230.webp"
+			width="1600" height="2134"  />
+
+<noscript><img src="https://voz.vn/attachments/1797168291230-webp.3909388/"
+			class="bbImage "
+			style="width: 284px"
+			alt="1797168291230.webp"
+			title="1797168291230.webp"
+			width="1600" height="2134"  /></noscript><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='1200' viewBox%3D'0 0 1600 1200'%2F%3E" data-src="https://voz.vn/attachments/1797168303366-webp.3909389/"
+			class="bbImage  lazyload"
+			style="width: 503px"
+			alt="1797168303366.webp"
+			title="1797168303366.webp"
+			width="1600" height="1200"  />
+
+<noscript><img src="https://voz.vn/attachments/1797168303366-webp.3909389/"
+			class="bbImage "
+			style="width: 503px"
+			alt="1797168303366.webp"
+			title="1797168303366.webp"
+			width="1600" height="1200"  /></noscript><br />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='1200' viewBox%3D'0 0 1600 1200'%2F%3E" data-src="https://voz.vn/attachments/1797168319367-webp.3909390/"
+			class="bbImage  lazyload"
+			style="width: 283px"
+			alt="1797168319367.webp"
+			title="1797168319367.webp"
+			width="1600" height="1200"  />
+
+<noscript><img src="https://voz.vn/attachments/1797168319367-webp.3909390/"
+			class="bbImage "
+			style="width: 283px"
+			alt="1797168319367.webp"
+			title="1797168319367.webp"
+			width="1600" height="1200"  /></noscript><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='1200' viewBox%3D'0 0 1600 1200'%2F%3E" data-src="https://voz.vn/attachments/1797168329275-webp.3909391/"
+			class="bbImage  lazyload"
+			style="width: 286px"
+			alt="1797168329275.webp"
+			title="1797168329275.webp"
+			width="1600" height="1200"  />
+
+<noscript><img src="https://voz.vn/attachments/1797168329275-webp.3909391/"
+			class="bbImage "
+			style="width: 286px"
+			alt="1797168329275.webp"
+			title="1797168329275.webp"
+			width="1600" height="1200"  /></noscript><br />
+SSD ko bán <img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='91' height='78' viewBox%3D'0 0 91 78'%2F%3E" data-src="https://i.imgur.com/YQtAH0E.png" data-url="https://i.imgur.com/YQtAH0E.png" class="bbImage  lazyload lazyload" 
+		 style="" width="91" height="78" />
+
+<noscript><img src="https://i.imgur.com/YQtAH0E.png" data-url="https://i.imgur.com/YQtAH0E.png" class="bbImage  lazyload" 
+		 style="" width="91" height="78" /></noscript> <br />
+giá bay cả dàn 9tr, k xé lẻ, fix xăng xe<br />
+2. Thẻ micro 128g Kioxia còn BH gần 2 năm chính hãng giá 300k...<br />
+<br />
+<a href="https://voz.vn/t/don-nha-don-tet-dan-r5-5600-the-nho.1308907/" class="link link--internal">Đọc thêm</a></div>]]></content:encoded>
+      <slash:comments>0</slash:comments>
+    </item>
+    <item>
+      <title>Dọn kho main chip amd</title>
+      <pubDate>Sun, 13 Dec 2026 13:39:25 +0000</pubDate>
+      <link>https://voz.vn/t/don-kho-main-chip-amd.1307171/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1307171</guid>
+      <author>invalid@example.com (Dezato)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>Dezato</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Dọn kho main chip amd<br />
+Tất cả bao test 1 tuần. Gdtt Hà Đông Hà Nội, ship toàn quốc.<br />
+LH zalo 0946789015<br />
+CPU<br />
+R7 3700X giá 1800k<br />
+R9 3900X giá 3200k<br />
+R5 5600 giá 2300k<br />
+Main hàng xt<br />
+MSI X470 Gaming Pro Carbon giá 1400k<br />
+Asus TUF Gaming X670E-Plus Wifi giá 3700k<br />
+Asus Strix B450-F Gaming giá 1300k<br />
+Asus TUF B450M-Pro Gaming giá 1200k<br />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='1200' viewBox%3D'0 0 1600 1200'%2F%3E" data-src="https://voz.vn/attachments/0-webp.3903922/"
+			class="bbImage  lazyload"
+			style=""
+			alt="0.webp"
+			title="0.webp"
+			width="1600" height="1200"  />
+
+<noscript><img src="https://voz.vn/attachments/0-webp.3903922/"
+			class="bbImage "
+			style=""
+			alt="0.webp"
+			title="0.webp"
+			width="1600" height="1200"  /></noscript><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='1200' viewBox%3D'0 0 1600 1200'%2F%3E" data-src="https://voz.vn/attachments/1-webp.3903923/"
+			class="bbImage  lazyload"
+			style=""
+			alt="1.webp"
+			title="1.webp"
+			width="1600" height="1200"  />
+
+<noscript><img src="https://voz.vn/attachments/1-webp.3903923/"
+			class="bbImage "
+			style=""
+			alt="1.webp"
+			title="1.webp"
+			width="1600" height="1200"  /></noscript><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='1200' viewBox%3D'0 0 1600 1200'%2F%3E" data-src="https://voz.vn/attachments/3-webp.3903924/"
+			class="bbImage  lazyload"
+			style=""
+			alt="3.webp"
+			title="3.webp"
+			width="1600" height="1200"  />
+
+<noscript><img src="https://voz.vn/attachments/3-webp.3903924/"
+			class="bbImage "
+			style=""
+			alt="3.webp"
+			title="3.webp"
+			width="1600" height="1200"  /></noscript><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='1200' viewBox%3D'0 0 1600 1200'%2F%3E" data-src="https://voz.vn/attachments/4-webp.3903925/"
+			class="bbImage  lazyload"
+			style=""
+			alt="4.webp"
+			title="4.webp"
+			width="1600" height="1200"  />
+
+<noscript><img src="https://voz.vn/attachments/4-webp.3903925/"
+			class="bbImage "
+			style=""
+			alt="4.webp"
+			title="4.webp"
+			width="1600" height="1200"  /></noscript><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='1200' viewBox%3D'0 0 1600 1200'%2F%3E" data-src="https://voz.vn/attachments/5-webp.3903926/"
+			class="bbImage  lazyload"
+			style=""
+			alt="5.webp"
+			title="5.webp"
+			width="1600" height="1200"  />
+
+<noscript><img src="https://voz.vn/attachments/5-webp.3903926/"
+			class="bbImage "
+			style=""
+			alt="5.webp"
+			title="5.webp"
+			width="1600" height="1200"  /></noscript></div>]]></content:encoded>
+      <slash:comments>4</slash:comments>
+    </item>
+    <item>
+      <title>Tìm kèo trade 9060xt 16GB 05/29  5060ti 16G  5070</title>
+      <pubDate>Sun, 13 Dec 2026 13:31:52 +0000</pubDate>
+      <link>https://voz.vn/t/tim-keo-trade-9060xt-16gb-05-29-5060ti-16g-5070.1306209/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1306209</guid>
+      <author>invalid@example.com (Sora1102)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>Sora1102</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Mình có con ASUS 9060XT 16G mua tại Nguyễn Công bảo hành 05/2029, cần trade sang đội xanh trải nghiệm 5060ti 16G hoặc 5070, bác nào có nhu cầu trade down sang đội đỏ inb mình báo giá để bù trừ nhé <br />
+SĐT: 0822465882<br />
+Địa điểm: Hà Nội</div>]]></content:encoded>
+      <slash:comments>4</slash:comments>
+    </item>
+    <item>
+      <title>Tìm mua combo AMD</title>
+      <pubDate>Sun, 13 Dec 2026 13:28:35 +0000</pubDate>
+      <link>https://voz.vn/t/tim-mua-combo-amd.1298435/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1298435</guid>
+      <author>invalid@example.com (Adaptation)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>Adaptation</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Sau bao băm miệt mài thì cuối cùng đã có thể tự lắp cho mình con máy đỏ đầu tiên trong đời, mình cần tìm combo AMD như sau:<br />
+<br />
+Chip 5700x3D<br />
+<br />
+Main B550<br />
+<br />
+Cạc 9060xt 2 quạt<br />
+<br />
+Chỉ có yêu cầu duy nhất là còn xài ngon và zin chưa qua sữa chữa hay oc, fence nào có thì hộp tâm sự thêm nha. Quận 7 nữa thì pơ phệch <img src="https://data.voz.vn/styles/next/xenforo/smilies/popopo/sweet_kiss.png?v=01" srcset="https://data.voz.vn/styles/next/xenforo/smilies/popopo/sweet_kiss.png?v=01 1x, https://data.voz.vn/styles/next/xenforo/smilies/popopo/sweet_kiss_x2.png?v=01 2x" class="smilie" loading="lazy" alt=":sweet_kiss:" title="sweet_kiss    :sweet_kiss:" data-shortname=":sweet_kiss:" /> .</div>]]></content:encoded>
+      <slash:comments>16</slash:comments>
+    </item>
+    <item>
+      <title>Tlý thùng gaming ngon giá bèo</title>
+      <pubDate>Sun, 13 Dec 2026 13:26:28 +0000</pubDate>
+      <link>https://voz.vn/t/tly-thung-gaming-ngon-gia-beo.1290093/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1290093</guid>
+      <author>invalid@example.com (_blackknight_)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>_blackknight_</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper"><img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='896' height='844' viewBox%3D'0 0 896 844'%2F%3E" data-src="https://voz.vn/attachments/2026-10-18-21-51-13-webp.3839899/"
+			class="bbImage  lazyload"
+			style=""
+			alt="2026-10-18 21.51.13.webp"
+			title="2026-10-18 21.51.13.webp"
+			width="896" height="844"  />
+
+<noscript><img src="https://voz.vn/attachments/2026-10-18-21-51-13-webp.3839899/"
+			class="bbImage "
+			style=""
+			alt="2026-10-18 21.51.13.webp"
+			title="2026-10-18 21.51.13.webp"
+			width="896" height="844"  /></noscript><br />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1600' height='2134' viewBox%3D'0 0 1600 2134'%2F%3E" data-src="https://voz.vn/attachments/2026-10-18-21-31-26-webp.3839901/"
+			class="bbImage  lazyload"
+			style=""
+			alt="2026-10-18 21.31.26.webp"
+			title="2026-10-18 21.31.26.webp"
+			width="1600" height="2134"  />
+
+<noscript><img src="https://voz.vn/attachments/2026-10-18-21-31-26-webp.3839901/"
+			class="bbImage "
+			style=""
+			alt="2026-10-18 21.31.26.webp"
+			title="2026-10-18 21.31.26.webp"
+			width="1600" height="2134"  /></noscript><br />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='888' height='941' viewBox%3D'0 0 888 941'%2F%3E" data-src="https://voz.vn/attachments/2026-10-18-21-43-41-webp.3839903/"
+			class="bbImage  lazyload"
+			style=""
+			alt="2026-10-18 21.43.41.webp"
+			title="2026-10-18 21.43.41.webp"
+			width="888" height="941"  />
+
+<noscript><img src="https://voz.vn/attachments/2026-10-18-21-43-41-webp.3839903/"
+			class="bbImage "
+			style=""
+			alt="2026-10-18 21.43.41.webp"
+			title="2026-10-18 21.43.41.webp"
+			width="888" height="941"  /></noscript><br />
+<br />
+<br />
+_4mx lụm ngay - 1 thùng duy nhứt - Bao test 1 Tháng<br />
+<img class="smilie smilie--emoji" alt="✅" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/2705.png" title="Nút dấu kiểm    :white_check_mark:" data-shortname=":white_check_mark:" loading="lazy" width="72" height="72" /> AI / Corel / PTS <img class="smilie smilie--emoji" alt="✅" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/2705.png" title="Nút dấu kiểm    :white_check_mark:" data-shortname=":white_check_mark:" loading="lazy" width="72" height="72" /> LOL / Fifa / Audition lụm gọn<br />
+---<br />
+⚡ i3 9100F <br />
+⚡ 16G DDR4<br />
+⚡ SSD 240G Kingston<br />
+⚡ GTX1060 3G MSI zin void<br />
+⚡ Main TB250<br />
+⚡ Case kính đẹp nguồn 500W<br />
+<img class="smilie smilie--emoji" alt="🔥" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f525.png" title="Lửa    :fire:" data-shortname=":fire:" loading="lazy" width="72" height="72" /><b> Tặng thêm cái SSD 120G crystal báo 0% nhưng HDsentinel báo 100% - Chạy OK</b><br />
+.<br />
+<b><i><img class="smilie smilie--emoji" alt="✅" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/2705.png" title="Nút dấu kiểm    :white_check_mark:" data-shortname=":white_check_mark:" loading="lazy" width="72" height="72" /> Giá: <span style="color: rgb(226, 80, 65)">4tr990k</span>  - <span style="color: rgb(44, 130, 201)">Test 1 tháng</span></i></b><br />
+.<br />
+<img class="smilie smilie--emoji" alt="🏡" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f3e1.png" title="Nhà có vườn    :house_with_garden:" data-shortname=":house_with_garden:" loading="lazy" width="72" height="72" /> Tấn Phát Q8 - ☎ 078.335.8998<br />
+<img class="smilie smilie--emoji" alt="✅" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/2705.png" title="Nút dấu kiểm    :white_check_mark:" data-shortname=":white_check_mark:" loading="lazy" width="72" height="72" /> Giao Hàng Tận Nhà<br />
+<img class="smilie smilie--emoji" alt="✅" src="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/2705.png" title="Nút dấu kiểm    :white_check_mark:" data-shortname=":white_check_mark:" loading="lazy" width="72" height="72" /> Thu Cũ Lên Đời.</div>]]></content:encoded>
+      <slash:comments>10</slash:comments>
+    </item>
+    <item>
+      <title>Chuột gaming Zowie, VGN, Steelseries, Logi</title>
+      <pubDate>Sun, 13 Dec 2026 13:22:20 +0000</pubDate>
+      <link>https://voz.vn/t/chuot-gaming-zowie-vgn-steelseries-logi.1308902/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1308902</guid>
+      <author>invalid@example.com (royalspectre)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>royalspectre</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Chào các bác, e có vài chiếc chuột gaming cần bán, chuột hoạt động ngon ạ<br />
+<br />
+Zowie EC2C giá 750k<br />
+<br />
+VGN F1 Moba 350k<br />
+<br />
+Steelseries Rival 310 250k<br />
+<br />
+Logitech G502 Hero 210k<br />
+<br />
+Fuhlen G90 120k<br />
+<br />
+Vài chiếc gaming cỏ rapoo 90k<br />
+<br />
+E ở Hà Nội, sđt e 0795983143, có nhận ship cod toàn quốc ạ<br />
+<br />
+Cảm ơn các bác đã đọ</div>]]></content:encoded>
+      <slash:comments>0</slash:comments>
+    </item>
+    <item>
+      <title>Dọn nhà đón tết thập cẩm</title>
+      <pubDate>Sun, 13 Dec 2026 13:18:18 +0000</pubDate>
+      <link>https://voz.vn/t/don-nha-don-tet-thap-cam.1308364/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1308364</guid>
+      <author>invalid@example.com (sadboi99)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>sadboi99</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Em cần pass ít đồ ạ:<br />
+<br />
+<br />
++ Màn hình ASUS TUF Gaming VG279QM5F bh 8/29 fullbox chưa qua sử dụng: Đã Bán<br />
+<br />
++ Màn HKC MB24V39 fullbox bh 10/28: 1tr2<br />
+<br />
++ Mainboard MSI Z790 Tomahawk Wifi D5 (ko râu wf, chỉ còn main + gông chống cong) hbh: 1tr8<br />
+<br />
++ Tản Cooler Master 360 hbh còn gông Intel: 500k<br />
+<br />
++ CPU 14400F new tray bh 36T: Đã Bán<br />
+<br />
++ Nguồn Xigmatek 500w còn bh dài tầm 2 năm: Đã Bán<br />
+<br />
++ Mainboard Asrock H410M-HVS ko fe: Đã Bán<br />
+<br />
++ Mainboard  Asrock B460M Pro4 có fe: cắm nguồn Xigmatek k lên, nguồn khác...<br />
+<br />
+<a href="https://voz.vn/t/don-nha-don-tet-thap-cam.1308364/" class="link link--internal">Đọc thêm</a></div>]]></content:encoded>
+      <slash:comments>1</slash:comments>
+    </item>
+    <item>
+      <title>Bán ram d5</title>
+      <pubDate>Sun, 13 Dec 2026 13:10:01 +0000</pubDate>
+      <link>https://voz.vn/t/ban-ram-d5.1303701/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1303701</guid>
+      <author>invalid@example.com (Sinhvien153)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>Sinhvien153</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Em ở Phú thọ<br />
+Ram bóc máy kingston ddr4 bus 3200 700k<br />
+Ram sam sung 1x32 bus 5600 6m<br />
+Zalo : 0936 020  sáu tám sáu<br />
+Ảnh em nợ</div>]]></content:encoded>
+      <slash:comments>5</slash:comments>
+    </item>
+    <item>
+      <title>Bàn phím không dây Logitech K380 và MK235</title>
+      <pubDate>Sun, 13 Dec 2026 13:02:40 +0000</pubDate>
+      <link>https://voz.vn/t/ban-phim-khong-day-logitech-k380-va-mk235.1308304/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1308304</guid>
+      <author>invalid@example.com (royalspectre)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>royalspectre</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Chào các bác, e có vài chiếc phím K380 và bộ phím chuột MK235<br />
+Phím hoạt động bình thường, hình thức còn đẹp như mới ạ<br />
+Mẫu bluetooth K380 đồng giá 250k 1 chiếc<br />
+Bộ phím chuột Logitech MK235 giá 280k bộ<br />
+E ở Hà Nội, sđt e 0795983143, có nhận ship cod toàn quốc<br />
+Cảm ơn các bác đã đọc</div>]]></content:encoded>
+      <slash:comments>7</slash:comments>
+    </item>
+    <item>
+      <title>QuyNhon Bộ máy i5 12400 Màn LG 27" IPS còn BH 12/2027</title>
+      <pubDate>Sun, 13 Dec 2026 12:56:14 +0000</pubDate>
+      <link>https://voz.vn/t/quynhon-bo-may-i5-12400-man-lg-27-ips-con-bh-12-2027.1308833/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1308833</guid>
+      <author>invalid@example.com (lightinrain)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>lightinrain</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">#Bán #QuyNhon #6đ<br />
+Em chuyển sang laptop cần nhượng lại bộ pc còn đẹp:<br />
+Core i5 12400 (ko F)-Main Asus H610M-Ram Gskill 8GB-SSD 256GB NVME-Case nguồn VP-Màn LG 27&#039; Full HD IPS 100Hz sáng đẹp.Tặng kèm phím chuột và usb wifi xịn về cắm là xài thôi ạ.<br />
+Em đi ctac cả năm bật máy được vài lần,bác nào cần máy như mới chạy ổn định nhắn em ạ.Tất cả mua tại QuyNhonComputer còn BH tới 12-2027.Giá thùng 6tr2,màn 1tr7,lấy hết 7tr5.LH...<br />
+<br />
+<a href="https://voz.vn/t/quynhon-bo-may-i5-12400-man-lg-27-ips-con-bh-12-2027.1308833/" class="link link--internal">Đọc thêm</a></div>]]></content:encoded>
+      <slash:comments>2</slash:comments>
+    </item>
+    <item>
+      <title>Bán đủ thứ linh kiện máy tính</title>
+      <pubDate>Sun, 13 Dec 2026 12:54:24 +0000</pubDate>
+      <link>https://voz.vn/t/ban-du-thu-linh-kien-may-tinh.1285686/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1285686</guid>
+      <author>invalid@example.com (BooBoo)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>BooBoo</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Dọn nhà bán đủ thứ, hàng hóa update thường xuyên.<br />
+Hàng hóa nhiều quá nên không chụp hình hết, anh em cần món nào nhắn, mình chụp hình gửi chi tiết nha.<br />
+Hàng bán ra bao test 7 ngày, riêng HDD bao test bad 7 ngày, không bao chết cơ, no detect.<br />
+<br />
+<b>Liên hệ: O395 77 75 7O – Q11, TPHCM (Zalo/Viber/SMS – No Call)<br />
+<br />
+<br />
+<br />
+LIST HÀNG</b><br />
+<br />
+<ul>
+<li data-xf-list-type="ul">CPU Intel Xeon Silver 4110 socket 3647. <b>Giá: 200K/con.</b> SL: 04 con</li>
+<li data-xf-list-type="ul">Ổ cứng Seagate 3.5 4TB, sức khỏe 84%. <b>Giá: 1tr</b></li>
+<li data-xf-list-type="ul">Ổ cứng Seagate Skyhawk 3.5 6TB...</li>
+</ul><br />
+<a href="https://voz.vn/t/ban-du-thu-linh-kien-may-tinh.1285686/" class="link link--internal">Đọc thêm</a></div>]]></content:encoded>
+      <slash:comments>28</slash:comments>
+    </item>
+    <item>
+      <title>Máy mini  AIO Dell HP</title>
+      <pubDate>Sun, 13 Dec 2026 12:48:53 +0000</pubDate>
+      <link>https://voz.vn/t/may-mini-aio-dell-hp.1304674/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1304674</guid>
+      <author>invalid@example.com (hmd2020)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>hmd2020</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper"><blockquote data-attributes="" data-quote="" data-source=""
+	class="bbCodeBlock bbCodeBlock--expandable bbCodeBlock--quote js-expandWatch">
+	
+	<div class="bbCodeBlock-content">
+		
+		<div class="bbCodeBlock-expandContent js-expandContent ">
+			<b>Contact: 0917.421.002 </b> - 214/c60 Nguyễn Trãi, P Nguyễn Cư Trinh, Q1, HCM.
+		</div>
+		<div class="bbCodeBlock-expandLink js-expandLink"><a role="button" tabindex="0">Nhấp để mở rộng...</a></div>
+	</div>
+</blockquote><br />
+Vài máy tính AIO &amp; mini DELL HP v....v<br />
+<br />
+1. HP Z2 G5 mini worksation:  <b>11.000.000</b>
+
+
+
+<blockquote data-attributes="" data-quote="" data-source=""
+	class="bbCodeBlock bbCodeBlock--expandable bbCodeBlock--quote js-expandWatch">
+	
+	<div class="bbCodeBlock-content">
+		
+		<div class="bbCodeBlock-expandContent js-expandContent ">
+			- Cấu hình: Xeon W-1250, ram 16GB, vga Quadro T1000 4GB, nvme 512GB, adapter HP 280w, wifi 6
+		</div>
+		<div class="bbCodeBlock-expandLink js-expandLink"><a role="button" tabindex="0">Nhấp để mở rộng...</a></div>
+	</div>
+</blockquote><br />
+2. HP Z2 G3 mini: <b>3.000.000</b>
+
+
+
+<blockquote data-attributes="" data-quote="" data-source=""
+	class="bbCodeBlock bbCodeBlock--expandable bbCodeBlock--quote js-expandWatch">
+	
+	<div class="bbCodeBlock-content">
+		
+		<div class="bbCodeBlock-expandContent js-expandContent ">
+			- Cấu hình: I5-7500T, vga Intel HD, adapter 180w
+		</div>
+		<div class="bbCodeBlock-expandLink js-expandLink"><a role="button" tabindex="0">Nhấp để mở rộng...</a></div>
+	</div>
+</blockquote><br />
+3. HP 400 G6 mini: <b>4.000.000</b>
+
+
+
+<blockquote data-attributes="" data-quote="" data-source=""
+	class="bbCodeBlock bbCodeBlock--expandable bbCodeBlock--quote js-expandWatch">
+	
+	<div class="bbCodeBlock-content">
+		
+		<div class="bbCodeBlock-expandContent js-expandContent ">
+			- Cấu hình: I3-10105T, ram 8GB, vga Intel HD, nvme 120GB + hdd 320GB, adapter 90w
+		</div>
+		<div class="bbCodeBlock-expandLink js-expandLink"><a role="button" tabindex="0">Nhấp để mở rộng...</a></div>
+	</div>
+</blockquote>...<br />
+<br />
+<a href="https://voz.vn/t/may-mini-aio-dell-hp.1304674/" class="link link--internal">Đọc thêm</a></div>]]></content:encoded>
+      <slash:comments>5</slash:comments>
+    </item>
+    <item>
+      <title>Thùng i7-11700  I5-9400f cần bán</title>
+      <pubDate>Sun, 13 Dec 2026 12:48:26 +0000</pubDate>
+      <link>https://voz.vn/t/thung-i7-11700-i5-9400f-can-ban.1304289/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1304289</guid>
+      <author>invalid@example.com (hmd2020)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>hmd2020</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper"><blockquote data-attributes="" data-quote="" data-source=""
+	class="bbCodeBlock bbCodeBlock--expandable bbCodeBlock--quote js-expandWatch">
+	
+	<div class="bbCodeBlock-content">
+		
+		<div class="bbCodeBlock-expandContent js-expandContent ">
+			<b>Contact: 0917.421.002 </b> - 214/c60 Nguyễn Trãi, P Nguyễn Cư Trinh, Q1, HCM.
+		</div>
+		<div class="bbCodeBlock-expandLink js-expandLink"><a role="button" tabindex="0">Nhấp để mở rộng...</a></div>
+	</div>
+</blockquote><br />
+1. Thùng I7-11700: <span style="color: red"><b>12.200.000</b></span>
+
+
+
+<blockquote data-attributes="" data-quote="" data-source=""
+	class="bbCodeBlock bbCodeBlock--expandable bbCodeBlock--quote js-expandWatch">
+	
+	<div class="bbCodeBlock-content">
+		
+		<div class="bbCodeBlock-expandContent js-expandContent ">
+			<ul>
+<li data-xf-list-type="ul">Case COOLER MASTER kèm 3 fan RGB + 1 fan 12cm</li>
+<li data-xf-list-type="ul">Psu COOLER MASTER 750w MWE v3</li>
+<li data-xf-list-type="ul">Main ASUS Z490-F Rog Strix</li>
+<li data-xf-list-type="ul">Cpu I7-11700 (có iGP)</li>
+<li data-xf-list-type="ul">Hsf DEELCOOL Ice Blade Pro v2</li>
+<li data-xf-list-type="ul">Ram KINGSTON Fury Beast 8GB*2 3200</li>
+<li data-xf-list-type="ul">Vga ASUS GTX 1080 8GB Strix</li>
+<li data-xf-list-type="ul">Nvme ADATA Legend 1TB</li>
+</ul>
+		</div>
+		<div class="bbCodeBlock-expandLink js-expandLink"><a role="button" tabindex="0">Nhấp để mở rộng...</a></div>
+	</div>
+</blockquote><br />
+2. Thùng I5-9400F: <span style="color: red"><b>5.000.000</b></span>
+
+
+
+<blockquote data-attributes="" data-quote="" data-source=""
+	class="bbCodeBlock bbCodeBlock--expandable bbCodeBlock--quote js-expandWatch">
+	
+	<div class="bbCodeBlock-content">
+		
+		<div class="bbCodeBlock-expandContent js-expandContent ">
+			<ul>
+<li data-xf-list-type="ul">Case VSP Thinkstation cũ xấu...</li>
+</ul>
+		</div>
+		<div class="bbCodeBlock-expandLink js-expandLink"><a role="button" tabindex="0">Nhấp để mở rộng...</a></div>
+	</div>
+</blockquote><br />
+<a href="https://voz.vn/t/thung-i7-11700-i5-9400f-can-ban.1304289/" class="link link--internal">Đọc thêm</a></div>]]></content:encoded>
+      <slash:comments>1</slash:comments>
+    </item>
+    <item>
+      <title>Dọn nhà mớ LKVT.</title>
+      <pubDate>Sun, 13 Dec 2026 12:48:05 +0000</pubDate>
+      <link>https://voz.vn/t/don-nha-mo-lkvt.1303403/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1303403</guid>
+      <author>invalid@example.com (hmd2020)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>hmd2020</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper"><blockquote data-attributes="" data-quote="" data-source=""
+	class="bbCodeBlock bbCodeBlock--expandable bbCodeBlock--quote js-expandWatch">
+	
+	<div class="bbCodeBlock-content">
+		
+		<div class="bbCodeBlock-expandContent js-expandContent ">
+			<b>Contact: 0917.421.002 </b> - 214/c60 Nguyễn Trãi, P Nguyễn Cư Trinh, Q1, HCM.
+		</div>
+		<div class="bbCodeBlock-expandLink js-expandLink"><a role="button" tabindex="0">Nhấp để mở rộng...</a></div>
+	</div>
+</blockquote><br />
+. Viewsonic VX2728-2K 27&#039; 2K 180Hz: <b>2.500.000</b><br />
+. Viewsonic VX2428-PK 240hz, màu hồng đẹp keng: <b>1.900.000</b><br />
+. Viewsonic VX2480-2K 2K 75hz: <b>1.700.000</b><br />
+***<br />
+. G6400T: <b>400.000</b><br />
+. I3-6100T: <b>100.000</b><br />
+. I5-6500T: <b>250.000</b><br />
+. E3-1270v5: <b>500.000</b><br />
+. E3-1220v5: <b>200.000</b><br />
+***<br />
+. ASROCK B760m PG Lightning D5, đẹp có FE zin: <b>1.100.000</b><br />
+. BIOSTAR H610m D5, đẹp ko FE...<br />
+<br />
+<a href="https://voz.vn/t/don-nha-mo-lkvt.1303403/" class="link link--internal">Đọc thêm</a></div>]]></content:encoded>
+      <slash:comments>5</slash:comments>
+    </item>
+    <item>
+      <title>Lên đời em bán VGA 3070TI</title>
+      <pubDate>Sun, 13 Dec 2026 12:43:23 +0000</pubDate>
+      <link>https://voz.vn/t/len-doi-em-ban-vga-3070ti.1308689/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1308689</guid>
+      <author>invalid@example.com (justsu)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>justsu</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Em cần bán con vga galax 3070ti vẫn chơi game hàng tối ,hoạt động bình thường giá 7tr5 bh 1 tháng ,bao test 1 tuần thì 7tr<br />
+Đc : Cầu Tó<br />
+Sđt : 0345127004</div>]]></content:encoded>
+      <slash:comments>4</slash:comments>
+    </item>
+    <item>
+      <title>Bán bộ lưu trữ 120TB: 5 HDD WD Ultrastar HC580 24TB kèm box ORICO Thunderbolt 5 bay</title>
+      <pubDate>Sun, 13 Dec 2026 12:43:17 +0000</pubDate>
+      <link>https://voz.vn/t/ban-bo-luu-tru-120tb-5-hdd-wd-ultrastar-hc580-24tb-kem-box-orico-thunderbolt-5-bay.1308170/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1308170</guid>
+      <author>invalid@example.com (SaigonTera)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>SaigonTera</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Chào các bác,<br />
+<br />
+Mình là Kevin, người nước ngoài sống ở Sài Gòn, sắp rời VN. Data đã lên cloud hết nên pass lại bộ DAS 120TB này (mang theo quá nặng).<br />
+<br />
+<b>1. 5 ổ HDD WD Ultrastar DC HC580 24TB (WUH722424ALE6L4)</b><br />
+• SATA 6Gb/s, 7200 vòng, CMR, chứa heli, dòng enterprise<br />
+• Sản xuất 01/2024, mới chạy khoảng 2 tháng (~1.370 giờ lúc chụp S.M.A.R.T.)<br />
+• S.M.A.R.T. 5 ổ đều OK: 0 bad sector, 0 sector chờ remap (có ảnh từng ổ). 1 ổ có CRC 182 là lỗi truyền dữ liệu do cáp/khay, không phải lỗi mặt đĩa<br />
+•...<br />
+<br />
+<a href="https://voz.vn/t/ban-bo-luu-tru-120tb-5-hdd-wd-ultrastar-hc580-24tb-kem-box-orico-thunderbolt-5-bay.1308170/" class="link link--internal">Đọc thêm</a></div>]]></content:encoded>
+      <slash:comments>4</slash:comments>
+    </item>
+    <item>
+      <title>Bán SSD và HDD</title>
+      <pubDate>Sun, 13 Dec 2026 12:42:41 +0000</pubDate>
+      <link>https://voz.vn/t/ban-ssd-va-hdd.1294092/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1294092</guid>
+      <author>invalid@example.com (chip252)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>chip252</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Dư dùng thanh lý<br />
+- SSD Hynix PC801, 2TB. Sức khỏe 100%. Có 2 cái<br />
+Giá 5 triệu/ cái<br />
+- HDD Seagate EXOS X20 16TB. Sức khỏe tốt, ít dùng.<br />
+Giá 10 triệu/ cái<br />
+<span style="color: rgb(184, 49, 47)">- Mua 2 món giảm 10%, mua 3 món giảm 15%</span><br />
+<br />
+Xem hàng và giao dịch tại 15 đường 13 Khu dân cư Phước Kiển Nhà Bè<br />
+Liên hệ: 0978 555 115 để biết thêm chi tiết</div>]]></content:encoded>
+      <slash:comments>13</slash:comments>
+    </item>
+    <item>
+      <title>Nghỉ CS2 bán case z490 i5 10400f</title>
+      <pubDate>Sun, 13 Dec 2026 12:42:08 +0000</pubDate>
+      <link>https://voz.vn/t/nghi-cs2-ban-case-z490-i5-10400f.1284046/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1284046</guid>
+      <author>invalid@example.com (chuotmay1)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>chuotmay1</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Cấu hình:<br />
+- Main ASUS ROG z490 Maximus II Apex còn box + phụ kiện<br />
+<br />
+- CPU i5-10400F + tản khí ID cooling<br />
+<br />
+- RAM Corsair vengeance lpx 2x16 gb DDR4 3200 cl 16 còn box<br />
+<br />
+- VGA MSI GTX 1660 6GB Gaming X<br />
+<br />
+- Samsung PM 9A1 1TB<br />
+<br />
+- PSU SAMA 400W<br />
+<br />
+- Vỏ case Segotep cùi<br />
+<br />
+Bán ALL 11tr bác nào qua khiêng về giúp em ạ<br />
+Em ở An Khánh - HN<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<i>via <a href="https://itunes.apple.com/app/id1502880296" target="_blank" class="link link--external" rel="nofollow ugc noopener">theNEXTvoz</a> for iPhone</i></div>]]></content:encoded>
+      <slash:comments>21</slash:comments>
+    </item>
+    <item>
+      <title>Dọn nhà mình cần bán bộ Pc AMD văn phòng B450 tomahawk max Ryzen 3 3200G</title>
+      <pubDate>Sun, 13 Dec 2026 12:33:07 +0000</pubDate>
+      <link>https://voz.vn/t/don-nha-minh-can-ban-bo-pc-amd-van-phong-b450-tomahawk-max-ryzen-3-3200g.1308845/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1308845</guid>
+      <author>invalid@example.com (Wave RSX 2012)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>Wave RSX 2012</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">Để không dùng tới<br />
+<br />
+Msi b450 tomahawk max<br />
+Cpu ryzen 3200g<br />
+2x Ram ddr4 corsair lpx 3200 8GB<br />
+Psu ceberus 400es<br />
+Ssd kingston 160gb<br />
+Nvme kingspec 250gb<br />
+<br />
+<br />
+Màn hình Lg 24Mk600M-B. Sáng đẹp<br />
+<br />
+<br />
+Phím chuột Fuhlen mới<br />
+<br />
+Cả bộ 5tr5 .<br />
+<br />
+<br />
+Zalo e: O979 bốn tám 428O<br />
+<br />
+Cầu giấy, Hà Nội</div>]]></content:encoded>
+      <slash:comments>2</slash:comments>
+    </item>
+    <item>
+      <title>Bàn Phím Gaming Attack Shark R85 HE Switch Từ Tính, Rapid Trigger 0.005mm, 8KHz, LED RGB Neon Box</title>
+      <pubDate>Sun, 13 Dec 2026 12:12:07 +0000</pubDate>
+      <link>https://voz.vn/t/ban-phim-gaming-attack-shark-r85-he-switch-tu-tinh-rapid-trigger-0-005mm-8khz-led-rgb-neon-box.1300421/?utm_source=rss&amp;utm_medium=rss</link>
+      <guid isPermaLink="false">urn:xenforo:thread:1300421</guid>
+      <author>invalid@example.com (vuaphahoai2)</author>
+      <category domain="https://voz.vn/f/may-tinh-de-ban.68/?utm_source=rss&amp;utm_medium=rss"><![CDATA[Máy tính để bàn]]></category>
+      <dc:creator>vuaphahoai2</dc:creator>
+      <content:encoded><![CDATA[<div class="bbWrapper">NEW<br />
+tầm 2 3 ngày nữa có hàng<br />
+màu như hình<br />
+giá 700<br />
+tai hcm q6<br />
+sdt/zl 0368 bay bay 6 bay bay 4<img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1280' height='720' viewBox%3D'0 0 1280 720'%2F%3E" data-src="https://voz.vn/attachments/1797071980655-webp.3908230/"
+			class="bbImage  lazyload"
+			style=""
+			alt="1797071980655.webp"
+			title="1797071980655.webp"
+			width="1280" height="720"  />
+
+<noscript><img src="https://voz.vn/attachments/1797071980655-webp.3908230/"
+			class="bbImage "
+			style=""
+			alt="1797071980655.webp"
+			title="1797071980655.webp"
+			width="1280" height="720"  /></noscript><br />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1280' height='720' viewBox%3D'0 0 1280 720'%2F%3E" data-src="https://voz.vn/attachments/1797071988078-webp.3908232/"
+			class="bbImage  lazyload"
+			style=""
+			alt="1797071988078.webp"
+			title="1797071988078.webp"
+			width="1280" height="720"  />
+
+<noscript><img src="https://voz.vn/attachments/1797071988078-webp.3908232/"
+			class="bbImage "
+			style=""
+			alt="1797071988078.webp"
+			title="1797071988078.webp"
+			width="1280" height="720"  /></noscript><br />
+<img src="data:image/svg+xml;charset=utf-8,%3Csvg xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1011' height='632' viewBox%3D'0 0 1011 632'%2F%3E" data-src="https://voz.vn/attachments/1795177225630-webp.3880814/"
+			class="bbImage  lazyload"
+			style=""
+			alt="1795177225630.webp"
+			title="1795177225630.webp"
+			width="1011" height="632"  />
+
+<noscript><img src="https://voz.vn/attachments/1795177225630-webp.3880814/"
+			class="bbImage "
+			style=""
+			alt="1795177225630.webp"
+			title="1795177225630.webp"
+			width="1011" height="632"  /></noscript></div>]]></content:encoded>
+      <slash:comments>7</slash:comments>
+    </item>
+  </channel>
+</rss>

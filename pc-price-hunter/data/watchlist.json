@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "ssd-1tb-nvme",
+      "name": "SSD 1TB NVMe",
+      "query": "ssd 1tb nvme",
+      "includeKeywords": ["ssd", "1tb"],
+      "anyKeywords": ["nvme", "m.2", "m2", "pcie", "gen4", "gen 4", "gen3"],
+      "excludeKeywords": ["box", "vỏ", "caddy", "di động", "gắn ngoài", "portable", "external", "sata", "2.5", "pc gaming", "bộ pc", "laptop", "macbook", "tản nhiệt", "heatsink", "adapter"],
+      "minPrice": 700000,
+      "maxPrice": 3500000,
+      "targetPrice": 1500000,
+      "alertCondition": "new",
+      "enabled": true,
+      "alertAllNew2nd": false
+    },
+    {
+      "id": "vga-9060xt-16gb-2fan",
+      "name": "VGA RX 9060 XT 16GB (2 quạt)",
+      "query": "rx 9060 xt 16gb",
+      "includeKeywords": ["9060", "xt"],
+      "anyKeywords": ["16gb", "16g"],
+      "excludeKeywords": ["8gb", "8g", "3 fan", "3 quạt", "triple", "pc gaming", "bộ pc", "trọn bộ", "máy tính", "combo", "gaming oc", "tuf gaming", "nitro+", "hellhound", "steel legend"],
+      "minPrice": 6000000,
+      "maxPrice": 18000000,
+      "targetPrice": 11000000,
+      "alertCondition": "2nd",
+      "enabled": true,
+      "alertAllNew2nd": false
+    },
+    {
+      "id": "vga-9070-gre",
+      "name": "VGA RX 9070 GRE",
+      "query": "rx 9070 gre",
+      "includeKeywords": ["9070", "gre"],
+      "anyKeywords": [],
+      "excludeKeywords": ["pc gaming", "bộ pc", "trọn bộ", "máy tính", "combo"],
+      "minPrice": 8000000,
+      "maxPrice": 22000000,
+      "targetPrice": 15000000,
+      "alertCondition": "2nd",
+      "enabled": true,
+      "alertAllNew2nd": false
+    },
+    {
+      "id": "cpu-5700x3d-5600x3d",
+      "name": "CPU Ryzen 7 5700X3D",
+      "query": "5700x3d",
+      "extraQueries": [],
+      "includeKeywords": ["5700x3d"],
+      "anyKeywords": [],
+      "excludeKeywords": ["pc gaming", "bộ pc", "trọn bộ", "máy tính", "combo", "vỏ hộp", "tản nhiệt", "fan"],
+      "minPrice": 2500000,
+      "maxPrice": 8500000,
+      "targetPrice": 4800000,
+      "alertCondition": "2nd",
+      "enabled": true,
+      "alertAllNew2nd": false
+    },
+    {
+      "id": "main-b550",
+      "name": "Mainboard B550 (Wifi / thường)",
+      "query": "mainboard b550",
+      "extraQueries": ["b550m"],
+      "includeKeywords": ["b550"],
+      "anyKeywords": [],
+      "excludeKeywords": ["pc gaming", "bộ pc", "trọn bộ", "máy tính", "combo", "chặn main", "fe main", "backplate", "tấm chắn", "cáp", "xác", "hư", "lỗi"],
+      "minPrice": 800000,
+      "maxPrice": 5500000,
+      "targetPrice": 1400000,
+      "alertCondition": "new",
+      "enabled": true,
+      "alertAllNew2nd": false
+    }
+  ]
+}
